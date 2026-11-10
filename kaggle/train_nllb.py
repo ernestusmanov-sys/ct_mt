@@ -32,11 +32,11 @@ EPOCHS = float(os.environ.get("EPOCHS", "3"))
 LR = float(os.environ.get("LR", "1e-4"))
 BATCH = int(os.environ.get("BATCH", "16"))
 MAX_LEN = 128
-OUT = "/kaggle/working"
+OUT = os.environ.get("OUT_DIR", "/kaggle/working")
 random.seed(0)
 torch.manual_seed(0)
 
-path = (glob.glob("/kaggle/input/**/pairs.tsv", recursive=True) or ["data/pairs.tsv"])[0]
+path = os.environ.get("DATA") or (glob.glob("/kaggle/input/**/pairs.tsv", recursive=True) or ["data/pairs.tsv"])[0]
 rows = list(csv.DictReader(open(path, encoding="utf-8"), delimiter="\t"))
 split = {s: [r for r in rows if r["split"] == s] for s in ("train", "dev", "test")}
 print({k: len(v) for k, v in split.items()}, "KT_CODE", KT_CODE, flush=True)
@@ -93,20 +93,20 @@ report = {"base_model": MODEL, "kt_code": KT_CODE, "sizes": {k: len(v) for k, v 
           "before": evaluate(split["test"], "до")}
 
 args = Seq2SeqTrainingArguments(
-    output_dir=f"{OUT}/ckpt", per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
-    learning_rate=LR, num_train_epochs=EPOCHS, warmup_ratio=0.03, weight_decay=0.01, lr_scheduler_type="linear",
-    fp16=torch.cuda.is_available(), eval_strategy="epoch", save_strategy="epoch", save_total_limit=1,
+    output_dir=os.environ.get("CKPT_DIR", f"{OUT}/ckpt"), per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
+    learning_rate=LR, num_train_epochs=EPOCHS, warmup_steps=int(0.03 * EPOCHS * 2 * len(split["train"]) / BATCH), weight_decay=0.01, lr_scheduler_type="linear",
+    fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=3000, save_strategy="steps", save_steps=3000, save_total_limit=1,
     load_best_model_at_end=True, metric_for_best_model="eval_loss", logging_steps=200, report_to=[],
     dataloader_num_workers=2)
 trainer = Seq2SeqTrainer(model=model, args=args, train_dataset=Pairs(split["train"]), eval_dataset=Pairs(split["dev"]),
                          data_collator=DataCollatorForSeq2Seq(tok, model=model), processing_class=tok)
 t0 = time.time()
-trainer.train()
+trainer.train(resume_from_checkpoint=bool(glob.glob(os.environ.get("CKPT_DIR", f"{OUT}/ckpt") + "/checkpoint-*")))
 report["train_minutes"] = round((time.time() - t0) / 60, 1)
 report["after"] = evaluate(split["test"], "после")
 
-model.save_pretrained(f"{OUT}/model")
+model.half().save_pretrained(f"{OUT}/model")
 tok.save_pretrained(f"{OUT}/model")
 json.dump(report, open(f"{OUT}/report.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-shutil.rmtree(f"{OUT}/ckpt", ignore_errors=True)  # промежуточные чекпойнты не нужны в выдаче
+if not os.environ.get("CKPT_DIR"): shutil.rmtree(f"{OUT}/ckpt", ignore_errors=True)  # промежуточные чекпойнты не нужны в выдаче
 print("ГОТОВО", report["train_minutes"], "мин", flush=True)

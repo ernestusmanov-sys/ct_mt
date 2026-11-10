@@ -3,3 +3,5 @@ model/
 *.bin
 __pycache__/
 kaggle/out*/
+sources/anayurt/**/*.pdf
+sources/anayurt/catalog.json
