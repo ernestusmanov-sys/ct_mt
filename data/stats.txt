@@ -1,0 +1,6 @@
+пар всего: 95119
+  lexicon: train 25918, dev 0, test 0
+  lugat_examples: train 61701, dev 497, test 440
+  phrasebook: train 1602, dev 10, test 6
+  phrases: train 4749, dev 191, test 5
+отброшено: повтор 8226, РУ-сторона сомнительна 2027, КТ-сторона сомнительна 471, длины несоразмерны 460, пусто 31

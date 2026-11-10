@@ -1,0 +1,5 @@
+model/
+*.safetensors
+*.bin
+__pycache__/
+kaggle/out*/
