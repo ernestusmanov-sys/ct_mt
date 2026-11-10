@@ -88,20 +88,44 @@ def evaluate(rs, tag):
     return res
 
 
+CKPT = os.environ.get("CKPT_DIR", f"{OUT}/ckpt")
+os.makedirs(OUT, exist_ok=True)
+# Замер «до» один раз: после обрыва сессии берём сохранённый, а не гоняем снова.
+before_path = f"{OUT}/before.json"
+if os.path.exists(before_path):
+    before = json.load(open(before_path, encoding="utf-8"))
+else:
+    model.to(dev)
+    before = evaluate(split["test"], "до")
+    json.dump(before, open(before_path, "w", encoding="utf-8"), ensure_ascii=False)
+report = {"base_model": MODEL, "kt_code": KT_CODE, "sizes": {k: len(v) for k, v in split.items()}, "before": before}
+
+# Продолжение после обрыва: чекпойнты только с весами (~1,2 ГБ, умещаются на Диске), оптимизатор начинается
+# заново, а эпох остаётся столько, сколько не дошли (по global_step из trainer_state.json).
+epochs_left, done_steps = EPOCHS, 0
+ckpts = sorted(glob.glob(f"{CKPT}/checkpoint-*"), key=lambda p: int(p.rsplit("-", 1)[1]))
+steps_per_epoch = (2 * len(split["train"]) + BATCH - 1) // BATCH
+base_file = f"{CKPT}/steps_before_this_run.txt"  # шаги прошлых запусков: у каждого продолжения счёт с нуля
+if ckpts:
+    st = json.load(open(f"{ckpts[-1]}/trainer_state.json", encoding="utf-8"))
+    base = int(open(base_file).read()) if os.path.exists(base_file) else 0
+    done_steps = base + st.get("global_step", 0)
+    open(base_file, "w").write(str(done_steps))
+    epochs_left = max(0.2, EPOCHS - done_steps / steps_per_epoch)
+    model = AutoModelForSeq2SeqLM.from_pretrained(ckpts[-1])
+    print(f"продолжаю с {ckpts[-1]}: пройдено ~{done_steps} шагов, осталось эпох {epochs_left:.2f}", flush=True)
 model.to(dev)
-report = {"base_model": MODEL, "kt_code": KT_CODE, "sizes": {k: len(v) for k, v in split.items()},
-          "before": evaluate(split["test"], "до")}
 
 args = Seq2SeqTrainingArguments(
-    output_dir=os.environ.get("CKPT_DIR", f"{OUT}/ckpt"), per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
-    learning_rate=LR, num_train_epochs=EPOCHS, warmup_steps=int(0.03 * EPOCHS * 2 * len(split["train"]) / BATCH), weight_decay=0.01, lr_scheduler_type="linear",
-    fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=3000, save_strategy="steps", save_steps=3000, save_total_limit=1,
-    load_best_model_at_end=True, metric_for_best_model="eval_loss", logging_steps=200, report_to=[],
-    dataloader_num_workers=2)
+    output_dir=CKPT, per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
+    learning_rate=LR, num_train_epochs=epochs_left, warmup_steps=0 if ckpts else int(0.03 * steps_per_epoch * EPOCHS),
+    weight_decay=0.01, lr_scheduler_type="linear",
+    fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=3000, save_strategy="steps", save_steps=3000,
+    save_total_limit=1, save_only_model=True, report_to=[], logging_steps=200, dataloader_num_workers=2)
 trainer = Seq2SeqTrainer(model=model, args=args, train_dataset=Pairs(split["train"]), eval_dataset=Pairs(split["dev"]),
                          data_collator=DataCollatorForSeq2Seq(tok, model=model), processing_class=tok)
 t0 = time.time()
-trainer.train(resume_from_checkpoint=bool(glob.glob(os.environ.get("CKPT_DIR", f"{OUT}/ckpt") + "/checkpoint-*")))
+trainer.train()
 report["train_minutes"] = round((time.time() - t0) / 60, 1)
 report["after"] = evaluate(split["test"], "после")
 

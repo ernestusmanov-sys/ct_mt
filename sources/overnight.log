@@ -1,0 +1,1154 @@
+== старт 2026-11-10 22:40:47
+Йылдыз скачан: [exited with code 0]
+с текстом 109, сканов 53
+OCR 23:39:38 3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf
+== 3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf 23:39:38
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\phrase\3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:38
+OCR 23:39:38 4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл.pdf
+== 4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл.pdf 23:39:38
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\phrase\4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4926_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''_'$'\320\240\321\203\321\201\321\207\320\260''-'$'\320\272\321\212\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200\320\264\320\266\320\260''_'$'\321\201\321\221\320\271\320\273''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4926_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''_'$'\320\240\321\203\321\201\321\207\320\260''-'$'\320\272\321\212\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200\320\264\320\266\320\260''_'$'\321\201\321\221\320\271\320\273''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:39
+OCR 23:39:39 4993_Русско-крымскотатарский_разговорник.pdf
+== 4993_Русско-крымскотатарский_разговорник.pdf 23:39:39
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\phrase\4993_Русско-крымскотатарский_разговорник.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4993_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4993_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:39
+OCR 23:39:39 3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf
+== 3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf 23:39:40
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\dict\3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:40
+OCR 23:39:40 4774_КТЯ_роднои_2_класс_Часть_2_УП.pdf
+== 4774_КТЯ_роднои_2_класс_Часть_2_УП.pdf 23:39:40
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4774_КТЯ_роднои_2_класс_Часть_2_УП.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4774_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\247\320\260\321\201\321\202\321\214''_2_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4774_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\247\320\260\321\201\321\202\321\214''_2_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:41
+OCR 23:39:41 4775_КТЯ_роднои_2_класс_УП.pdf
+== 4775_КТЯ_роднои_2_класс_УП.pdf 23:39:41
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4775_КТЯ_роднои_2_класс_УП.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4775_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4775_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:41
+OCR 23:39:41 4776_Литературное_чтение_2_класс_1_64.pdf
+== 4776_Литературное_чтение_2_класс_1_64.pdf 23:39:41
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4776_Литературное_чтение_2_класс_1_64.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4776_'$'\320\233\320\270\321\202\320\265\321\200\320\260\321\202\321\203\321\200\320\275\320\276\320\265''_'$'\321\207\321\202\320\265\320\275\320\270\320\265''_2_'$'\320\272\320\273\320\260\321\201\321\201''_1_64.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4776_'$'\320\233\320\270\321\202\320\265\321\200\320\260\321\202\321\203\321\200\320\275\320\276\320\265''_'$'\321\207\321\202\320\265\320\275\320\270\320\265''_2_'$'\320\272\320\273\320\260\321\201\321\201''_1_64.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:42
+OCR 23:39:42 4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым.pdf
+== 4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым.pdf 23:39:42
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4778_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_6_'$'\321\201\321\213\320\275\321\213\321\204''_1-'$'\320\275\320\264\320\266\320\270''_'$'\320\272\321\212\321\213\321\201\321\213\320\274''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4778_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_6_'$'\321\201\321\213\320\275\321\213\321\204''_1-'$'\320\275\320\264\320\266\320\270''_'$'\320\272\321\212\321\213\321\201\321\213\320\274''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:42
+OCR 23:39:42 4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5.pdf
+== 4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5.pdf 23:39:42
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4887_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\220''_'$'\320\220\320\273\320\270\320\265\320\262\320\260''_'$'\320\233''_'$'\320\220''_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\230''_'$'\320\220''_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4887_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\220''_'$'\320\220\320\273\320\270\320\265\320\262\320\260''_'$'\320\233''_'$'\320\220''_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\230''_'$'\320\220''_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:43
+OCR 23:39:43 3733_Armanciq_140.pdf
+== 3733_Armanciq_140.pdf 23:39:43
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\armanciq_test\3733_Armanciq_140.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3733_Armanciq_140.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3733_Armanciq_140.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:43
+OCR 23:39:43 3346_Yıldız_mecmuası_2019_2.pdf
+== 3346_Yıldız_mecmuası_2019_2.pdf 23:39:44
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3346_Yıldız_mecmuası_2019_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3346_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3346_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:44
+OCR 23:39:44 3355_Yıldız_mecmuası_2017_5_239.pdf
+== 3355_Yıldız_mecmuası_2017_5_239.pdf 23:39:44
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3355_Yıldız_mecmuası_2017_5_239.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3355_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_5_239.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3355_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_5_239.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:45
+OCR 23:39:45 3370_Yıldız_mecmuası_2019_1.pdf
+== 3370_Yıldız_mecmuası_2019_1.pdf 23:39:45
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3370_Yıldız_mecmuası_2019_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3370_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3370_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:45
+OCR 23:39:45 3380_Yıldız_mecmuası_2018_6.pdf
+== 3380_Yıldız_mecmuası_2018_6.pdf 23:39:45
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3380_Yıldız_mecmuası_2018_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3380_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3380_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:46
+OCR 23:39:46 3401_Yıldız_mecmuası_2018_5.pdf
+== 3401_Yıldız_mecmuası_2018_5.pdf 23:39:46
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3401_Yıldız_mecmuası_2018_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3401_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3401_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:46
+OCR 23:39:46 3414_Yıldız_mecmuası_2018_4.pdf
+== 3414_Yıldız_mecmuası_2018_4.pdf 23:39:46
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3414_Yıldız_mecmuası_2018_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3414_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3414_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:47
+OCR 23:39:47 3440_Yıldız_mecmuası_2018_1.pdf
+== 3440_Yıldız_mecmuası_2018_1.pdf 23:39:47
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3440_Yıldız_mecmuası_2018_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3440_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3440_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:47
+OCR 23:39:47 3448_Yıldız_mecmuası_2018_3.pdf
+== 3448_Yıldız_mecmuası_2018_3.pdf 23:39:48
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3448_Yıldız_mecmuası_2018_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3448_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3448_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:48
+OCR 23:39:48 3463_Yıldız_mecmuası_2018_2.pdf
+== 3463_Yıldız_mecmuası_2018_2.pdf 23:39:48
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3463_Yıldız_mecmuası_2018_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3463_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3463_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:49
+OCR 23:39:49 3609_Yıldız_mecmuası_2017_6.pdf
+== 3609_Yıldız_mecmuası_2017_6.pdf 23:39:49
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3609_Yıldız_mecmuası_2017_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3609_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3609_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:49
+OCR 23:39:49 3637_Yıldız_mecmuası_2015_1.pdf
+== 3637_Yıldız_mecmuası_2015_1.pdf 23:39:49
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3637_Yıldız_mecmuası_2015_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3637_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2015_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3637_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2015_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:50
+OCR 23:39:50 3714_Yıldız_mecmuası_2014_2.pdf
+== 3714_Yıldız_mecmuası_2014_2.pdf 23:39:50
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3714_Yıldız_mecmuası_2014_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3714_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3714_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:50
+OCR 23:39:50 3715_Yıldız_mecmuası_2014_3.pdf
+== 3715_Yıldız_mecmuası_2014_3.pdf 23:39:50
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3715_Yıldız_mecmuası_2014_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3715_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3715_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:51
+OCR 23:39:51 3720_Yıldız_mecmuası_2014_4.pdf
+== 3720_Yıldız_mecmuası_2014_4.pdf 23:39:51
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3720_Yıldız_mecmuası_2014_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3720_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3720_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:51
+OCR 23:39:51 3799_Yıldız_mecmuası_1987_2.pdf
+== 3799_Yıldız_mecmuası_1987_2.pdf 23:39:52
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3799_Yıldız_mecmuası_1987_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3799_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3799_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:52
+OCR 23:39:52 3800_Yıldız_mecmuası_1987_3.pdf
+== 3800_Yıldız_mecmuası_1987_3.pdf 23:39:52
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3800_Yıldız_mecmuası_1987_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3800_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3800_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:53
+OCR 23:39:53 3801_Yıldız_mecmuası_1987_4.pdf
+== 3801_Yıldız_mecmuası_1987_4.pdf 23:39:53
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3801_Yıldız_mecmuası_1987_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3801_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3801_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:53
+OCR 23:39:53 3802_Yıldız_mecmuası_1987_5.pdf
+== 3802_Yıldız_mecmuası_1987_5.pdf 23:39:53
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3802_Yıldız_mecmuası_1987_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3802_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3802_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:54
+OCR 23:39:54 3804_Yıldız_mecmuası_1988_1.pdf
+== 3804_Yıldız_mecmuası_1988_1.pdf 23:39:54
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3804_Yıldız_mecmuası_1988_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3804_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3804_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:54
+OCR 23:39:54 3805_Yıldız_mecmuası_1988_2.pdf
+== 3805_Yıldız_mecmuası_1988_2.pdf 23:39:54
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3805_Yıldız_mecmuası_1988_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3805_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3805_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:55
+OCR 23:39:55 3806_Yıldız_mecmuası_1988_3.pdf
+== 3806_Yıldız_mecmuası_1988_3.pdf 23:39:55
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3806_Yıldız_mecmuası_1988_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3806_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3806_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:55
+OCR 23:39:55 3807_Yıldız_mecmuası_1988_4.pdf
+== 3807_Yıldız_mecmuası_1988_4.pdf 23:39:55
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3807_Yıldız_mecmuası_1988_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3807_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3807_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:56
+OCR 23:39:56 3808_Yıldız_mecmuası_1988_5.pdf
+== 3808_Yıldız_mecmuası_1988_5.pdf 23:39:56
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3808_Yıldız_mecmuası_1988_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3808_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3808_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:56
+OCR 23:39:56 3809_Yıldız_mecmuası_1988_6.pdf
+== 3809_Yıldız_mecmuası_1988_6.pdf 23:39:57
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3809_Yıldız_mecmuası_1988_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3809_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3809_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:57
+OCR 23:39:57 3812_Yıldız_mecmuası_1989_1.pdf
+== 3812_Yıldız_mecmuası_1989_1.pdf 23:39:57
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3812_Yıldız_mecmuası_1989_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3812_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3812_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:58
+OCR 23:39:58 3813_Yıldız_mecmuası_1989_2.pdf
+== 3813_Yıldız_mecmuası_1989_2.pdf 23:39:58
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3813_Yıldız_mecmuası_1989_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3813_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3813_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:58
+OCR 23:39:58 3814_Yıldız_mecmuası_1989_3.pdf
+== 3814_Yıldız_mecmuası_1989_3.pdf 23:39:58
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3814_Yıldız_mecmuası_1989_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3814_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3814_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:59
+OCR 23:39:59 3815_Yıldız_mecmuası_1989_4.pdf
+== 3815_Yıldız_mecmuası_1989_4.pdf 23:39:59
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3815_Yıldız_mecmuası_1989_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3815_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3815_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:39:59
+OCR 23:39:59 3816_Yıldız_mecmuası_1989_5.pdf
+== 3816_Yıldız_mecmuası_1989_5.pdf 23:39:59
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3816_Yıldız_mecmuası_1989_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3816_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3816_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:00
+OCR 23:40:00 3817_Yıldız_mecmuası_1989_6.pdf
+== 3817_Yıldız_mecmuası_1989_6.pdf 23:40:00
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3817_Yıldız_mecmuası_1989_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3817_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3817_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:00
+OCR 23:40:00 3818_Yıldız_mecmuası_1990_1.pdf
+== 3818_Yıldız_mecmuası_1990_1.pdf 23:40:01
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3818_Yıldız_mecmuası_1990_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3818_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3818_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:01
+OCR 23:40:01 3819_Yıldız_mecmuası_1990_2.pdf
+== 3819_Yıldız_mecmuası_1990_2.pdf 23:40:01
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3819_Yıldız_mecmuası_1990_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3819_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3819_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:02
+OCR 23:40:02 3820_Yıldız_mecmuası_1990_3.pdf
+== 3820_Yıldız_mecmuası_1990_3.pdf 23:40:02
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3820_Yıldız_mecmuası_1990_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3820_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3820_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:02
+OCR 23:40:02 3821_Yıldız_mecmuası_1990_4.pdf
+== 3821_Yıldız_mecmuası_1990_4.pdf 23:40:02
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3821_Yıldız_mecmuası_1990_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3821_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3821_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:03
+OCR 23:40:03 3822_Yıldız_mecmuası_1990_5.pdf
+== 3822_Yıldız_mecmuası_1990_5.pdf 23:40:03
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3822_Yıldız_mecmuası_1990_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3822_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3822_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:03
+OCR 23:40:03 3823_Yıldız_mecmuası_1990_6.pdf
+== 3823_Yıldız_mecmuası_1990_6.pdf 23:40:03
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3823_Yıldız_mecmuası_1990_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3823_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3823_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:04
+OCR 23:40:04 3824_Yıldız_mecmuası_1991_1.pdf
+== 3824_Yıldız_mecmuası_1991_1.pdf 23:40:04
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3824_Yıldız_mecmuası_1991_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3824_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3824_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:04
+OCR 23:40:05 3825_Yıldız_mecmuası_1991_2.pdf
+== 3825_Yıldız_mecmuası_1991_2.pdf 23:40:05
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3825_Yıldız_mecmuası_1991_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3825_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3825_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:05
+OCR 23:40:05 3826_Yıldız_mecmuası_1991_3.pdf
+== 3826_Yıldız_mecmuası_1991_3.pdf 23:40:05
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3826_Yıldız_mecmuası_1991_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3826_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3826_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:06
+OCR 23:40:06 3827_Yıldız_mecmuası_1991_4.pdf
+== 3827_Yıldız_mecmuası_1991_4.pdf 23:40:06
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3827_Yıldız_mecmuası_1991_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3827_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3827_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:06
+OCR 23:40:06 3828_Yıldız_mecmuası_1991_5.pdf
+== 3828_Yıldız_mecmuası_1991_5.pdf 23:40:06
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3828_Yıldız_mecmuası_1991_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3828_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3828_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:07
+OCR 23:40:07 3829_Yıldız_mecmuası_1991_6.pdf
+== 3829_Yıldız_mecmuası_1991_6.pdf 23:40:07
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3829_Yıldız_mecmuası_1991_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:40:07
+== всё 2026-11-10 23:40:07
+== старт 2026-11-10 23:40:51
+Йылдыз скачан: [exited with code 0]
+с текстом 109, сканов 53
+OCR 23:42:33 3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf
+== 3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf 23:42:33
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\phrase\3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:33
+OCR 23:42:33 4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл.pdf
+== 4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл.pdf 23:42:33
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\phrase\4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4926_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''_'$'\320\240\321\203\321\201\321\207\320\260''-'$'\320\272\321\212\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200\320\264\320\266\320\260''_'$'\321\201\321\221\320\271\320\273''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4926_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''_'$'\320\240\321\203\321\201\321\207\320\260''-'$'\320\272\321\212\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200\320\264\320\266\320\260''_'$'\321\201\321\221\320\271\320\273''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:34
+OCR 23:42:34 4993_Русско-крымскотатарский_разговорник.pdf
+== 4993_Русско-крымскотатарский_разговорник.pdf 23:42:34
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\phrase\4993_Русско-крымскотатарский_разговорник.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4993_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4993_'$'\320\240\321\203\321\201\321\201\320\272\320\276''-'$'\320\272\321\200\321\213\320\274\321\201\320\272\320\276\321\202\320\260\321\202\320\260\321\200\321\201\320\272\320\270\320\271''_'$'\321\200\320\260\320\267\320\263\320\276\320\262\320\276\321\200\320\275\320\270\320\272''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:34
+OCR 23:42:34 3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf
+== 3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf 23:42:34
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\dict\3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:35
+OCR 23:42:35 4774_КТЯ_роднои_2_класс_Часть_2_УП.pdf
+== 4774_КТЯ_роднои_2_класс_Часть_2_УП.pdf 23:42:35
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4774_КТЯ_роднои_2_класс_Часть_2_УП.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4774_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\247\320\260\321\201\321\202\321\214''_2_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4774_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\247\320\260\321\201\321\202\321\214''_2_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:35
+OCR 23:42:35 4775_КТЯ_роднои_2_класс_УП.pdf
+== 4775_КТЯ_роднои_2_класс_УП.pdf 23:42:36
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4775_КТЯ_роднои_2_класс_УП.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4775_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4775_'$'\320\232\320\242\320\257''_'$'\321\200\320\276\320\264\320\275\320\276\320\270''_2_'$'\320\272\320\273\320\260\321\201\321\201''_'$'\320\243\320\237''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:36
+OCR 23:42:36 4776_Литературное_чтение_2_класс_1_64.pdf
+== 4776_Литературное_чтение_2_класс_1_64.pdf 23:42:36
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4776_Литературное_чтение_2_класс_1_64.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4776_'$'\320\233\320\270\321\202\320\265\321\200\320\260\321\202\321\203\321\200\320\275\320\276\320\265''_'$'\321\207\321\202\320\265\320\275\320\270\320\265''_2_'$'\320\272\320\273\320\260\321\201\321\201''_1_64.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4776_'$'\320\233\320\270\321\202\320\265\321\200\320\260\321\202\321\203\321\200\320\275\320\276\320\265''_'$'\321\207\321\202\320\265\320\275\320\270\320\265''_2_'$'\320\272\320\273\320\260\321\201\321\201''_1_64.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:37
+OCR 23:42:37 4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым.pdf
+== 4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым.pdf 23:42:37
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4778_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_6_'$'\321\201\321\213\320\275\321\213\321\204''_1-'$'\320\275\320\264\320\266\320\270''_'$'\320\272\321\212\321\213\321\201\321\213\320\274''.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4778_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_6_'$'\321\201\321\213\320\275\321\213\321\204''_1-'$'\320\275\320\264\320\266\320\270''_'$'\320\272\321\212\321\213\321\201\321\213\320\274''.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:37
+OCR 23:42:37 4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5.pdf
+== 4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5.pdf 23:42:37
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\edu\4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/4887_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\220''_'$'\320\220\320\273\320\270\320\265\320\262\320\260''_'$'\320\233''_'$'\320\220''_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\230''_'$'\320\220''_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/4887_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\220''_'$'\320\220\320\273\320\270\320\265\320\262\320\260''_'$'\320\233''_'$'\320\220''_'$'\320\234\320\265\320\274\320\265\321\202\320\276\320\262''_'$'\320\230''_'$'\320\220''_'$'\320\232\321\212\321\213\321\200\321\213\320\274\321\202\320\260\321\202\320\260\321\200''_'$'\321\202\320\270\320\273\320\270''_'$'\321\202\321\203\320\262\320\263\321\212\320\260\320\275''_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:38
+OCR 23:42:38 3733_Armanciq_140.pdf
+== 3733_Armanciq_140.pdf 23:42:38
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\armanciq_test\3733_Armanciq_140.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3733_Armanciq_140.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3733_Armanciq_140.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:38
+OCR 23:42:38 3346_Yıldız_mecmuası_2019_2.pdf
+== 3346_Yıldız_mecmuası_2019_2.pdf 23:42:38
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3346_Yıldız_mecmuası_2019_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3346_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3346_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:39
+OCR 23:42:39 3355_Yıldız_mecmuası_2017_5_239.pdf
+== 3355_Yıldız_mecmuası_2017_5_239.pdf 23:42:39
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3355_Yıldız_mecmuası_2017_5_239.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3355_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_5_239.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3355_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_5_239.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:39
+OCR 23:42:39 3370_Yıldız_mecmuası_2019_1.pdf
+== 3370_Yıldız_mecmuası_2019_1.pdf 23:42:40
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3370_Yıldız_mecmuası_2019_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3370_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3370_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:40
+OCR 23:42:40 3380_Yıldız_mecmuası_2018_6.pdf
+== 3380_Yıldız_mecmuası_2018_6.pdf 23:42:40
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3380_Yıldız_mecmuası_2018_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3380_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3380_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:40
+OCR 23:42:40 3401_Yıldız_mecmuası_2018_5.pdf
+== 3401_Yıldız_mecmuası_2018_5.pdf 23:42:41
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3401_Yıldız_mecmuası_2018_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3401_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3401_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:41
+OCR 23:42:41 3414_Yıldız_mecmuası_2018_4.pdf
+== 3414_Yıldız_mecmuası_2018_4.pdf 23:42:41
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3414_Yıldız_mecmuası_2018_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3414_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3414_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:42
+OCR 23:42:42 3440_Yıldız_mecmuası_2018_1.pdf
+== 3440_Yıldız_mecmuası_2018_1.pdf 23:42:42
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3440_Yıldız_mecmuası_2018_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3440_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3440_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:42
+OCR 23:42:42 3448_Yıldız_mecmuası_2018_3.pdf
+== 3448_Yıldız_mecmuası_2018_3.pdf 23:42:42
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3448_Yıldız_mecmuası_2018_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3448_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3448_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:43
+OCR 23:42:43 3463_Yıldız_mecmuası_2018_2.pdf
+== 3463_Yıldız_mecmuası_2018_2.pdf 23:42:43
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3463_Yıldız_mecmuası_2018_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3463_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3463_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:43
+OCR 23:42:43 3609_Yıldız_mecmuası_2017_6.pdf
+== 3609_Yıldız_mecmuası_2017_6.pdf 23:42:43
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3609_Yıldız_mecmuası_2017_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3609_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3609_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:44
+OCR 23:42:44 3637_Yıldız_mecmuası_2015_1.pdf
+== 3637_Yıldız_mecmuası_2015_1.pdf 23:42:44
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3637_Yıldız_mecmuası_2015_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3637_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2015_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3637_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2015_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:44
+OCR 23:42:45 3714_Yıldız_mecmuası_2014_2.pdf
+== 3714_Yıldız_mecmuası_2014_2.pdf 23:42:45
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3714_Yıldız_mecmuası_2014_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3714_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3714_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:45
+OCR 23:42:45 3715_Yıldız_mecmuası_2014_3.pdf
+== 3715_Yıldız_mecmuası_2014_3.pdf 23:42:45
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3715_Yıldız_mecmuası_2014_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3715_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3715_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:46
+OCR 23:42:46 3720_Yıldız_mecmuası_2014_4.pdf
+== 3720_Yıldız_mecmuası_2014_4.pdf 23:42:46
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3720_Yıldız_mecmuası_2014_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3720_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3720_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:46
+OCR 23:42:46 3799_Yıldız_mecmuası_1987_2.pdf
+== 3799_Yıldız_mecmuası_1987_2.pdf 23:42:46
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3799_Yıldız_mecmuası_1987_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3799_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3799_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:47
+OCR 23:42:47 3800_Yıldız_mecmuası_1987_3.pdf
+== 3800_Yıldız_mecmuası_1987_3.pdf 23:42:47
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3800_Yıldız_mecmuası_1987_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3800_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3800_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:47
+OCR 23:42:47 3801_Yıldız_mecmuası_1987_4.pdf
+== 3801_Yıldız_mecmuası_1987_4.pdf 23:42:47
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3801_Yıldız_mecmuası_1987_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3801_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3801_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:48
+OCR 23:42:48 3802_Yıldız_mecmuası_1987_5.pdf
+== 3802_Yıldız_mecmuası_1987_5.pdf 23:42:48
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3802_Yıldız_mecmuası_1987_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3802_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3802_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:48
+OCR 23:42:48 3804_Yıldız_mecmuası_1988_1.pdf
+== 3804_Yıldız_mecmuası_1988_1.pdf 23:42:49
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3804_Yıldız_mecmuası_1988_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3804_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3804_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:49
+OCR 23:42:49 3805_Yıldız_mecmuası_1988_2.pdf
+== 3805_Yıldız_mecmuası_1988_2.pdf 23:42:49
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3805_Yıldız_mecmuası_1988_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3805_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3805_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:50
+OCR 23:42:50 3806_Yıldız_mecmuası_1988_3.pdf
+== 3806_Yıldız_mecmuası_1988_3.pdf 23:42:50
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3806_Yıldız_mecmuası_1988_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3806_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3806_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:50
+OCR 23:42:50 3807_Yıldız_mecmuası_1988_4.pdf
+== 3807_Yıldız_mecmuası_1988_4.pdf 23:42:50
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3807_Yıldız_mecmuası_1988_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3807_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3807_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:51
+OCR 23:42:51 3808_Yıldız_mecmuası_1988_5.pdf
+== 3808_Yıldız_mecmuası_1988_5.pdf 23:42:51
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3808_Yıldız_mecmuası_1988_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3808_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3808_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:51
+OCR 23:42:51 3809_Yıldız_mecmuası_1988_6.pdf
+== 3809_Yıldız_mecmuası_1988_6.pdf 23:42:51
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3809_Yıldız_mecmuası_1988_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3809_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3809_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:52
+OCR 23:42:52 3812_Yıldız_mecmuası_1989_1.pdf
+== 3812_Yıldız_mecmuası_1989_1.pdf 23:42:52
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3812_Yıldız_mecmuası_1989_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3812_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3812_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:52
+OCR 23:42:52 3813_Yıldız_mecmuası_1989_2.pdf
+== 3813_Yıldız_mecmuası_1989_2.pdf 23:42:53
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3813_Yıldız_mecmuası_1989_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3813_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3813_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:53
+OCR 23:42:53 3814_Yıldız_mecmuası_1989_3.pdf
+== 3814_Yıldız_mecmuası_1989_3.pdf 23:42:53
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3814_Yıldız_mecmuası_1989_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3814_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3814_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:53
+OCR 23:42:54 3815_Yıldız_mecmuası_1989_4.pdf
+== 3815_Yıldız_mecmuası_1989_4.pdf 23:42:54
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3815_Yıldız_mecmuası_1989_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3815_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3815_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:54
+OCR 23:42:54 3816_Yıldız_mecmuası_1989_5.pdf
+== 3816_Yıldız_mecmuası_1989_5.pdf 23:42:54
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3816_Yıldız_mecmuası_1989_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3816_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3816_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:55
+OCR 23:42:55 3817_Yıldız_mecmuası_1989_6.pdf
+== 3817_Yıldız_mecmuası_1989_6.pdf 23:42:55
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3817_Yıldız_mecmuası_1989_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3817_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3817_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:55
+OCR 23:42:55 3818_Yıldız_mecmuası_1990_1.pdf
+== 3818_Yıldız_mecmuası_1990_1.pdf 23:42:55
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3818_Yıldız_mecmuası_1990_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3818_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3818_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:56
+OCR 23:42:56 3819_Yıldız_mecmuası_1990_2.pdf
+== 3819_Yıldız_mecmuası_1990_2.pdf 23:42:56
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3819_Yıldız_mecmuası_1990_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3819_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3819_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:56
+OCR 23:42:56 3820_Yıldız_mecmuası_1990_3.pdf
+== 3820_Yıldız_mecmuası_1990_3.pdf 23:42:57
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3820_Yıldız_mecmuası_1990_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3820_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3820_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:57
+OCR 23:42:57 3821_Yıldız_mecmuası_1990_4.pdf
+== 3821_Yıldız_mecmuası_1990_4.pdf 23:42:57
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3821_Yıldız_mecmuası_1990_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3821_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3821_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:57
+OCR 23:42:58 3822_Yıldız_mecmuası_1990_5.pdf
+== 3822_Yıldız_mecmuası_1990_5.pdf 23:42:58
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3822_Yıldız_mecmuası_1990_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3822_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3822_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:58
+OCR 23:42:58 3823_Yıldız_mecmuası_1990_6.pdf
+== 3823_Yıldız_mecmuası_1990_6.pdf 23:42:58
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3823_Yıldız_mecmuası_1990_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3823_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3823_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:59
+OCR 23:42:59 3824_Yıldız_mecmuası_1991_1.pdf
+== 3824_Yıldız_mecmuası_1991_1.pdf 23:42:59
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3824_Yıldız_mecmuası_1991_1.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3824_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_1.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3824_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_1.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:42:59
+OCR 23:42:59 3825_Yıldız_mecmuası_1991_2.pdf
+== 3825_Yıldız_mecmuası_1991_2.pdf 23:42:59
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3825_Yıldız_mecmuası_1991_2.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3825_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_2.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3825_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_2.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:43:00
+OCR 23:43:00 3826_Yıldız_mecmuası_1991_3.pdf
+== 3826_Yıldız_mecmuası_1991_3.pdf 23:43:00
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3826_Yıldız_mecmuası_1991_3.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3826_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_3.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3826_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_3.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:43:00
+OCR 23:43:00 3827_Yıldız_mecmuası_1991_4.pdf
+== 3827_Yıldız_mecmuası_1991_4.pdf 23:43:00
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3827_Yıldız_mecmuası_1991_4.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3827_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_4.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3827_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_4.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:43:01
+OCR 23:43:01 3828_Yıldız_mecmuası_1991_5.pdf
+== 3828_Yıldız_mecmuası_1991_5.pdf 23:43:01
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3828_Yıldız_mecmuası_1991_5.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3828_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_5.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3828_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_5.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:43:01
+OCR 23:43:02 3829_Yıldız_mecmuası_1991_6.pdf
+== 3829_Yıldız_mecmuası_1991_6.pdf 23:43:02
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+  File "C:\Users\Salvador\AppData\Local\Programs\Python\Python311\Lib\site-packages\pymupdf\__init__.py", line 3022, in __init__
+    raise FileNotFoundError(f"no such file: '{filename}'")
+pymupdf.FileNotFoundError: no such file: 'D:/Claude/ct_mt/sources/anayurt\yildiz\3829_Yıldız_mecmuası_1991_6.pdf'
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_6.pdf/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_6.pdf/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 23:43:02
+== всё 2026-11-10 23:43:02
+== старт 2026-11-11 01:02:10
+Йылдыз скачан: [exited with code 0]

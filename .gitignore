@@ -5,3 +5,4 @@ __pycache__/
 kaggle/out*/
 sources/anayurt/**/*.pdf
 sources/anayurt/catalog.json
+kaggle/dataset/*.tsv
