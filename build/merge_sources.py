@@ -19,7 +19,7 @@ import pymorphy3
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, "D:/Claude/ct_morph")
-from ct_morph.analyzer import default  # noqa: E402
+from ct_morph.analyzer import default, is_known  # noqa: E402
 
 AN, MORPH = default(), pymorphy3.MorphAnalyzer()
 WORD = re.compile(r"[А-Яа-яЁё]+(?:-[А-Яа-яЁё]+)*")
@@ -52,7 +52,7 @@ def kt_ratio(s):
     for w in ws:
         if w not in _kt:
             a = AN.analyze(w, 1)
-            _kt[w] = bool(a) and a[0].lemma is not None and not a[0].notes
+            _kt[w] = bool(a) and is_known(a[0])
     return sum(_kt[w] for w in ws) / len(ws)
 
 
