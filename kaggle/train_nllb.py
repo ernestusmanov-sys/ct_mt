@@ -23,7 +23,7 @@ import sacrebleu
 import torch
 from torch.utils.data import Dataset
 from transformers import (AutoModelForSeq2SeqLM, AutoTokenizer, DataCollatorForSeq2Seq, Seq2SeqTrainer,
-                          Seq2SeqTrainingArguments)
+                          Seq2SeqTrainingArguments, TrainerCallback)
 
 MODEL = os.environ.get("BASE_MODEL", "facebook/nllb-200-distilled-600M")
 KT_CODE = os.environ.get("KT_CODE", "crh_Latn")
@@ -100,37 +100,113 @@ else:
     json.dump(before, open(before_path, "w", encoding="utf-8"), ensure_ascii=False)
 report = {"base_model": MODEL, "kt_code": KT_CODE, "sizes": {k: len(v) for k, v in split.items()}, "before": before}
 
-# Продолжение после обрыва: чекпойнты только с весами (~1,2 ГБ, умещаются на Диске), оптимизатор начинается
-# заново, а эпох остаётся столько, сколько не дошли (по global_step из trainer_state.json).
+# Продолжение после обрыва. Чекпойнты на Диске (CKPT) — только веса в fp16 (~1,15 ГБ) в папке
+# checkpoint-<ВСЕГО шагов> + progress.json; оптимизатор после обрыва начинается заново, эпох остаётся столько,
+# сколько не дошли. Сам Trainer пишет на локальный диск Colab (LOCAL_CKPT), а колбэк DriveSync копирует веса
+# на Диск и удаляет прежнюю копию НАВСЕГДА через Drive API (удаление через смонтированный Диск кладёт 2 ГБ
+# в корзину, корзина занимает место — так в раунде 2 Диск забился и сохранения перестали доезжать).
+# INIT_MODEL — с чего начинать, если чекпойнтов ещё нет (например, веса прошлого раунда).
+SAVE_STEPS = int(os.environ.get("SAVE_STEPS", "3000"))
+LOCAL_CKPT = os.environ.get("LOCAL_CKPT")  # задан → Trainer пишет сюда, на Диск идёт только DriveSync
 epochs_left, done_steps = EPOCHS, 0
-ckpts = sorted(glob.glob(f"{CKPT}/checkpoint-*"), key=lambda p: int(p.rsplit("-", 1)[1]))
 steps_per_epoch = (2 * len(split["train"]) + BATCH - 1) // BATCH
-base_file = f"{CKPT}/steps_before_this_run.txt"  # шаги прошлых запусков: у каждого продолжения счёт с нуля
-if ckpts:
+
+
+def _total(p):
+    pj = f"{p}/progress.json"
+    return json.load(open(pj))["total_steps"] if os.path.exists(pj) else int(p.rsplit("-", 1)[1])
+
+
+ckpts = sorted((p for p in glob.glob(f"{CKPT}/checkpoint-*") if os.path.exists(f"{p}/config.json")), key=_total)
+if ckpts and os.path.exists(f"{ckpts[-1]}/progress.json"):
+    done_steps = _total(ckpts[-1])
+elif ckpts:  # чекпойнт старого вида (раунд 2): шаги прошлых запусков в steps_before_this_run.txt
     st = json.load(open(f"{ckpts[-1]}/trainer_state.json", encoding="utf-8"))
+    base_file = f"{CKPT}/steps_before_this_run.txt"
     base = int(open(base_file).read()) if os.path.exists(base_file) else 0
     done_steps = base + st.get("global_step", 0)
     open(base_file, "w").write(str(done_steps))
+if ckpts:
     epochs_left = max(0.2, EPOCHS - done_steps / steps_per_epoch)
-    model = AutoModelForSeq2SeqLM.from_pretrained(ckpts[-1])
+    model = AutoModelForSeq2SeqLM.from_pretrained(ckpts[-1], torch_dtype=torch.float32)
     print(f"продолжаю с {ckpts[-1]}: пройдено ~{done_steps} шагов, осталось эпох {epochs_left:.2f}", flush=True)
+elif os.environ.get("INIT_MODEL"):
+    model = AutoModelForSeq2SeqLM.from_pretrained(os.environ["INIT_MODEL"], torch_dtype=torch.float32)
+    print("начинаю с весов", os.environ["INIT_MODEL"], flush=True)
 model.to(dev)
+report["init_model"] = os.environ.get("INIT_MODEL")
+
+_drive = None
+
+
+def drive_rm(path):
+    """Удалить файл/папку на Диске навсегда, минуя корзину. Без Drive API — обычное удаление (в корзину)."""
+    global _drive
+    try:
+        if _drive is None:
+            from googleapiclient.discovery import build
+            _drive = build("drive", "v3", cache_discovery=False)
+        pid = "root"
+        for part in path.split("/MyDrive/", 1)[1].strip("/").split("/"):
+            q = f"name='{part}' and '{pid}' in parents and trashed=false"
+            found = _drive.files().list(q=q, fields="files(id)").execute()["files"]
+            if not found:
+                return
+            pid = found[0]["id"]
+        _drive.files().delete(fileId=pid).execute()
+        print("удалено с Диска навсегда:", path, flush=True)
+    except Exception as e:  # нет авторизации и т. п.
+        print("Drive API недоступен (", repr(e)[:120], ") — удаляю обычным способом, в корзину", flush=True)
+        shutil.rmtree(path, ignore_errors=True)
+
+
+class DriveSync(TrainerCallback):
+    def on_save(self, args, state, control, **kw):
+        from safetensors.torch import load_file, save_file
+        src = f"{args.output_dir}/checkpoint-{state.global_step}"
+        total = done_steps + state.global_step
+        dst = f"{CKPT}/checkpoint-{total}"
+        # Сначала убрать прежнюю копию: на Диске места на две нет. Если сессия оборвётся в этот момент —
+        # теряется один интервал сохранения, не больше.
+        for old in glob.glob(f"{CKPT}/checkpoint-*"):
+            if old != dst:
+                drive_rm(old)
+        os.makedirs(dst, exist_ok=True)
+        sd = {k: v.half().contiguous() for k, v in load_file(f"{src}/model.safetensors").items()}
+        save_file(sd, f"{dst}/model.safetensors", metadata={"format": "pt"})
+        del sd
+        for f in ("config.json", "generation_config.json"):
+            if os.path.exists(f"{src}/{f}"):
+                shutil.copy(f"{src}/{f}", dst)
+        json.dump({"total_steps": total, "time": time.strftime("%F %T")}, open(f"{dst}/progress.json", "w"))
+        print(f"сохранено на Диск: {dst}", flush=True)
+
 
 args = Seq2SeqTrainingArguments(
-    output_dir=CKPT, per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
-    learning_rate=LR, num_train_epochs=epochs_left, warmup_steps=0 if ckpts else int(0.03 * steps_per_epoch * EPOCHS),
+    output_dir=LOCAL_CKPT or CKPT, per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
+    learning_rate=LR, num_train_epochs=epochs_left,
+    warmup_steps=0 if ckpts else int(0.03 * steps_per_epoch * (1 if os.environ.get("INIT_MODEL") else EPOCHS)),
     weight_decay=0.01, lr_scheduler_type="linear",
-    fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=3000, save_strategy="steps", save_steps=3000,
-    save_total_limit=1, save_only_model=True, report_to=[], logging_steps=200, dataloader_num_workers=2)
+    fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=SAVE_STEPS, save_strategy="steps",
+    save_steps=SAVE_STEPS, save_total_limit=1, save_only_model=True, report_to=[], logging_steps=200,
+    dataloader_num_workers=2)
 trainer = Seq2SeqTrainer(model=model, args=args, train_dataset=Pairs(split["train"]), eval_dataset=Pairs(split["dev"]),
-                         data_collator=DataCollatorForSeq2Seq(tok, model=model), processing_class=tok)
+                         data_collator=DataCollatorForSeq2Seq(tok, model=model), processing_class=tok,
+                         callbacks=[DriveSync()] if LOCAL_CKPT else None)
 t0 = time.time()
 trainer.train()
 report["train_minutes"] = round((time.time() - t0) / 60, 1)
 report["after"] = evaluate(split["test"], "после")
 
-model.half().save_pretrained(f"{OUT}/model")
-tok.save_pretrained(f"{OUT}/model")
+if LOCAL_CKPT:  # места на Диске на чекпойнт + итоговую модель нет: сначала модель локально, потом замена
+    model.half().save_pretrained(f"{LOCAL_CKPT}/final")
+    tok.save_pretrained(f"{LOCAL_CKPT}/final")
+    for old in glob.glob(f"{CKPT}/checkpoint-*"):
+        drive_rm(old)
+    shutil.copytree(f"{LOCAL_CKPT}/final", f"{OUT}/model", dirs_exist_ok=True)
+else:
+    model.half().save_pretrained(f"{OUT}/model")
+    tok.save_pretrained(f"{OUT}/model")
 json.dump(report, open(f"{OUT}/report.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 if not os.environ.get("CKPT_DIR"): shutil.rmtree(f"{OUT}/ckpt", ignore_errors=True)  # промежуточные чекпойнты не нужны в выдаче
 print("ГОТОВО", report["train_minutes"], "мин", flush=True)
