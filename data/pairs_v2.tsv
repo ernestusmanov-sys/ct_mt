@@ -44,8 +44,8 @@ kt	ru	source	group	split
 къырымтатар халкъ авасы	крымскотатарская народная мелодия	lugat_examples	lugat:142	train
 ав-ав этмек	гавкать	lugat_examples	lugat:144	train
 бу ер авадар ер	это место хорошо проветривается	lugat_examples	lugat:145	train
-авалап устюне атылмакъ	диал. набрасываться с лаем	lugat_examples	lugat:148	test
-не, копек киби, авалайсынъ?	диал. что ты лаешь, как собака?	lugat_examples	lugat:148	test
+авалап устюне атылмакъ	набрасываться с лаем	lugat_examples	lugat:148	test
+не, копек киби, авалайсынъ?	что ты лаешь, как собака?	lugat_examples	lugat:148	test
 аваланып кельмек	проветриться	lugat_examples	lugat:154	train
 оданы авалатмакъ	проветрить комнату	lugat_examples	lugat:159	train
 авалатып оламамакъ	не мочь проветрить	lugat_examples	lugat:159	train
@@ -1489,8 +1489,8 @@ kt	ru	source	group	split
 солгъа дён!	налево!	lugat_examples	lugat:6428	train
 кериге дёнмек	возвращаться, вернуться обратно	lugat_examples	lugat:6428	train
 фуртуна къасыргъагъа дёнди	шторм перешёл в ураган	lugat_examples	lugat:6432	train
-учь дёнюмлик ер	участок земли в три дёнюма	lugat_examples	lugat:6433	dev
-эки дёнюмлик урлукъ къалды	семян осталось на два дёнюма	lugat_examples	lugat:6433	dev
+учь дёнюмлик ер	участок земли в три дёнюма	lugat_examples	lugat:6433	bad
+эки дёнюмлик урлукъ къалды	семян осталось на два дёнюма	lugat_examples	lugat:6433	bad
 шансыны денъемек	испытывать своё счастье	lugat_examples	lugat:6436	train
 денъизалты алеми	подводный мир	lugat_examples	lugat:6439	train
 денъизджилер окъув юрту	мореходное училище	lugat_examples	lugat:6441	test
@@ -3401,7 +3401,7 @@ kt	ru	source	group	split
 культивация япмакъ	культивировать	lugat_examples	lugat:11775	train
 культивация япма	культивирование	lugat_examples	lugat:11775	train
 культюс топракъ	подзолистая почва	lugat_examples	lugat:11777	train
-башына кульфат тюшмек	случитья горю, несчастью	lugat_examples	lugat:11778	test
+башына кульфат тюшмек	случитья горю, несчастью	lugat_examples	lugat:11778	bad
 башымызгъа кульфат тюшти	нас постигли трудности	lugat_examples	lugat:11778	test
 берги кульфатты	налоговое бремя	lugat_examples	lugat:11778	train
 алтын кульчеси	слиток золота	lugat_examples	lugat:11781	train
@@ -3785,7 +3785,7 @@ kt	ru	source	group	split
 бурну къанай	у него из носа идёт кровь	lugat_examples	lugat:12507	train
 къуш къанаты	крыло птицы	lugat_examples	lugat:12512	train
 къанат къакъмакъ	махать крыльями	lugat_examples	lugat:12512	train
-къанатларыны къакъмайып учмакъ	парить	lugat_examples	lugat:12512	dev
+къанатларыны къакъмайып учмакъ	парить	lugat_examples	lugat:12512	bad
 учакъ къанаты	крыло самолёта	lugat_examples	lugat:12512	train
 пенджере къанатлары	створки окна	lugat_examples	lugat:12512	train
 къалын къанат	толстый канат	lugat_examples	lugat:12513	train
@@ -6150,7 +6150,7 @@ kt	ru	source	group	split
 бу креслода отурмасы онъайтлы	в этом кресле удобно сидеть	lugat_examples	lugat:17410	train
 онъалмаз хасталыкъ	неизлечимая болезнь	lugat_examples	lugat:17416	train
 хаста онъалды	диал. больной выздоровел	lugat_examples	lugat:17417	train
-онынъ иши онъалды	диал. у него дела пошли на лад	lugat_examples	lugat:17417	test
+онынъ иши онъалды	у него дела пошли на лад	lugat_examples	lugat:17417	test
 онълу-соллу урмакъ	дать пощёчины по обеим щекам	lugat_examples	lugat:17426	train
 бундан онъарсынъ	это тебе впрок пойдёт	lugat_examples	lugat:17437	train
 опкъа келе	отзывается на ласку	lugat_examples	lugat:17442	train
@@ -6737,7 +6737,7 @@ kt	ru	source	group	split
 тарихте шахыснынъ ролю	роль личности в истории	lugat_examples	lugat:19636	train
 ильмий-фантастик роман	научно-фантастический роман	lugat_examples	lugat:19640	train
 руум учты	я изменился в лице	lugat_examples	lugat:19656	train
-Омар Хайямнынъ рубаилери	рубаи Омара Хайяма	lugat_examples	lugat:19658	dev
+Омар Хайямнынъ рубаилери	рубаи Омара Хайяма	lugat_examples	lugat:19658	bad
 буюк рузгяр	большое хозяйство	lugat_examples	lugat:19674	train
 румын тили	румынский язык	lugat_examples	lugat:19683	train
 русвай олмакъ	опозориться, осрамится	lugat_examples	lugat:19688	train
@@ -7077,7 +7077,7 @@ kt	ru	source	group	split
 тюп сары	нижние листья табака	lugat_examples	lugat:20461	train
 сары туруп	бот. репа	lugat_examples	lugat:20461	train
 сары боздургъан	бот. сорт груш	lugat_examples	lugat:20461	train
-сарылтым къырмызы антер	изжелта-красное платье	lugat_examples	lugat:20470	dev
+сарылтым къырмызы антер	изжелта-красное платье	lugat_examples	lugat:20470	bad
 сарылыджы сакъ	бот. стебель вьющийся	lugat_examples	lugat:20472	train
 сарылыкънен хасталанмакъ	заболеть желтухой	lugat_examples	lugat:20473	train
 отьмек къурусыны сарымсакъламакъ	натирать чесноком горбушку хлеба	lugat_examples	lugat:20477	train
@@ -7629,7 +7629,7 @@ kt	ru	source	group	split
 “Сыра-сыра джезвелер къайнаюр, къайнаюр”	рядами стоят и кипят кофейники	lugat_examples	lugat:22415	train
 сырат копрю къылдан индже, къылычтан кескиндир	мост, ведущий в рай, тоньше волоса, острее кинжала	lugat_examples	lugat:22416	train
 сыраджа оту	бот. норичник	lugat_examples	lugat:22418	train
-“Мен бир сарай яптырдым, чевреси сырма”	я построил дворец с узорами по краям	lugat_examples	lugat:22445	dev
+“Мен бир сарай яптырдым, чевреси сырма”	я построил дворец с узорами по краям	lugat_examples	lugat:22445	bad
 сырмаджылыкънен огърашмакъ	заниматься золотошвейным ремеслом	lugat_examples	lugat:22458	train
 сырф къаве	натуральный кофе	lugat_examples	lugat:22468	train
 сырф сюттен япылгъан	изготовлен из натураль­ного молока	lugat_examples	lugat:22468	train
@@ -7805,7 +7805,7 @@ kt	ru	source	group	split
 таказа этмек	упрекать, укорять кого, делать выговор	lugat_examples	lugat:22925	train
 такбих этмек	не одобрять, порицать, осуждать, считать плохим	lugat_examples	lugat:22927	train
 ыргъакъ такили	орн. сорокопут	lugat_examples	lugat:22930	train
-„Такинам тайды таштан, фырлантам учты баштан”	соскользнула моя нога с камня, и с головы моей слетела фирланта	lugat_examples	lugat:22931	dev
+„Такинам тайды таштан, фырлантам учты баштан”	соскользнула моя нога с камня, и с головы моей слетела фирланта	lugat_examples	lugat:22931	bad
 такос пите	твёрдая лепёшка из простого теста без масла	lugat_examples	lugat:22934	train
 маса такъвими	настольный календарь	lugat_examples	lugat:22957	train
 саифеленген такъвим	перекидной календарь	lugat_examples	lugat:22957	train
@@ -8338,7 +8338,7 @@ kt	ru	source	group	split
 тизгинлерни элинде тутмакъ	держать в ежовых рукавицах кого	lugat_examples	lugat:24592	train
 тизилишип ятмакъ	лежать рядышком рядами	lugat_examples	lugat:24603	train
 турналар тизим топлай	журавли сбиваются в вереницу	lugat_examples	lugat:24608	train
-тизме муреккеп джумле	сложно-сочинённое предложение	lugat_examples	lugat:24610	dev
+тизме муреккеп джумле	сложно-сочинённое предложение	lugat_examples	lugat:24610	bad
 тизме багълайыджы	сочинительный союз	lugat_examples	lugat:24610	train
 тиз-тизге отурмакъ	сидеть колено к колену	lugat_examples	lugat:24614	train
 тийгичлер	щупальца	lugat_examples	lugat:24622	train
@@ -8597,7 +8597,7 @@ kt	ru	source	group	split
 копчекли трактор	колёсный трактор	lugat_examples	lugat:25327	train
 тыртырлы трактор	гусеничный трактор	lugat_examples	lugat:25327	train
 лыжа трамплини	лыжный трамплин	lugat_examples	lugat:25332	train
-трамплинден лыжаларнен сычравлар	прижки на лыжах с трамплина	lugat_examples	lugat:25332	dev
+трамплинден лыжаларнен сычравлар	прижки на лыжах с трамплина	lugat_examples	lugat:25332	bad
 транк этип бир шейни ортагъа къойды	неожиданно поставил на стол какой-то предмет	lugat_examples	lugat:25334	train
 парани транк этип бермек	выложить чистоганом	lugat_examples	lugat:25334	train
 Трапазан фындыгъы	фундук трапезундский	lugat_examples	lugat:25350	train
@@ -8697,7 +8697,7 @@ kt	ru	source	group	split
 туякълы айванлар	био. копытные	lugat_examples	lugat:25725	train
 чифт туякълылар	био. парнокопытные	lugat_examples	lugat:25725	train
 тфу санъа	тьфу на тебя	lugat_examples	lugat:25729	train
-тфу-тфу, козюм тиймесин!	тьфу-тьфу, чтоб не сглазить	lugat_examples	lugat:25730	dev
+тфу-тфу, козюм тиймесин!	тьфу-тьфу, чтоб не сглазить	lugat_examples	lugat:25730	bad
 тыгъыз токъума	плотная ткань	lugat_examples	lugat:25734	train
 онынъ тыгъыз адалелери бар	у него мускулы упругие	lugat_examples	lugat:25734	train
 тыгъыз ава	тех. сжатый воздух	lugat_examples	lugat:25734	train
@@ -8950,7 +8950,7 @@ kt	ru	source	group	split
 универсаль васыта	универсальное средство	lugat_examples	lugat:26642	train
 унификация этмек	унифицировать	lugat_examples	lugat:26648	train
 унификация олмакъ	унифицироваться	lugat_examples	lugat:26648	train
-мени унну горип, дегирменджи беллейсинъ ёкъсам?	диал. погов. если я извозился в муке, ты думаешь, что я мельник?	lugat_examples	lugat:26664	dev
+мени унну горип, дегирменджи беллейсинъ ёкъсам?	диал. погов. если я извозился в муке, ты думаешь, что я мельник?	lugat_examples	lugat:26664	bad
 иляч алмагъа унутма	не забудь купить лекарство	lugat_examples	lugat:26668	train
 мен сени бир вакъыт унутмам	я тебя никогда не забуду	lugat_examples	lugat:26668	train
 унутма мени	бот. незабудка	lugat_examples	lugat:26668	train
@@ -11692,7 +11692,7 @@ kt	ru	source	group	split
 къайнакънен битиштирмек	сварить	lugat_examples	lugat:34125	train
 биткен бир алдап	вконец измученный	lugat_examples	lugat:34129	train
 2.: биткен бир сеснен	упавшим голосом	lugat_examples	lugat:34129	train
-айтыл­гъан фикирнинъ биткенлиги	завершённость высказывания	lugat_examples	lugat:34130	dev
+айтылгъан фикирнинъ биткенлиги	завершённость высказывания	lugat_examples	lugat:34130	dev
 биткилер	растения	lugat_examples	lugat:34131	train
 битмез олмакъ	не кончаться	lugat_examples	lugat:34134	train
 битмез-тюкенмез давалар	нескончаемые споры	lugat_examples	lugat:34136	train
@@ -11945,7 +11945,7 @@ kt	ru	source	group	split
 быдыр-быдыр лаф этмек	лопотать, тарахтеть без умолку	lugat_examples	lugat:34817	train
 етер, быкътым	хватит с меня, я сыт по горло	lugat_examples	lugat:34825	train
 бундан быкътым-усандым	это у меня навязло в зубах	lugat_examples	lugat:34827	train
-бореклер быкъыр-быкъыр ягъ ичинде къайнай эди	диал. пирожки жарятся в кипящем масле	lugat_examples	lugat:34828	test
+бореклер быкъыр-быкъыр ягъ ичинде къайнай эди	пирожки жарятся в кипящем масле	lugat_examples	lugat:34828	test
 былдырджын къылавузы	зоол. коростель	lugat_examples	lugat:34834	train
 былтырдан берли	с прошлого года	lugat_examples	lugat:34838	train
 былтырки	прошлогодний	lugat_examples	lugat:34838	train
@@ -12065,7 +12065,7 @@ kt	ru	source	group	split
 предметлерни автоген усулынен къурама	автогенная сварка	lugat_examples	lugat:35034	train
 бермек	давать автограф автограф	lugat_examples	lugat:35035	train
 алмакъ	брать автограф автограф	lugat_examples	lugat:35035	train
-автографы автографлар джыймакъ	собирать	lugat_examples	lugat:35035	test
+автографы автографлар джыймакъ	собирать	lugat_examples	lugat:35035	bad
 материалы автографик материаллар	автографические	lugat_examples	lugat:35036	train
 автомобиль ёллары идареси	автодорожное управление	lugat_examples	lugat:35042	train
 истисалнынъ автоматизациясы	автоматизация производства	lugat_examples	lugat:35058	train
@@ -12075,13 +12075,13 @@ kt	ru	source	group	split
 автоматик телефон станциясы	автоматическая телефонная станция	lugat_examples	lugat:35061	train
 ихтиярсыз этильген арекетлер	автоматические движения	lugat_examples	lugat:35061	train
 ичюн бельгиленген	автомат	lugat_examples	lugat:35063	train
-автомобиль автомобильге отурмакъ	сесть в	lugat_examples	lugat:35068	dev
+автомобиль автомобильге отурмакъ	сесть в	lugat_examples	lugat:35068	bad
 енгиль автомобиль	легковой автомобиль	lugat_examples	lugat:35068	train
-автомобиль юк автомобили	грузовой	lugat_examples	lugat:35068	dev
-автомобиль санитар автомобили	санитарный	lugat_examples	lugat:35068	dev
-ёлсуз ерде юрьген автомобиль	автомобиль-вездеход	lugat_examples	lugat:35068	dev
-автомобиль ярыш автомобили	гоночный	lugat_examples	lugat:35068	dev
-автомобиль янгъын автомобили	пожарный	lugat_examples	lugat:35068	dev
+автомобиль юк автомобили	грузовой	lugat_examples	lugat:35068	bad
+автомобиль санитар автомобили	санитарный	lugat_examples	lugat:35068	bad
+ёлсуз ерде юрьген автомобиль	автомобиль-вездеход	lugat_examples	lugat:35068	bad
+автомобиль ярыш автомобили	гоночный	lugat_examples	lugat:35068	bad
+автомобиль янгъын автомобили	пожарный	lugat_examples	lugat:35068	bad
 зырхлы автомобиль	броневой автомобиль	lugat_examples	lugat:35068	train
 устю къапалы автомобиль	закрытый автомобиль	lugat_examples	lugat:35068	dev
 автомобиль ёлу	автомобильная дорога	lugat_examples	lugat:35069	train
@@ -12154,7 +12154,7 @@ kt	ru	source	group	split
 ад оларнынъ яшайышы артыкъ даянылмайджакъ бир вазиетке кельди	их жизнь обратилась в кромешный	lugat_examples	lugat:35182	train
 ад рухий азап	душевный	lugat_examples	lugat:35182	train
 адаптация олгъан текст	адаптированный текст	lugat_examples	lugat:35190	train
-текст метинни адаптация этмек	адаптировать	lugat_examples	lugat:35191	dev
+текст метинни адаптация этмек	адаптировать	lugat_examples	lugat:35191	bad
 тутмакъ	нанять адвоката адвокат	lugat_examples	lugat:35192	train
 адвокатлыкъ иши	адвокатская деятельность	lugat_examples	lugat:35193	train
 адвокатлыкъ этмек	заниматься адвокатской деятельностью	lugat_examples	lugat:35193	train
@@ -12416,7 +12416,7 @@ kt	ru	source	group	split
 адам пичим маймунлар	антропоморфные обезьяны	lugat_examples	lugat:35734	train
 хам мадени	апатитовые руды апатит	lugat_examples	lugat:35744	train
 ятагъы	апатитовое месторождение апатит	lugat_examples	lugat:35744	train
-массам эалиге мураджаат этмек	апеллировать к	lugat_examples	lugat:35746	dev
+массам эалиге мураджаат этмек	апеллировать к	lugat_examples	lugat:35746	bad
 джемаат фикрине мураджаат этме	апелляция к общественному мнению	lugat_examples	lugat:35748	train
 портакъал шырасы	апельсиновый сок	lugat_examples	lugat:35751	train
 портакъал къокъусы	апельсиновый запах	lugat_examples	lugat:35751	train
@@ -12516,7 +12516,7 @@ kt	ru	source	group	split
 артериаль басым, къызыл къан басымы	артериальное давление	lugat_examples	lugat:35889	train
 артерия шахдамар артериясы	сонная	lugat_examples	lugat:35891	train
 артерия акъ джигер артериясы	лёгочная	lugat_examples	lugat:35891	train
-аппарат артикуляция аппараты	арикуляционный	lugat_examples	lugat:35893	test
+аппарат артикуляция аппараты	арикуляционный	lugat_examples	lugat:35893	bad
 артикуляция органлары	арикуляционные органы	lugat_examples	lugat:35893	train
 артикуляция алышкъанлыкълары	арикуляционные навыки	lugat_examples	lugat:35893	train
 артикуляция ери ве усулы	место и способ артикуляции	lugat_examples	lugat:35894	train
@@ -12728,11 +12728,11 @@ kt	ru	source	group	split
 банан шырасы	банановый сок	lugat_examples	lugat:36296	train
 бандероль алмакъ	получить бандероль	lugat_examples	lugat:36299	train
 китапны бандероль этип йибермек	отправить книгу бандеролью	lugat_examples	lugat:36299	train
-банк Миллий банкы	Национальный	lugat_examples	lugat:36303	test
-банк акъчаны банккъа къоймакъ	класть деньги в	lugat_examples	lugat:36303	test
-банке банкнынъ эсабында парасы олмакъ	иметь текущий счёт в	lugat_examples	lugat:36303	test
+банк Миллий банкы	Национальный	lugat_examples	lugat:36303	bad
+банк акъчаны банккъа къоймакъ	класть деньги в	lugat_examples	lugat:36303	bad
+банке банкнынъ эсабында парасы олмакъ	иметь текущий счёт в	lugat_examples	lugat:36303	bad
 банк саиби олмакъ	держать банк	lugat_examples	lugat:36303	test
-банк банкны къазанмакъ	сорвать	lugat_examples	lugat:36303	test
+банк банкны къазанмакъ	сорвать	lugat_examples	lugat:36303	bad
 татлы банкасы	банка для варенья	lugat_examples	lugat:36304	train
 консерва къутусы	консервная банка	lugat_examples	lugat:36306	train
 банкет зифет бермек	устроить	lugat_examples	lugat:36310	train
@@ -13083,7 +13083,7 @@ kt	ru	source	group	split
 бир шейнен бозулмагъан сеадет	безоблачное счастье	lugat_examples	lugat:36749	train
 бу костюм къыяфетинъизни боза	этот костюм безобразить вашу фигуру	lugat_examples	lugat:36751	train
 онынъ къыяфети пек ярамай эди	он выглядел безобразно	lugat_examples	lugat:36754	test
-озюни ярамай тутмакъ	2.: вести себя безобразно	lugat_examples	lugat:36754	test
+озюни ярамай тутмакъ	вести себя безобразно	lugat_examples	lugat:36754	test
 о пек джумерт адам	2.: он безоглядно щедрый человек	lugat_examples	lugat:36756	train
 чети-буджагъы олмагъан феза	безоглядное пространство	lugat_examples	lugat:36757	train
 олар итираз этмейип эмирни эда эте эди	они безоговорочно выполняли приказ	lugat_examples	lugat:36758	train
@@ -13687,7 +13687,7 @@ kt	ru	source	group	split
 юрекке яткъан йыр	благостный напев	lugat_examples	lugat:37534	train
 хайрие джемиети	благотворительное общество	lugat_examples	lugat:37537	train
 мухтаджларгъа ярдым этмек макъсадынен	с благотворительной целью	lugat_examples	lugat:37537	train
-бирине яхшы тесир этмек	благотворнодействовать на кого-л.	lugat_examples	lugat:37538	dev
+бирине яхшы тесир этмек	благотворнодействовать на кого-л.	lugat_examples	lugat:37538	bad
 тесирнинъ файдасы	благотворность влияния	lugat_examples	lugat:37539	train
 яхшы тесир эткен иклим, файдалы иклим	благотворный климат	lugat_examples	lugat:37540	train
 истегенинъиз киби	по собственному благоусмотрению	lugat_examples	lugat:37541	train
@@ -14191,7 +14191,7 @@ kt	ru	source	group	split
 асыл олгъан тешик	брешь от снаряда снарядтан	lugat_examples	lugat:38054	train
 мудафаа сызыгъынынъ ярылгъан ери	брешь в линии обороны	lugat_examples	lugat:38054	train
 бюджете бюджеттеки етишмемезлик	брешь в	lugat_examples	lugat:38054	train
-алчакъ учма, ер устюнден учма	2.: бреющий полёт	lugat_examples	lugat:38055	test
+алчакъ учма, ер устюнден учма	бреющий полёт	lugat_examples	lugat:38055	test
 алчакъ учып уджюм этмек	атака на бреющем полёте	lugat_examples	lugat:38055	test
 тракторджы бригадасы	тракторная бригада	lugat_examples	lugat:38057	train
 яшлар бригадасы	молодёжная бригада	lugat_examples	lugat:38057	train
@@ -14405,7 +14405,7 @@ kt	ru	source	group	split
 бик орманы	буковый лес	lugat_examples	lugat:38275	train
 биктен япылгъан мебель	буковая мебель	lugat_examples	lugat:38275	train
 буколик шиириет, чобанлыкъ ве кой яшайышы акъкъында шиирлер	буколическая поэзия	lugat_examples	lugat:38277	train
-буксире буксирге алып чекмек	тянуть на	lugat_examples	lugat:38280	test
+буксире буксирге алып чекмек	тянуть на	lugat_examples	lugat:38280	bad
 етеклеген геми	буксирное судно	lugat_examples	lugat:38281	train
 гетман асасы	гетманская булава	lugat_examples	lugat:38286	train
 йинеси	булавка для галстука галстук	lugat_examples	lugat:38287	train
@@ -14903,7 +14903,7 @@ kt	ru	source	group	split
 амма да инат, инатнынъ инаты	а ведь какой упрямый!	lugat_examples	lugat:38864	test
 бу даа достумыз сайыла	а ведь он наш друг	lugat_examples	lugat:38864	test
 кельмейджек дегильми?	ведь он не придёт?	lugat_examples	lugat:38864	train
-насыл кетсин, онынъ акъчасы биле ёкъ	как он поедет, ведь у него и денег-то нет!	lugat_examples	lugat:38864	test
+насыл кетсин, онынъ акъчасы биле ёкъ	как он поедет, ведь у него и денег-то нет!	lugat_examples	lugat:38864	bad
 сиз оны билесинъиз де	ведь вы его знаете	lugat_examples	lugat:38864	test
 сачлары джадынынъ сачы киби чубалгъан	лохматая как ведьма	lugat_examples	lugat:38865	train
 къарт обюр	старая ведьма	lugat_examples	lugat:38865	train
@@ -14973,7 +14973,7 @@ kt	ru	source	group	split
 посл. иш битти, весселям	конец – делу венец	lugat_examples	lugat:38961	train
 гуль чембери ве бир де чёль чичеклеринден япылгъан гульчембер сатын алдылар	купили один венок из роз и один – из полевых цветов бир	lugat_examples	lugat:38967	train
 дефне чембери	лавровый венок	lugat_examples	lugat:38967	train
-мебель Вена мебели	венская	lugat_examples	lugat:38968	test
+мебель Вена мебели	венская	lugat_examples	lugat:38968	bad
 актлар залыны вентиляция этме	вентиляция актового зала	lugat_examples	lugat:38973	train
 салкъын ель уфюрди	венуло прохладой	lugat_examples	lugat:38974	train
 никях урбасы	венчальный наряд	lugat_examples	lugat:38977	train
@@ -16097,7 +16097,7 @@ kt	ru	source	group	split
 арбий-денъиз къуветлери окъув юрту	военно-морское училище	lugat_examples	lugat:40207	train
 арбий-инкъиляп комитети	военно-революционный комитет	lugat_examples	lugat:40212	train
 чокъкуреш	военно-спортивное многоборье арбий спорт	lugat_examples	lugat:40214	train
-планы арбий-стратегик планлар	военно-стратегические	lugat_examples	lugat:40215	test
+планы арбий-стратегик планлар	военно-стратегические	lugat_examples	lugat:40215	bad
 аювджы	вожак медведя	lugat_examples	lugat:40221	train
 филь алып юрюджи, фильджи	вожак слона	lugat_examples	lugat:40221	train
 пек бекленильген макъсат	вожделенная цель	lugat_examples	lugat:40225	train
@@ -16125,11 +16125,11 @@ kt	ru	source	group	split
 пек къозгъалмакъ, джошмакъ	сильно возбудиться	lugat_examples	lugat:40241	train
 къозгъайыджы васта	возбуждающее средство	lugat_examples	lugat:40244	train
 меракъ догъурма	возбуждениие любопытства	lugat_examples	lugat:40245	train
-джинаий иш ачма	возбуждениие уголовного дела	lugat_examples	lugat:40245	test
+джинаий иш ачма	возбуждениие уголовного дела	lugat_examples	lugat:40245	bad
 эеджанланмакъ, джошмакъ	быть в возбуждениии	lugat_examples	lugat:40245	train
-мадде ачмакъ ичюн	для возбуждениия аппетита	lugat_examples	lugat:40245	test
+мадде ачмакъ ичюн	для возбуждениия аппетита	lugat_examples	lugat:40245	bad
 сувсатмакъ	возбуждениие жажды	lugat_examples	lugat:40245	train
-къозгъалма ве чаналама	возбуждениие и торможение	lugat_examples	lugat:40245	test
+къозгъалма ве чаналама	возбуждениие и торможение	lugat_examples	lugat:40245	bad
 эеджанлы сеслер эшитильди	послышались возбуждённые голоса	lugat_examples	lugat:40247	train
 мат. дереджеге котерме	2.: возведение в степень	lugat_examples	lugat:40248	train
 йырларда къараманларны улуламакъ	возвеличить в песнях героев	lugat_examples	lugat:40251	train
@@ -16386,7 +16386,7 @@ kt	ru	source	group	split
 къашкъыр изи	волчий след	lugat_examples	lugat:40517	train
 къашкъыр сюрюси	волчья стая	lugat_examples	lugat:40517	train
 къашкъыр териси	волччья шкура	lugat_examples	lugat:40517	train
-онда къашкъырнынъ маддеси бар	2.: волчий аппетит	lugat_examples	lugat:40517	dev
+онда къашкъырнынъ маддеси бар	волчий аппетит	lugat_examples	lugat:40517	dev
 къашкъыр терисинден тикильген къалпакъ	волчья папаха	lugat_examples	lugat:40517	dev
 фырыл-фырыл айланмакъ	вертеться волчком	lugat_examples	lugat:40521	train
 тылсым япылгъан киби	как по волшебству	lugat_examples	lugat:40525	train
@@ -16526,7 +16526,7 @@ kt	ru	source	group	split
 кельген тарафына къайтып кетмек	уйти восвояси	lugat_examples	lugat:40703	train
 секиз номералы эв	дом номер восемнадцать он	lugat_examples	lugat:40705	train
 секизер, секизер-секизер	по восемь	lugat_examples	lugat:40706	train
-кере секиз алтмыш дёрт олур	восемью восемь – шестьдесят четыре секиз	lugat_examples	lugat:40706	dev
+кере секиз алтмыш дёрт олур	восемью восемь – шестьдесят четыре секиз	lugat_examples	lugat:40706	bad
 секиз кере эки – он алты	восемью два – шестьнадцать	lugat_examples	lugat:40709	train
 балкъурт балавузы	пчелиный воск	lugat_examples	lugat:40710	train
 балавузламакъ	покрыть воском	lugat_examples	lugat:40710	train
@@ -16823,7 +16823,7 @@ kt	ru	source	group	split
 эндиден сонъ дикъкъатлы ол	впредь будь внимательнее	lugat_examples	lugat:41002	train
 даа устюнден къойып бермек	дать впридачу	lugat_examples	lugat:41006	train
 даа устюнден къоюлып берильген шейни алмакъ	получить впридачу	lugat_examples	lugat:41006	train
-вприкуску шекер къапып чай ичмек	пить чай	lugat_examples	lugat:41007	test
+вприкуску шекер къапып чай ичмек	пить чай	lugat_examples	lugat:41007	bad
 секирип-секирип чапмакъ	бежать вприпрыжку	lugat_examples	lugat:41008	train
 бир-бирине пек якъын турмакъ	стоять впритирку	lugat_examples	lugat:41011	train
 столларны бир-бирине тийдирип къоймакъ	поставить столы впритык	lugat_examples	lugat:41012	train
@@ -17059,7 +17059,7 @@ kt	ru	source	group	split
 джиддийликнен къабул этмек	принимать всерьёз	lugat_examples	lugat:41207	train
 ишке джиддий янашмакъ	взяться за дело всерьёз	lugat_examples	lugat:41207	train
 эр шейни ернен ексан эткен кучь	всесокрушающая сила	lugat_examples	lugat:41214	train
-тарафлама инкишаф эткен адам, эр тарафлама бильги саиби	всесторонне развитой человек эр	lugat_examples	lugat:41216	dev
+тарафлама инкишаф эткен адам, эр тарафлама бильги саиби	всесторонне развитой человек эр	lugat_examples	lugat:41216	bad
 бу меселе эр тарафлама бакъылды	этот вопрос рассматривался всесторонне	lugat_examples	lugat:41216	dev
 баланынъ эр тарафлама инкишафы	всестороннее развитие ребёнка	lugat_examples	lugat:41217	train
 оджаларнынъ бутюнукраина топлашмасы	всеукраинский съезд учителей	lugat_examples	lugat:41218	train
@@ -17667,8 +17667,8 @@ kt	ru	source	group	split
 геми юкюни искеледе бошатты	теплоход выгрузился у пристани	lugat_examples	lugat:41792	train
 дыру сычавул ящикни тешкен	крыса выгрызла в ящике	lugat_examples	lugat:41795	train
 айлыкъ бермек	выдавать зарплату	lugat_examples	lugat:41799	train
-озюнинъ акълынен айырылып турмакъ	выдававаться своим умом	lugat_examples	lugat:41800	dev
-онынъ пек ойле айырылып тургъан ери ёкъ	он ничем особенным не выдаваётся	lugat_examples	lugat:41800	dev
+озюнинъ акълынен айырылып турмакъ	выдававаться своим умом	lugat_examples	lugat:41800	bad
+онынъ пек ойле айырылып тургъан ери ёкъ	он ничем особенным не выдаваётся	lugat_examples	lugat:41800	bad
 сыкъып сувуны чыкъармакъ	выдавить сок из лимона лимонны	lugat_examples	lugat:41802	train
 буртюкни сыкъып озегини чыкъармакъ	выдавить прыщ	lugat_examples	lugat:41802	train
 зорна кулюмсиремек	выдавить улыбку	lugat_examples	lugat:41802	train
@@ -18527,7 +18527,7 @@ kt	ru	source	group	split
 узакъта эки минаре юкселип тура эди	вдали высились два минарета	lugat_examples	lugat:42624	train
 тилегини айтмакъ	высказать пожелание	lugat_examples	lugat:42626	train
 тахмин эткенини айтмакъ	высказать предположение	lugat_examples	lugat:42626	dev
-бар не ёкъ – эписини айтты	она высказала всё, что у неё было на душе ичинде не	lugat_examples	lugat:42626	dev
+бар не ёкъ – эписини айтты	она высказала всё, что у неё было на душе ичинде не	lugat_examples	lugat:42626	bad
 акъкъында озь фикрини айтмакъ	высказать своё мнение о концерте концерт	lugat_examples	lugat:42626	dev
 о онъа эписини айтты	он ему всё высказал	lugat_examples	lugat:42626	dev
 акъикъатны олгъаны киби бирининъ юзюне бакъып айтмакъ	высказать всю правду в лицо кому-л.	lugat_examples	lugat:42626	dev
@@ -18716,16 +18716,16 @@ kt	ru	source	group	split
 манълайында тамчы-тамчы тер пейда олды	на лбу выступили капли пота	lugat_examples	lugat:42769	dev
 эшкен тёкти	выступила сыпь	lugat_examples	lugat:42769	train
 толалар туз къусты	на кирпичах выступила соль	lugat_examples	lugat:42769	dev
-тенбеллерге къаршы фикрини ашкяре айтмакъ	6.: выступить против лодырей	lugat_examples	lugat:42769	dev
+тенбеллерге къаршы фикрини ашкяре айтмакъ	выступить против лодырей	lugat_examples	lugat:42769	dev
 наразылыкъ бильдирмек	выступить с протестом	lugat_examples	lugat:42769	train
 теклифнен чыкъмакъ	выступить с предложением	lugat_examples	lugat:42769	train
 матбуатта язмакъ	выступить в печати	lugat_examples	lugat:42769	train
 шаатлыкъ этмек	выступить в качестве свидетеля	lugat_examples	lugat:42769	train
 тешеббюсчиси олмакъ	выступить инициатором	lugat_examples	lugat:42769	train
 бир джебе киби бирлешип чыкъмакъ	выступить единым фронтом	lugat_examples	lugat:42769	dev
-бириинъ адындан чыкъмакъ	выступить от имени кого-л.	lugat_examples	lugat:42769	dev
+бириинъ адындан чыкъмакъ	выступить от имени кого-л.	lugat_examples	lugat:42769	bad
 ярышларда иштирак этмек	выступить в соревнованиях	lugat_examples	lugat:42769	dev
-тыш чыкъышта булунмакъ	выступить вне конкурса конкурстан	lugat_examples	lugat:42769	dev
+тыш чыкъышта булунмакъ	выступить вне конкурса конкурстан	lugat_examples	lugat:42769	bad
 спорт. орта чекиде эки чифт курешчи курешти	в среднем весе выступали две пары	lugat_examples	lugat:42769	dev
 ташмакъ	7.: выступить из берегов	lugat_examples	lugat:42769	train
 сеферге чыкъмакъ	8.: выступить в поход	lugat_examples	lugat:42769	train
@@ -19919,7 +19919,7 @@ kt	ru	source	group	split
 агъзымда бир аджы бар	во рту горько	lugat_examples	lugat:44113	train
 бу сёзлерни эшитмеге манъа енгиль дегиль	мне горько слышать такие слова	lugat_examples	lugat:44113	train
 якъыт битти	горючее кончилось	lugat_examples	lugat:44117	train
-бак баккъа якъарлыкъ къоймакъ керек	надо залить горючее в	lugat_examples	lugat:44117	test
+бак баккъа якъарлыкъ къоймакъ керек	надо залить горючее в	lugat_examples	lugat:44117	bad
 янгъан газ	горючий газ	lugat_examples	lugat:44118	train
 сыджакъ аш	горячая пища	lugat_examples	lugat:44122	train
 сыджакъ чай	горячий чай	lugat_examples	lugat:44122	train
@@ -21080,9 +21080,9 @@ kt	ru	source	group	split
 шиирни ифадели окъумакъ	декламировать стихотворение	lugat_examples	lugat:45093	train
 декларатив беянат	декларативное заявление	lugat_examples	lugat:45095	train
 оларнынъ эписи ишандырмалары шимдилик къуру лаф олып къалмакъта	все их обещания пока носят декларативный характер	lugat_examples	lugat:45095	train
-декларация укюмет декларациясы	правительственная	lugat_examples	lugat:45096	dev
-декларация гумрюк декларациясы	таможенная	lugat_examples	lugat:45096	dev
-декларация тиджарет декларациясы	торговая	lugat_examples	lugat:45096	dev
+декларация укюмет декларациясы	правительственная	lugat_examples	lugat:45096	bad
+декларация гумрюк декларациясы	таможенная	lugat_examples	lugat:45096	bad
+декларация тиджарет декларациясы	торговая	lugat_examples	lugat:45096	bad
 ачылгъан беянат	декодированое сообщение	lugat_examples	lugat:45104	train
 якъалы антер	декольтированное платье декольте	lugat_examples	lugat:45107	train
 ачыкъ ельке	декольтированная спина	lugat_examples	lugat:45107	train
@@ -21292,8 +21292,8 @@ kt	ru	source	group	split
 ава десанты	воздушный десант	lugat_examples	lugat:45327	train
 парашютлы десант	парашютный десант	lugat_examples	lugat:45327	train
 душман аркъасына десант ташламакъ	высадить десант в тыл противника	lugat_examples	lugat:45327	train
-белли бир ерге десант ташламакъ	десантировать разведчиков разведчиклерни	lugat_examples	lugat:45329	dev
-техниканы десант этип ташламакъ, арбий техника ташламакъ	десантировать военную технику арбий	lugat_examples	lugat:45329	dev
+белли бир ерге десант ташламакъ	десантировать разведчиков разведчиклерни	lugat_examples	lugat:45329	bad
+техниканы десант этип ташламакъ, арбий техника ташламакъ	десантировать военную технику арбий	lugat_examples	lugat:45329	bad
 шеэр этрафына бутюн бир корпус десант олып тюшти	в окрестностях города десантировался целый корпус	lugat_examples	lugat:45330	train
 дагъда десант олып тюшмек	десантироваться в горах	lugat_examples	lugat:45330	train
 десантчы аскерлер	десантные войска	lugat_examples	lugat:45331	train
@@ -21754,10 +21754,10 @@ kt	ru	source	group	split
 ишни сонъуна чыкъмакъ	довести дело до конца	lugat_examples	lugat:45892	test
 бир ишнинъ сонъуна чыкъмакъ	довести что-л. до конца	lugat_examples	lugat:45892	test
 кемалатына еткизмек	довести до совершенства	lugat_examples	lugat:45892	train
-абсурда абсурдкъа алып бармакъ	довести до	lugat_examples	lugat:45892	test
-максимума максимумгъа еткизмек	довести до	lugat_examples	lugat:45892	test
+абсурда абсурдкъа алып бармакъ	довести до	lugat_examples	lugat:45892	bad
+максимума максимумгъа еткизмек	довести до	lugat_examples	lugat:45892	bad
 демиръёлны шеэргедже алып бармакъ	довести железную дорогу до города	lugat_examples	lugat:45892	test
-бир-де-бир ерге еткизмек	довести до	lugat_examples	lugat:45892	test
+бир-де-бир ерге еткизмек	довести до	lugat_examples	lugat:45892	bad
 бирине хабер этмек, бирилерни хабердар этмек	довести до сведения	lugat_examples	lugat:45892	test
 агълатмакъ	довести до слёз	lugat_examples	lugat:45892	train
 серсемлетмек	довести до отупения	lugat_examples	lugat:45892	train
@@ -22161,7 +22161,7 @@ kt	ru	source	group	split
 сув тюбюнде балыкъларны авлама	донный лов рыбы	lugat_examples	lugat:46280	train
 къаны	донорская кровь донор	lugat_examples	lugat:46282	train
 саткъыннынъ чакъмасы	донос предателя	lugat_examples	lugat:46284	train
-сарай одунларнынъ эписини одунлыкъкъа ташып битирмек	доносить дрова в	lugat_examples	lugat:46286	test
+сарай одунларнынъ эписини одунлыкъкъа ташып битирмек	доносить дрова в	lugat_examples	lugat:46286	bad
 эски антерни ипранып къалгъандже киймек	доносить старое платье	lugat_examples	lugat:46286	test
 шимдигедже мен къасеветсиз яшай эдим	я жил доныне беззаботно	lugat_examples	lugat:46294	train
 озюнинъ риджаларынен бездирмек	донять просьбами	lugat_examples	lugat:46296	train
@@ -23718,7 +23718,7 @@ kt	ru	source	group	split
 анахтарнен къурулгъан машна киби ишлей	он работает как заведённая машина	lugat_examples	lugat:47743	train
 къурулы низамгъа коре	по заведённому порядку	lugat_examples	lugat:47743	train
 бала багъчасынынъ мудири олмакъ	заведовать детским садом	lugat_examples	lugat:47745	test
-мудири, хозяствоны идаре этмек	заведовать хозяйством хозяйство	lugat_examples	lugat:47745	test
+мудири, хозяствоны идаре этмек	заведовать хозяйством хозяйство	lugat_examples	lugat:47745	bad
 анбарджылыкъ япмакъ	заведовать складом	lugat_examples	lugat:47745	train
 болюк мудири олмакъ	заведовать отделом	lugat_examples	lugat:47745	test
 мудири олмакъ	заведовать кафедрой кафедра	lugat_examples	lugat:47745	train
@@ -24237,7 +24237,7 @@ kt	ru	source	group	split
 юмып, козьлери юмукъ оларакъ, козьлерини ачмадан	зажмурившись козьлерини	lugat_examples	lugat:48256	train
 йырмакълар шырылдап башлады	зажурчали ручьи	lugat_examples	lugat:48260	train
 ресимнинъ боялары агъаргъан, ресимдеки бояларнынъ тюсю къачкъан	краски на картине зажухли	lugat_examples	lugat:48261	test
-йипнинъ тююги сылангъан ве къатып къалгъан	намокший узел на канате затянулся и зажухнул	lugat_examples	lugat:48261	test
+йипнинъ тююги сылангъан ве къатып къалгъан	намокший узел на канате затянулся и зажухнул	lugat_examples	lugat:48261	bad
 зорлап турып мусафирликке чагъырмакъ	зазвать в гости	lugat_examples	lugat:48262	train
 чанъчыкъ чынъылдап бащлады	зазвенел колокольчик	lugat_examples	lugat:48263	train
 мектеп чанъы чалды	в школе зазвенел звонок	lugat_examples	lugat:48263	train
@@ -24583,7 +24583,7 @@ kt	ru	source	group	split
 эскирген колбас	залежалая колбаса	lugat_examples	lugat:48663	train
 мектюплер почтада чокъ вакъыттан берли тура	письма залежались на почте	lugat_examples	lugat:48664	dev
 тёшекте сокъ вакъыт ятмакъ	залежаться в постели	lugat_examples	lugat:48664	dev
-чокъ вакъыт тургъан консерва	залежашиеся консервы	lugat_examples	lugat:48664	dev
+чокъ вакъыт тургъан консерва	залежашиеся консервы	lugat_examples	lugat:48664	bad
 сачылмайып тургъан ерлер	залежные земли	lugat_examples	lugat:48666	train
 ятакълары	залежи мела бор	lugat_examples	lugat:48667	train
 комюр ятакълары	залежи угля	lugat_examples	lugat:48667	train
@@ -25076,7 +25076,7 @@ kt	ru	source	group	split
 энъ биринджи вазифе	первя заповедь	lugat_examples	lugat:49184	train
 хырсызлыкъ япты деп санмакъ	заподозрить кого-л. в краже	lugat_examples	lugat:49187	dev
 алдав деп зан этмек, алдатты деп тюшюнмек	заподозрить обман	lugat_examples	lugat:49187	dev
-бирининъ акълылыгъыны шубе астына алмакъ	заподозрить чью-л. правдивость	lugat_examples	lugat:49187	dev
+бирининъ акълылыгъыны шубе астына алмакъ	заподозрить чью-л. правдивость	lugat_examples	lugat:49187	bad
 токътамадан, баш котермеден ишлемек	работать запоем	lugat_examples	lugat:49188	train
 башыны котермейип окъумакъ, китапларны ютып-ютып йибермек	читать запоем	lugat_examples	lugat:49188	train
 сенесининъ кеч къалгъан баари	запоздалая весна 2004 года 2004	lugat_examples	lugat:49189	train
@@ -25111,8 +25111,8 @@ kt	ru	source	group	split
 терлеген ат	запотелая лошадь	lugat_examples	lugat:49232	train
 пек эеджанланып терлемек	запотеть от сильного волнения	lugat_examples	lugat:49233	train
 къодаманлары	заправилы крупного капитала ири капитал	lugat_examples	lugat:49236	train
-автомобиль автомобильге бензин къоймакъ	заправить	lugat_examples	lugat:49237	test
-лампу керосин лампагъа керосин къоймакъ	заправить керосиновую	lugat_examples	lugat:49237	test
+автомобиль автомобильге бензин къоймакъ	заправить	lugat_examples	lugat:49237	bad
+лампу керосин лампагъа керосин къоймакъ	заправить керосиновую	lugat_examples	lugat:49237	bad
 штаннынъ балакъларыны чызма ичине алмакъ	заправить брюки в сапоги	lugat_examples	lugat:49237	test
 шорбагъа чий къаймакъ къоймакъ	заправить суп сметаной	lugat_examples	lugat:49237	test
 бензин къоймакъ	заправиться бензином	lugat_examples	lugat:49238	train
@@ -25137,7 +25137,7 @@ kt	ru	source	group	split
 халкъ арасында танышыны корип къалмакъ	заприметить знакомого в толпе	lugat_examples	lugat:49257	train
 мектеп къуруджылыгъынынъ лейхасыны япмакъ	запроектировать строительство школы	lugat_examples	lugat:49265	train
 къайда джеэннемге ёкъ олып кетти шу?	куда он запропастился?	lugat_examples	lugat:49270	train
-къайда ёкъ олып кеттинъ шу?	куда ты запропастл?	lugat_examples	lugat:49271	dev
+къайда ёкъ олып кеттинъ шу?	куда ты запропастл?	lugat_examples	lugat:49271	bad
 муэссиседен малюмат соратмакъ	послать запрос в учреждение	lugat_examples	lugat:49272	train
 эалининъ медений талаплары	культурные запросы населения	lugat_examples	lugat:49272	train
 къомиссиянынъ къарарыны соратмакъ	запросить решение комиссии	lugat_examples	lugat:49273	train
@@ -25145,7 +25145,7 @@ kt	ru	source	group	split
 арыкъны тыйюв	запруда канавы	lugat_examples	lugat:49277	train
 тыйнакъ сувунда ювунмакъ	купаться в запруде	lugat_examples	lugat:49277	train
 каналны тыймакъ	запрудить канал	lugat_examples	lugat:49278	train
-сокъакъ адам толды	2.: толпа запрудила улицу	lugat_examples	lugat:49278	dev
+сокъакъ адам толды	толпа запрудила улицу	lugat_examples	lugat:49278	dev
 къуванчындан секирип башламакъ	запрыгать от радости	lugat_examples	lugat:49284	train
 чалылар ичинде сакъланмакъ	запрятаться в кустах	lugat_examples	lugat:49289	train
 ат арабагъа екмек	запрячь лошадь в телегу	lugat_examples	lugat:49292	train
@@ -25769,7 +25769,7 @@ kt	ru	source	group	split
 къызылчанен къасталанмакъ	захворать скарлатиной	lugat_examples	lugat:49970	train
 сагълыгъы зайыф огълан бала	захирелый мальчик	lugat_examples	lugat:49971	train
 хасталыкътан зайыфлашып къалмакъ	захиреть от болезни	lugat_examples	lugat:49972	dev
-бакъыылмайып къарап олды	хозяйство захирело хозяйство	lugat_examples	lugat:49972	dev
+бакъыылмайып къарап олды	хозяйство захирело хозяйство	lugat_examples	lugat:49972	bad
 чёплюк ве ардала толгъан азбар	захламлённый двор	lugat_examples	lugat:49975	train
 ювунгъанда агъзына кирген сувны ютмакъ	захлебнуть воды, купаясь	lugat_examples	lugat:49978	train
 сув ичинде богъулып олльди	захлебнувшись, утонул	lugat_examples	lugat:49979	train
@@ -25782,7 +25782,7 @@ kt	ru	source	group	split
 токътады	мотор захлебнулся мотор	lugat_examples	lugat:49979	train
 тюкюрмекулерине богъулып-богъулып айтмакъ	говорить, захлёбываясь	lugat_examples	lugat:49980	train
 ильмек атып атны тутмакъ	захлестнуть коня петлёй	lugat_examples	lugat:49983	test
-далгъа котерилип къайыкънынъ ичине авдарылды	2.: волна захлестнула лодку	lugat_examples	lugat:49983	test
+далгъа котерилип къайыкънынъ ичине авдарылды	волна захлестнула лодку	lugat_examples	lugat:49983	test
 оны нефрет атеши сарып алды, шиддетли бир нефретке къапылды	его захлестнула ненависть	lugat_examples	lugat:49983	test
 омузыны таптап башламакъ	2.: захлопать по плечу	lugat_examples	lugat:49987	train
 къапыны тарс этип къапатмакъ	захлопнуть дверь	lugat_examples	lugat:49988	train
@@ -25805,7 +25805,7 @@ kt	ru	source	group	split
 фукъарелешип къалгъан дворянлар сою	захудалый дворянский род	lugat_examples	lugat:50011	train
 факъыране корюниш	захудалый вид	lugat_examples	lugat:50011	train
 черден-чёптен япылгъан бир эвчик	захудалый домишко	lugat_examples	lugat:50011	train
-куфленди, отьмек куфленип башлады	хлеб зацвёл отьмек	lugat_examples	lugat:50015	dev
+куфленди, отьмек куфленип башлады	хлеб зацвёл отьмек	lugat_examples	lugat:50015	bad
 тыйнакънынъ суву ешерди	пруд зацвёл	lugat_examples	lugat:50015	dev
 баланы опе-опе эсини алмакъ	зацеловать ребёнка	lugat_examples	lugat:50017	train
 о чорабыны мыхкъа илиштирди	она зацепила чулком за гвоздь	lugat_examples	lugat:50019	train
@@ -25900,7 +25900,7 @@ kt	ru	source	group	split
 мектюпни штемпеллемек, мектюпке штемпель къоймакъ	заштемпелевать письмо	lugat_examples	lugat:50126	train
 штемпелленген, конвертке штемпель къоюлгъан	конверт заштемпелёван конверт	lugat_examples	lugat:50126	train
 пенджерелерни перделемек, пенджерелерге перде чекмек	зашторить окна	lugat_examples	lugat:50131	train
-штрихлемек, сызманы тарама сызыкъларнен сызмакъ	заштриховать чертёж сызманы	lugat_examples	lugat:50132	test
+штрихлемек, сызманы тарама сызыкъларнен сызмакъ	заштриховать чертёж сызманы	lugat_examples	lugat:50132	bad
 къаба сылавнен сылап чыкъмакъ	заштукатурить потолок таванны	lugat_examples	lugat:50134	train
 диварлар къаба сылавнен сылангъан	стены заштукатурены	lugat_examples	lugat:50134	train
 тешикни корюнмеген этип ямамакъ	заштуковать прореху	lugat_examples	lugat:50135	train
@@ -26038,9 +26038,9 @@ kt	ru	source	group	split
 акъшам манъа бир телефон эт	звяки мне вечером	lugat_examples	lugat:50243	train
 чокъ къатлы бина	многоэтажное здание	lugat_examples	lugat:50245	train
 бу ерде чокътан берли отурам	я живу здесь давно	lugat_examples	lugat:50246	dev
-там мында ве анда	здесь и	lugat_examples	lugat:50246	dev
+там мында ве анда	здесь и	lugat_examples	lugat:50246	bad
 мында салкъын	здесь прохладно	lugat_examples	lugat:50246	train
-мында ярамай бир шей ёкъ	2.: здесь ничего плохого нет	lugat_examples	lugat:50246	dev
+мында ярамай бир шей ёкъ	здесь ничего плохого нет	lugat_examples	lugat:50246	dev
 бир-бирине эль берип селямлашмакъ	здороваться за руку	lugat_examples	lugat:50248	train
 селям-сабаны кесмек	перестать здороваться	lugat_examples	lugat:50248	train
 селям берген адам дегиль, о бир вакъыт селямлашмай	он никода не здоровается о	lugat_examples	lugat:50248	train
@@ -26224,7 +26224,7 @@ kt	ru	source	group	split
 алтын телли арфа	златострунная арфа	lugat_examples	lugat:50394	train
 алтын йипнен ишленген антер	златотканное платье	lugat_examples	lugat:50395	train
 гурь отлу тогъайлар	злачные луга	lugat_examples	lugat:50398	train
-неге ачувлана?, оны ачувлаткъан не?	на что он злиттся?	lugat_examples	lugat:50402	test
+неге ачувлана?, оны ачувлаткъан не?	на что он злиттся?	lugat_examples	lugat:50402	bad
 озю-озюне ачувланмакъ	злиться на себя	lugat_examples	lugat:50402	train
 ачувлы-ачувлы бакъмакъ	злобно взглянуть	lugat_examples	lugat:50409	train
 киндар душман	злобный враг	lugat_examples	lugat:50410	train
@@ -26686,7 +26686,7 @@ kt	ru	source	group	split
 гъам-къасевет башындан кечирмек	изведать горе	lugat_examples	lugat:50831	train
 лаву янардагъ лава пуськюре	вулкан извергает	lugat_examples	lugat:50836	train
 фышкъырылгъан дагъ топракъ сойлары	изверженные горные породы	lugat_examples	lugat:50839	train
-чевикликнен сувурылып чыкъып ракъибини эки куреги устюне авдармакъ	извернушись положить противника на обе лопатки	lugat_examples	lugat:50842	test
+чевикликнен сувурылып чыкъып ракъибини эки куреги устюне авдармакъ	извернушись положить противника на обе лопатки	lugat_examples	lugat:50842	bad
 усталыкънен джевап берип къуртулмакъ	извернуться при ответе	lugat_examples	lugat:50842	test
 бу адам джанымны якъты	этот человек меня извёл	lugat_examples	lugat:50844	train
 мени кулюп джанымы якъты	извести насмешками	lugat_examples	lugat:50844	train
@@ -26731,15 +26731,15 @@ kt	ru	source	group	split
 афу сорамакъ	просить извинения, приносить извинения	lugat_examples	lugat:50868	train
 афусыны къабул этмек	принять извинение	lugat_examples	lugat:50868	train
 бу афу олып оламай	это не может служить извинением	lugat_examples	lugat:50868	train
-афу олуна билиген, багъышлана бильген арекет	извинительный поступок	lugat_examples	lugat:50869	test
+афу олуна билиген, багъышлана бильген арекет	извинительный поступок	lugat_examples	lugat:50869	bad
 афу этиле бильген арекет тарзы	извинительное поведение	lugat_examples	lugat:50869	test
-багъышланъыз!, афу этинъиз!, айып этменъиз!	извините!	lugat_examples	lugat:50870	test
+багъышланъыз!, афу этинъиз!, айып этменъиз!	извините!	lugat_examples	lugat:50870	bad
 раатсыз эткеним ичюн багъышланъыз	извините за беспокойство	lugat_examples	lugat:50870	test
 унутчакълыгъым ичюн багъышланъыз	извините мою забывчивость	lugat_examples	lugat:50870	test
 беклеткеним ичюн айып этменъиз	извините, что заставил вас долго ждать	lugat_examples	lugat:50870	test
-сёзюнъизни больдим, эйилигинъиз юрьсюн…	извините, что я вас перебиваю	lugat_examples	lugat:50870	test
+сёзюнъизни больдим, эйилигинъиз юрьсюн	извините, что я вас перебиваю	lugat_examples	lugat:50870	test
 айтмасы айып…	извините за грубое выражение	lugat_examples	lugat:50870	train
-сормакъ айып олмасын…	извините за нескромный вопрос	lugat_examples	lugat:50870	test
+сормакъ айып олмасын	извините за нескромный вопрос	lugat_examples	lugat:50870	test
 яшлыгъыны козь огюне алып багъышламакъ	извинить шалость молодостью	lugat_examples	lugat:50870	test
 чокъ вакъыт мектюп язмагъаны ичюн афу сорамакъ	извиниться за долгое молчание	lugat_examples	lugat:50871	train
 хаста олгъаныны айтып афу сорамакъ	извиниться своеё болезнью	lugat_examples	lugat:50871	train
@@ -26786,7 +26786,7 @@ kt	ru	source	group	split
 сильмек	изгладить наприятное впечатление нахош тесуратны	lugat_examples	lugat:50919	train
 къувма, душманны къувып чыкъарма	изгнание врага душманны	lugat_examples	lugat:50923	train
 сюргюнликте олмакъ	жить в изгнании	lugat_examples	lugat:50923	train
-сюргюнлик яшайышы, сюргюнликтеки яшайыш	изнанническая жизнь	lugat_examples	lugat:50924	dev
+сюргюнлик яшайышы, сюргюнликтеки яшайыш	изнанническая жизнь	lugat_examples	lugat:50924	bad
 араларындан къувмакъ	изгнать из своей среды	lugat_examples	lugat:50925	train
 догъмуш топракътан сюргюн этмек	изгнать из родной земли	lugat_examples	lugat:50925	train
 бир шейни хатырасындан сильмек	изгнать что-л. из памяти	lugat_examples	lugat:50925	train
@@ -27904,7 +27904,7 @@ kt	ru	source	group	split
 къайралмакътан устра инджерди	бритва источилась	lugat_examples	lugat:52137	train
 сыджакъ сув чокърагъы	горячий источник	lugat_examples	lugat:52138	test
 минераллы сув чокърагъы	минеральный источник	lugat_examples	lugat:52138	test
-сырья хаммал менбалары	источники	lugat_examples	lugat:52138	test
+сырья хаммал менбалары	источники	lugat_examples	lugat:52138	bad
 севинч менбасы	источник радости	lugat_examples	lugat:52138	train
 ишанчлы менбалардан	из достоверных источников	lugat_examples	lugat:52138	train
 давуш чокърагъы	источник звука	lugat_examples	lugat:52138	train
@@ -27917,7 +27917,7 @@ kt	ru	source	group	split
 ач топракълар	истощённые почвы	lugat_examples	lugat:52145	train
 о хасталыкъ туварларны арыкълата	эта болезнь истощает скот	lugat_examples	lugat:52146	dev
 хасталыкъ оны зайыфлатты	болезнь истощила его	lugat_examples	lugat:52146	dev
-нефти нефть едеклерини битирмек	истощить запасы	lugat_examples	lugat:52146	dev
+нефти нефть едеклерини битирмек	истощить запасы	lugat_examples	lugat:52146	bad
 бар кучюни сарф этмек	истощить все силы	lugat_examples	lugat:52146	dev
 топракъ фарыгъан	земля истощилась	lugat_examples	lugat:52147	train
 едеклер битти	запасы истощились	lugat_examples	lugat:52147	train
@@ -27987,7 +27987,7 @@ kt	ru	source	group	split
 шубелери ёкъ олды	сомнения у него исчезли	lugat_examples	lugat:52212	train
 эльязманы сызыкъ-сызыкъ этмек	исчеркать и исчёркать рукопись	lugat_examples	lugat:52213	train
 кягъытнынъ устюни сызыкълар сызып толдурмакъ	исчеркать и исчёркать всю бумагу	lugat_examples	lugat:52213	train
-ресурсы ресурсларны битирмек	исчерпать	lugat_examples	lugat:52215	dev
+ресурсы ресурсларны битирмек	исчерпать	lugat_examples	lugat:52215	bad
 къувети битти	силы его исчерпаны	lugat_examples	lugat:52215	train
 меселе къапанды	вопрос исчерпан	lugat_examples	lugat:52215	train
 кунь тертибинде олгъан меселелер бакъылып битти	повестка дня исчерпана	lugat_examples	lugat:52215	dev
@@ -28700,7 +28700,7 @@ kt	ru	source	group	split
 дестелеп багъламакъ	связывать в кипы	lugat_examples	lugat:53299	train
 бир тай памукъ	кипа хлопка	lugat_examples	lugat:53299	train
 пытагъы	кипарисовая ветка кипарис	lugat_examples	lugat:53302	train
-агъачындан япылгъан къутучыкъ	кипарисовая шкатулка кипарис	lugat_examples	lugat:53302	test
+агъачындан япылгъан къутучыкъ	кипарисовая шкатулка кипарис	lugat_examples	lugat:53302	bad
 сувнынъ къайнамасы	кипение воды	lugat_examples	lugat:53303	train
 яшайышнынъ джошкъунлыгъы	кипучесть жизни	lugat_examples	lugat:53309	train
 шапырып-копюрип акъкъан сув	кипучий поток	lugat_examples	lugat:53310	train
@@ -28773,7 +28773,7 @@ kt	ru	source	group	split
 рессамлыкъ санатынынъ саиби олмакъ	владеть кистью	lugat_examples	lugat:53364	train
 кит Гренландия кити	гренландский	lugat_examples	lugat:53365	train
 илим буюклери	киты науки	lugat_examples	lugat:53365	train
-фарфор Къытай чиниси	китайский	lugat_examples	lugat:53374	dev
+фарфор Къытай чиниси	китайский	lugat_examples	lugat:53374	bad
 кит авджылыгъы	китобойный промысел	lugat_examples	lugat:53380	train
 кит авлагъан геми	китобойное судно	lugat_examples	lugat:53380	train
 кит ягъы	китовый жир	lugat_examples	lugat:53381	train
@@ -29643,7 +29643,7 @@ kt	ru	source	group	split
 диварда олгъан араларны къалафатлмакъ	конопатить щели в стене	lugat_examples	lugat:54321	train
 къалафатлангъан дивар	конопаченая стена	lugat_examples	lugat:54325	train
 кендир асралгъан районлар	коноплеводческие районы	lugat_examples	lugat:54328	train
-кендир лифини тинткен машна	коноплетрепальная машина	lugat_examples	lugat:54330	dev
+кендир лифини тинткен машна	коноплетрепальная машина	lugat_examples	lugat:54330	bad
 кендир джыйгъан машналар	коноплеуборочная машины	lugat_examples	lugat:54331	train
 кендир урлугъы данеси	конопляное семя	lugat_examples	lugat:54335	train
 кендир ягъы	конопляное масло	lugat_examples	lugat:54335	train
@@ -30215,7 +30215,7 @@ kt	ru	source	group	split
 чалмакъ	косьба трав от	lugat_examples	lugat:54998	train
 ормакъ	от	lugat_examples	lugat:54998	train
 къапы первазынынъ кошеси	дверной косяк	lugat_examples	lugat:54999	train
-сельди сельдь балыкълары сюрюси	косяк	lugat_examples	lugat:55000	dev
+сельди сельдь балыкълары сюрюси	косяк	lugat_examples	lugat:55000	bad
 турналар сюрюси	косяк журавлей	lugat_examples	lugat:55000	train
 ягъмур къыя ягъа	дождь идёт косяком	lugat_examples	lugat:55001	train
 був къазанлары япкъан завод	котельный завод	lugat_examples	lugat:55007	train
@@ -31041,7 +31041,7 @@ kt	ru	source	group	split
 сигярым янмай	у меня сигарета не курится	lugat_examples	lugat:55900	train
 атеш янгъан ер даа тютей	костёр ещё курится	lugat_examples	lugat:55900	train
 кумес тавукълары	домашние куры	lugat_examples	lugat:55901	train
-яхшы къозлагъан тавукъ	курица-несушка	lugat_examples	lugat:55901	dev
+яхшы къозлагъан тавукъ	курица-несушка	lugat_examples	lugat:55901	bad
 сувукъ тавукъ эти	холодная курица	lugat_examples	lugat:55901	dev
 тавукъ этинен лакъша	лапша с курицей	lugat_examples	lugat:55901	dev
 диши сырлы тавукъ	фазанья курица	lugat_examples	lugat:55901	dev
@@ -31493,7 +31493,7 @@ kt	ru	source	group	split
 козьлерим тоз толды	пыль лезет мне в глаза	lugat_examples	lugat:56450	train
 кольмекнинъ тикишлери сёкюле	рубаха лезет по швам	lugat_examples	lugat:56450	train
 лейбористлер укюмети	лейбористское правительство	lugat_examples	lugat:56457	train
-батарея лейден батареясы	лейденская	lugat_examples	lugat:56458	test
+батарея лейден батареясы	лейденская	lugat_examples	lugat:56458	bad
 коз пердеси	лейкома на глазу	lugat_examples	lugat:56463	train
 погонлары	лейтенантские погоны лейтенант	lugat_examples	lugat:56467	train
 унваны	лейтенантское звание лейтенант	lugat_examples	lugat:56467	train
@@ -31744,7 +31744,7 @@ kt	ru	source	group	split
 халкъ севине	народ ликует	lugat_examples	lugat:56699	train
 юрегим къувана	сердце ликует	lugat_examples	lugat:56699	train
 акъ, беяз къоллар	лилейные руки	lugat_examples	lugat:56700	train
-клумбада млевшелер когерип тура эди	в клумбе лиловели фиалки	lugat_examples	lugat:56704	test
+клумбада млевшелер когерип тура эди	в клумбе лиловели фиалки	lugat_examples	lugat:56704	bad
 мелевше тюсте	лиловый цвет	lugat_examples	lugat:56705	train
 мелевше тюс антер	лиловое платье	lugat_examples	lugat:56705	train
 ашмакъ	превысить лимит лимитни	lugat_examples	lugat:56707	train
@@ -32615,7 +32615,7 @@ kt	ru	source	group	split
 калириясы аз аш	малокалорийная пища	lugat_examples	lugat:57538	train
 бильгининъ бу саасында о яхшы хабердер дегиль	он малокомпетентный в этой области знаний	lugat_examples	lugat:57539	train
 аз комплектли мектеп	малокомплектная школа	lugat_examples	lugat:57540	train
-къан азлыгъы хасталыгъынен хаста олмакъ	страдать малокровм	lugat_examples	lugat:57541	dev
+къан азлыгъы хасталыгъынен хаста олмакъ	страдать малокровм	lugat_examples	lugat:57541	bad
 къаны аз бала	малокровный ребёнок	lugat_examples	lugat:57542	train
 медениети алчакъ адам	малокультурный человек	lugat_examples	lugat:57543	dev
 баллыкътан ишлемек	работать с малолетства	lugat_examples	lugat:57548	train
@@ -32928,7 +32928,7 @@ kt	ru	source	group	split
 ягъ ишлеп чыкъаргъан завод	маслодельный завод	lugat_examples	lugat:57854	train
 урлукъларнынъ ягълылыгъы	маслянистость семян	lugat_examples	lugat:57856	train
 ягълы шингенлик	маслянистая жидкость	lugat_examples	lugat:57857	train
-бумагъа ягълы кягъыт	маслянистая	lugat_examples	lugat:57857	dev
+бумагъа ягълы кягъыт	маслянистая	lugat_examples	lugat:57857	bad
 ягъ лекеси	масляное пятно	lugat_examples	lugat:57858	train
 ягълы боялар	масляные краски	lugat_examples	lugat:57858	train
 ягълы боянен япылгъан портрет	масляный портрет	lugat_examples	lugat:57858	train
@@ -33265,7 +33265,7 @@ kt	ru	source	group	split
 борнен сыламакъ, борламакъ	белить мелом	lugat_examples	lugat:58124	train
 токъумалар	меланжевыые ткани меланж	lugat_examples	lugat:58126	train
 комбинаты	меланжевый комбинат меланж	lugat_examples	lugat:58126	train
-меланхолиягъа мейиль берген тубьятлы адам	человек меланхолического характера	lugat_examples	lugat:58128	dev
+меланхолиягъа мейиль берген тубьятлы адам	человек меланхолического характера	lugat_examples	lugat:58128	bad
 меланхолиягъа берильмек	впасть в меланхолию	lugat_examples	lugat:58130	train
 меланхолиягъа муптеля олмакъ	страдать меланхолией	lugat_examples	lugat:58130	train
 озеннинъ яваш-яваш суву эксиле	река постепенно мелеет	lugat_examples	lugat:58131	train
@@ -33749,7 +33749,7 @@ kt	ru	source	group	split
 минерал сувлары чокъракълары	минеральные источники	lugat_examples	lugat:58585	train
 минёрлар ротасы	минёрная рота	lugat_examples	lugat:58586	train
 минёрлыкъ санаты	минёрное искусство	lugat_examples	lugat:58586	train
-мини юбка кийип юрьмек	ходить в мини	lugat_examples	lugat:58587	dev
+мини юбка кийип юрьмек	ходить в мини	lugat_examples	lugat:58587	bad
 миниатюры миниатюра санаты	искусство	lugat_examples	lugat:58588	train
 миниатюра шеклинде рессамджылыкъ	миниатюрная живопись	lugat_examples	lugat:58589	train
 манере фрескалар миниатюра шеклинде япылгъан	фрески выполнены в миниатюрной	lugat_examples	lugat:58589	train
@@ -33952,7 +33952,7 @@ kt	ru	source	group	split
 чешит къыяфетли аламан адам сюрюси	многоликая толпа	lugat_examples	lugat:58749	train
 чешит-чешит яшайыш	многоликая жизнь	lugat_examples	lugat:58749	train
 залда адам чокъ эди	в зале было многолюдно	lugat_examples	lugat:58750	test
-рыкъма-рыкъ толу эди	зал	lugat_examples	lugat:58750	test
+рыкъма-рыкъ толу эди	зал	lugat_examples	lugat:58750	bad
 ери чокъ олгъан автобус	многоместный автобус	lugat_examples	lugat:58755	train
 чокъ миллионлы халкъ	многомиллионный народ	lugat_examples	lugat:58756	train
 массы трудящихся миллионларджа ишчилер	многомиллионные	lugat_examples	lugat:58756	train
@@ -34217,7 +34217,7 @@ kt	ru	source	group	split
 умют этмеген вакътында	в любой момент	lugat_examples	lugat:59002	test
 аткъан вакъытта	в момент выстрела	lugat_examples	lugat:59002	train
 сиз телефон эткен вакъытта	в тот момент, когда вы звонили	lugat_examples	lugat:59002	test
-вакъытта о эвде эди	в тот момент он был дома о	lugat_examples	lugat:59002	test
+вакъытта о эвде эди	в тот момент он был дома о	lugat_examples	lugat:59002	bad
 о кеткенинден берли	с того момента, как он уехал	lugat_examples	lugat:59002	test
 келишкен вакъытта	благоприятный момент	lugat_examples	lugat:59002	train
 истеген вакъытта	в любой момент	lugat_examples	lugat:59002	train
@@ -34678,7 +34678,7 @@ kt	ru	source	group	split
 сабун пускалары учурмакъ	пускать мыльные пузыри	lugat_examples	lugat:59462	train
 сабунлы къоллар	мыльные руки	lugat_examples	lugat:59462	train
 бурьмели якъа	воротничок с мысиками	lugat_examples	lugat:59465	train
-козь огюне кетирек	мысленно представить себе	lugat_examples	lugat:59466	dev
+козь огюне кетирек	мысленно представить себе	lugat_examples	lugat:59466	bad
 гонъюльде олгъан тилек	мысленное пожелание	lugat_examples	lugat:59467	train
 акълына кельген ал	мыслимый случай	lugat_examples	lugat:59468	train
 улу мутефиккир	великий мыслитель	lugat_examples	lugat:59469	train
@@ -34733,8 +34733,8 @@ kt	ru	source	group	split
 богъдай саманы	пшеничная мякина	lugat_examples	lugat:59511	train
 саман тозу	мякинная пыль	lugat_examples	lugat:59512	train
 самандан япылгъан ем	мякинный корм	lugat_examples	lugat:59512	train
-тери сепи ичинде йымшай	кожа мякнунет в дубильном растворе	lugat_examples	lugat:59514	dev
-къартайгъан тен йымшай	старое тело мякнует	lugat_examples	lugat:59514	dev
+тери сепи ичинде йымшай	кожа мякнунет в дубильном растворе	lugat_examples	lugat:59514	bad
+къартайгъан тен йымшай	старое тело мякнует	lugat_examples	lugat:59514	bad
 котлетке чечкен лоп эт алмакъ	купить мякоти на котлеты	lugat_examples	lugat:59515	train
 авуч ичи эти	мякотть ладони	lugat_examples	lugat:59515	train
 къуршун сан эти ичинде къалгъан	пуля застряла в мякоти бедра	lugat_examples	lugat:59515	train
@@ -34897,10 +34897,10 @@ kt	ru	source	group	split
 бир кесек адам арасында юрип танышымы расткетирмек	набрести в толпе на знакомого	lugat_examples	lugat:59625	train
 апансыздан яхшы фикир кельди	набрести на удачную мысль	lugat_examples	lugat:59625	train
 бир оба таш атып обалап къоймакъ	набросать кучу камней	lugat_examples	lugat:59626	dev
-бир ерге сигяр тюблери атып тодурмакъ	набросать окурков	lugat_examples	lugat:59626	dev
+бир ерге сигяр тюблери атып тодурмакъ	набросать окурков	lugat_examples	lugat:59626	bad
 таслагъыны япмакъ	набросать портрет портрет	lugat_examples	lugat:59626	train
 планынынъ таслагъыны япмакъ	набросать план романа роман	lugat_examples	lugat:59626	dev
-ун чуваллары устюне брезент дждаймакъ	набросить на мешки с мукой брезент	lugat_examples	lugat:59627	test
+ун чуваллары устюне брезент дждаймакъ	набросить на мешки с мукой брезент	lugat_examples	lugat:59627	bad
 башына къыйыкъ ташламакъ	набросить на голову косынку	lugat_examples	lugat:59627	test
 шалны омузларына ташламакъ	набросить на себя шаль	lugat_examples	lugat:59627	test
 ташламакъ	набросить плащ омузларына плащ	lugat_examples	lugat:59627	train
@@ -35992,8 +35992,8 @@ kt	ru	source	group	split
 пешин паранен бермек	платить наличными	lugat_examples	lugat:60440	train
 манълай багъы	налобная повязка	lugat_examples	lugat:60442	train
 чокъ балыкъ авлап тутмакъ	наловить много рыбы	lugat_examples	lugat:60443	train
-о, бунынъ къолайыны алды	наловчион наловчился это делать	lugat_examples	lugat:60444	test
-баскетбол баскетболнынъ къолайыны алмакъ	наловчиться играть в	lugat_examples	lugat:60444	test
+о, бунынъ къолайыны алды	наловчион наловчился это делать	lugat_examples	lugat:60444	bad
+баскетбол баскетболнынъ къолайыны алмакъ	наловчиться играть в	lugat_examples	lugat:60444	bad
 келир бергиси	подоходный налог	lugat_examples	lugat:60445	train
 вастасыз берги	прямой налог	lugat_examples	lugat:60445	train
 васталы берги	косвенный налог	lugat_examples	lugat:60445	train
@@ -36170,7 +36170,7 @@ kt	ru	source	group	split
 тенбеллиги тутты	лень напастла	lugat_examples	lugat:60631	train
 тавшан изини тапмакъ	напастсть на след зайца	lugat_examples	lugat:60631	train
 бирини юзьлеп джаныны якъмакъ	напасть с упрёками на кого-л.	lugat_examples	lugat:60631	train
-чокъ къар ягъды	напастло много снега	lugat_examples	lugat:60632	test
+чокъ къар ягъды	напастло много снега	lugat_examples	lugat:60632	bad
 бинъ гктар ер сюрьмек	напахать тысячу гектаров	lugat_examples	lugat:60634	train
 былаштырмакъ	напачкать на столе столны	lugat_examples	lugat:60636	train
 оданы былаштырмакъ	напачкать в комнате	lugat_examples	lugat:60636	train
@@ -36278,7 +36278,7 @@ kt	ru	source	group	split
 юреги къуванчкъа толды	сердце наполнилось радостью	lugat_examples	lugat:60728	train
 коксю гъурур дуйгъусынен толды	его грудь наполнилась чувством гордости	lugat_examples	lugat:60728	train
 яры унутылгъан	наполовину забытый	lugat_examples	lugat:60731	train
-мавы, ярысы къырмызы	наполовину синий, наполовину красный ярысы	lugat_examples	lugat:60731	test
+мавы, ярысы къырмызы	наполовину синий, наполовину красный ярысы	lugat_examples	lugat:60731	bad
 яры-ярыгъа эксильмек	уменьшить наполовину	lugat_examples	lugat:60731	train
 эв яры-ярыгъы бош	дом наполовину пуст	lugat_examples	lugat:60731	test
 ишни ярым-юрты япмакъ	делать работу наполовину	lugat_examples	lugat:60731	test
@@ -36391,7 +36391,7 @@ kt	ru	source	group	split
 юксек кергинлик	высокое напряжение	lugat_examples	lugat:60790	train
 алчакъ кергинлик	низкое напряжение	lugat_examples	lugat:60790	train
 олгъан кергинлик	напряжение в экономике экономикада	lugat_examples	lugat:60790	train
-пик вакътында транспортта олгъан кергинлик	напряжение на транспорте в часы пик	lugat_examples	lugat:60790	test
+пик вакътында транспортта олгъан кергинлик	напряжение на транспорте в часы пик	lugat_examples	lugat:60790	bad
 иджадий гъайрет	творческое напряжение	lugat_examples	lugat:60790	train
 зор берип тюшюнмек	напряжённо думать	lugat_examples	lugat:60791	train
 пек гъайрет этип ишлемек	напряжённо работать	lugat_examples	lugat:60791	train
@@ -37012,7 +37012,7 @@ kt	ru	source	group	split
 юре-юре ёлчыкъ япмакъ	наторить тропу	lugat_examples	lugat:61264	train
 гъурбетликте озь ватаныны сагъынмакъ	натосковаться на чужбине	lugat_examples	lugat:61265	train
 устаны къайрамакъ	наточить бритву	lugat_examples	lugat:61266	train
-карандашей бир такъым къарандаш чертмек	наточить	lugat_examples	lugat:61266	test
+карандашей бир такъым къарандаш чертмек	наточить	lugat_examples	lugat:61266	bad
 илячны ач къурсакъкъа ичмек	выпить лекарство натощак	lugat_examples	lugat:61267	train
 адамларны бир-биринен къавгъа эттирмек	натравить людей друг на друга	lugat_examples	lugat:61269	train
 фурун боджеклерини зеэр къойып ёкъ этмек	натравить тараканов	lugat_examples	lugat:61269	train
@@ -37789,9 +37789,9 @@ kt	ru	source	group	split
 бу хаберни алгъан сонъ джаны раат олды	это известие облегчило ему душу	lugat_examples	lugat:62024	train
 тереклерни буз къаплады	деревья обледенели	lugat_examples	lugat:62026	train
 тенбельнинъ тенбели олмакъ	облениться до невозможности	lugat_examples	lugat:62027	train
-мотоциклджынынъ эр ери чамур эди	мотоциклиста облепио грязью	lugat_examples	lugat:62028	dev
+мотоциклджынынъ эр ери чамур эди	мотоциклиста облепио грязью	lugat_examples	lugat:62028	bad
 диварнынъ бирине ресимлер япыштырып чыкъмакъ	облепить одну стенку рисунками	lugat_examples	lugat:62028	dev
-балкъуртлар бал банкасына япырылышты	3.: пчёлы облепили банку с мёдом	lugat_examples	lugat:62028	dev
+балкъуртлар бал банкасына япырылышты	пчёлы облепили банку с мёдом	lugat_examples	lugat:62028	dev
 къашыкъны яламакъ	облизать ложку	lugat_examples	lugat:62030	train
 сыгъыр бузавнынъ эр ерини ялады	корова облизала телёнка	lugat_examples	lugat:62030	train
 копек баласы чанакъны ялап чыкъты	щенок облизаал миску	lugat_examples	lugat:62030	train
@@ -37838,7 +37838,7 @@ kt	ru	source	group	split
 ягъмурдан сонъ тереклер тазерди	после дождя деревья словно обновились	lugat_examples	lugat:62069	train
 яшайышнынъ янъармасы	обновление жизни	lugat_examples	lugat:62070	train
 баарьде табиатнынъ джанланмасы	весеннее обновление природы	lugat_examples	lugat:62070	dev
-парт сыныф ралелерини янъартма	обновление классных	lugat_examples	lugat:62070	dev
+парт сыныф ралелерини янъартма	обновление классных	lugat_examples	lugat:62070	bad
 къучакъламакъ	обнять друга достуны	lugat_examples	lugat:62071	train
 севгилисини къучакъламакъ	обнять любимую	lugat_examples	lugat:62071	train
 тизлерини къучакълап отурмакъ	сидеть обняв колени	lugat_examples	lugat:62071	train
@@ -38223,7 +38223,7 @@ kt	ru	source	group	split
 умютленип къанатлангъан	окрылённый надеждой	lugat_examples	lugat:62448	train
 октябрьде	в октябре	lugat_examples	lugat:62454	train
 октябрьнинъ къачында?	какого октября?	lugat_examples	lugat:62454	train
-армагъыны сувгъа батырмакъ	окунуть палец в воду	lugat_examples	lugat:62456	dev
+армагъыны сувгъа батырмакъ	окунуть палец в воду	lugat_examples	lugat:62456	bad
 бир кере даа далайым ве етер	один раз окунусь и всё	lugat_examples	lugat:62457	train
 о, богъазынаджа сувгъа кирди	она окунулась до шеи	lugat_examples	lugat:62457	train
 масрафыны чыкъармакъ	окупить расходы	lugat_examples	lugat:62459	train
@@ -38363,7 +38363,7 @@ kt	ru	source	group	split
 часам тур. сааткъа бакъып ориентир тутма	ориентирование по	lugat_examples	lugat:62645	train
 тур. харита ярдымынен ориентир тутма	ориентирование с помощью карты	lugat_examples	lugat:62645	train
 тур. пусла ярдымынен ориентир тутма	ориентирование с помощью компаса	lugat_examples	lugat:62645	train
-псих. ориентир къыдырма арекети	ориентировочная деятельность	lugat_examples	lugat:62648	dev
+псих. ориентир къыдырма арекети	ориентировочная деятельность	lugat_examples	lugat:62648	bad
 халкъ чалгъы алетлери такъымы	оркестр народных инструментов	lugat_examples	lugat:62650	train
 анда, къая тёпесинде къартал ювасы бар	там, на скале орлиное гнездо	lugat_examples	lugat:62654	train
 кескин бир козьлер	орлиные очи	lugat_examples	lugat:62654	train
@@ -38483,7 +38483,7 @@ kt	ru	source	group	split
 фактах фактларгъа эсасланмакъ	основываться на	lugat_examples	lugat:62754	train
 насылдыр бир къадын	особа женского пола	lugat_examples	lugat:62755	train
 муим бир шахыс	важная особа	lugat_examples	lugat:62755	train
-къырымтатар тилининъ хусусиетлери	особенности крымскотатарского языка	lugat_examples	lugat:62757	test
+къырымтатар тилининъ хусусиетлери	особенности крымскотатарского языка	lugat_examples	lugat:62757	bad
 о, башкъасына бенъземеген бир адам	он человек особенный	lugat_examples	lugat:62758	train
 онынъ озюне хас айры бир сеси бар	у неё особенный голос	lugat_examples	lugat:62758	train
 мында февкъульаде бир шей ёкъ	в этом нет ничего особенного	lugat_examples	lugat:62758	train
@@ -38643,7 +38643,7 @@ kt	ru	source	group	split
 меним фикрими бильмеге истесенъ, о сени севмей	откровенно тебе скажу, не любит она тебя	lugat_examples	lugat:62891	train
 ачыкъ айтаджакъ олсакъ…	откровенно говоря	lugat_examples	lugat:62891	train
 итирафнынъ ачыкъ юрекнен япылмасы	откровенность признания	lugat_examples	lugat:62892	test
-душманлыкънынъ ачыкътан-ачыкъ олмасы	2.: откровенность вражды	lugat_examples	lugat:62892	test
+душманлыкънынъ ачыкътан-ачыкъ олмасы	откровенность вражды	lugat_examples	lugat:62892	test
 ачыкъ юрекли бир адам	откровенный человек	lugat_examples	lugat:62893	train
 ачыкъ юрекнен япылгъан итираф	откровенное признание	lugat_examples	lugat:62893	train
 ачыкътан-ачыкъ косьтерильген хошнутсызлыкъ	откровенное недовольство	lugat_examples	lugat:62893	train
@@ -38682,8 +38682,8 @@ kt	ru	source	group	split
 дерслерге бармамакъ	от работы от уроков	lugat_examples	lugat:62930	train
 янълыш назариелерден вазгечмек	отмежевать от ошибочных теорий	lugat_examples	lugat:62931	train
 ялынынъ къум топлангъан ери, къум топлангъан ялы	песчаная отмель	lugat_examples	lugat:62933	train
-укъукъны лягъу этме	отмена крепостного права крепостной	lugat_examples	lugat:62934	dev
-башкъа куньге къалдырма	отмена спектакля спектакльни	lugat_examples	lugat:62934	dev
+укъукъны лягъу этме	отмена крепостного права крепостной	lugat_examples	lugat:62934	bad
+башкъа куньге къалдырма	отмена спектакля спектакльни	lugat_examples	lugat:62934	bad
 лягъу этильмек	быть отменённым	lugat_examples	lugat:62935	train
 бедений джезаны лягъу этмек	отменить телесные наказания	lugat_examples	lugat:62936	train
 макеменинъ къарарыны лягъу этмек	отменить решение суда	lugat_examples	lugat:62936	train
@@ -38918,7 +38918,7 @@ kt	ru	source	group	split
 шк. черик нетиджеси баасы	четвертная оценка	lugat_examples	lugat:63125	train
 сувукътан къатып къалмакъ	оцепенеть от холода	lugat_examples	lugat:63126	train
 къоркъудан буз-бузламакъ	оцепенеть от ужаса	lugat_examples	lugat:63126	train
-чинкеленген дам тенекеси	оцинкованное кро­вельное железо	lugat_examples	lugat:63127	dev
+чинкеленген дам тенекеси	оцинкованное кровельное железо	lugat_examples	lugat:63127	dev
 оджакъ башында	у очагга	lugat_examples	lugat:63130	train
 баарь дюльберлиги	очарование весны	lugat_examples	lugat:63131	train
 музыканынъ тылсымлы сеси	очарование музыки	lugat_examples	lugat:63131	train
@@ -39540,7 +39540,7 @@ kt	ru	source	group	split
 о, акъикъий алим	он подлинный учёный	lugat_examples	lugat:63963	train
 алчакъчасына арекет этмек	поступить подло	lugat_examples	lugat:63964	train
 каминге даа одун къоймакъ	подложить дров в камин	lugat_examples	lugat:63965	test
-астарына памукъ къоймакъ	3.: подложить вату	lugat_examples	lugat:63965	test
+астарына памукъ къоймакъ	подложить вату	lugat_examples	lugat:63965	test
 къалп весикъа	подложный документ	lugat_examples	lugat:63966	train
 алчакълыкъ япмакъ	сделать подлость	lugat_examples	lugat:63968	train
 ашаа адам	подлый человек	lugat_examples	lugat:63969	train
@@ -40408,7 +40408,7 @@ kt	ru	source	group	split
 вакъиаларнынъ кетишатыны огюнден корьмек	предвидеть ход событий	lugat_examples	lugat:64811	train
 оладжакъ мувафакъиетке тамшанмакъ	предвкушать успех	lugat_examples	lugat:64812	train
 къабиле башы	предводитель племени	lugat_examples	lugat:64813	train
-агитация сайлавалды тешвикъат	предвыборная	lugat_examples	lugat:64814	test
+агитация сайлавалды тешвикъат	предвыборная	lugat_examples	lugat:64814	bad
 девлетнинъ ичинде	в пределах государства	lugat_examples	lugat:64816	train
 сынъырламакъ	устанавливать пределы	lugat_examples	lugat:64816	train
 сынъырлы	имеющий пределы	lugat_examples	lugat:64816	train
@@ -41226,7 +41226,7 @@ kt	ru	source	group	split
 гуллетмек	привести к процветание	lugat_examples	lugat:65648	train
 сув процедуралары	водные процедуры	lugat_examples	lugat:65650	train
 ёл-ёругъуны анълатмакъ	разъяснить процедуру	lugat_examples	lugat:65650	train
-планны юз йигирми фаиз беджермек	выполнить план на 120 процентов	lugat_examples	lugat:65651	test
+планны юз йигирми фаиз беджермек	выполнить план на 120 процентов	lugat_examples	lugat:65651	bad
 окъума процесси	учебный процесс	lugat_examples	lugat:65652	train
 тантаналы юрюш	праздничная процессия	lugat_examples	lugat:65653	train
 мевтаны сонъки ёлгъа озгъаргъан адамлар	похоронная процессия	lugat_examples	lugat:65653	train
@@ -42032,7 +42032,7 @@ kt	ru	source	group	split
 пирниччиликнен огърашмакъ	заниматься рисоводствм	lugat_examples	lugat:66553	train
 пирнич пастасы	рисовая каша	lugat_examples	lugat:66554	train
 пирнич тарласы, пирничлик	рисовый поле	lugat_examples	lugat:66554	train
-къарандашнен япылгъан ресим	рисунок карандащом	lugat_examples	lugat:66555	test
+къарандашнен япылгъан ресим	рисунок карандащом	lugat_examples	lugat:66555	bad
 ресим устасы	мастер рисунка	lugat_examples	lugat:66555	train
 токъуманынъ орьнеги	рисунок ткани	lugat_examples	lugat:66555	train
 ритмик оюн	ритмический танец	lugat_examples	lugat:66556	train
@@ -42430,7 +42430,7 @@ kt	ru	source	group	split
 сырт къутуп	северный полюс	lugat_examples	lugat:67034	train
 тёгерек	северный полярный круг сырт поляр	lugat_examples	lugat:67034	train
 даиренинъ сегменти	сегмент круга	lugat_examples	lugat:67039	train
-шара шарнынъ сегменти	сегмент	lugat_examples	lugat:67039	test
+шара шарнынъ сегменти	сегмент	lugat_examples	lugat:67039	bad
 омургъа бугъумы	сегмент позвоночника	lugat_examples	lugat:67039	train
 бугунь къачы?	какое сегодня число?	lugat_examples	lugat:67040	train
 бугунь саба	сегодня утром	lugat_examples	lugat:67040	train
@@ -43341,8 +43341,8 @@ kt	ru	source	group	split
 терен бильги	солидные знания	lugat_examples	lugat:67918	train
 сагълам бир эв	солидный дом	lugat_examples	lugat:67918	test
 корюмли акъай	солидный мужчина	lugat_examples	lugat:67918	train
-баягъы яшта бир адам	4.: человек солидного возраста солидный	lugat_examples	lugat:67918	test
-баягъы йыллыкъ иш теджрибеси	5.: солидный опыт работы	lugat_examples	lugat:67918	test
+баягъы яшта бир адам	4.: человек солидного возраста солидный	lugat_examples	lugat:67918	bad
+баягъы йыллыкъ иш теджрибеси	солидный опыт работы	lugat_examples	lugat:67918	test
 шорбагъа туз къоймакъ	солить суп	lugat_examples	lugat:67920	train
 памидор туршусы къоймакъ	солить помидоры	lugat_examples	lugat:67920	train
 кунеште, кунеш ургъан ерде	на солнцепёке	lugat_examples	lugat:67924	train
@@ -44063,7 +44063,7 @@ kt	ru	source	group	split
 бу иш заметке дегер	стоящее дело	lugat_examples	lugat:68733	train
 дикъкъаткъа дегер бир теклиф	стоящее предложение	lugat_examples	lugat:68733	train
 замет чеккен адамнынъ бакъышы	страдальческий взгляд	lugat_examples	lugat:68737	train
-лингв. меджуль дередже	страдательный залог	lugat_examples	lugat:68739	dev
+меджуль дередже	страдательный залог	lugat_examples	lugat:68739	dev
 юрек хасталыгъы чекмек	страдать болезнью сердца	lugat_examples	lugat:68740	train
 сыкъ-сыкъ исал олып турмакъ	страдать поносом	lugat_examples	lugat:68740	train
 юкъусызлыкънен чекишмек	страдать бессоницей	lugat_examples	lugat:68740	train
@@ -45598,7 +45598,7 @@ kt	ru	source	group	split
 балаларгъа, намуслы ве догъру айткъан адам олмакъ кереклигини огретмек	4.: учить детей быть честным и правдивым	lugat_examples	lugat:70550	train
 яхшы окъумакъ	учиться хорошо	lugat_examples	lugat:70551	train
 тесис топлашмасы	учредительное собрание	lugat_examples	lugat:70553	train
-къырымтатар тили севдалары джемиетини тесис этмек	учредить общество любителей крымскотатарского языка	lugat_examples	lugat:70554	dev
+къырымтатар тили севдалары джемиетини тесис этмек	учредить общество любителей крымскотатарского языка	lugat_examples	lugat:70554	bad
 эзикни йодламакъ	помазать ушиб йодом	lugat_examples	lugat:70557	train
 чызма къулачыгъы	ушко сапога	lugat_examples	lugat:70558	train
 чоюн къазаннынъ къулагъы	ушко котла	lugat_examples	lugat:70558	train
@@ -46498,10 +46498,10 @@ kt	ru	source	group	split
 алмаларнынъ эрте пишкен сойлары	ранние сорта яблоко	lugat_examples	lugat:71762	train
 алма багъчасы, алмалыкъ	яблоневый сад	lugat_examples	lugat:71763	train
 эссенция алма эссенциясы	яблочная	lugat_examples	lugat:71765	train
-судгъа бармакъ кере	явиться в суд	lugat_examples	lugat:71768	dev
+судгъа бармакъ кере	явиться в суд	lugat_examples	lugat:71768	bad
 айтылгъан вакъытта кельмек	явиться в назначенный час	lugat_examples	lugat:71768	dev
-хасталыгъына себеп бу олды	это явиилось причиной его болезни	lugat_examples	lugat:71768	dev
-башыма янъы бир фикир кельди: башымда янъы бир фикир пейда олды	явиилась новая мысль	lugat_examples	lugat:71768	dev
+хасталыгъына себеп бу олды	это явиилось причиной его болезни	lugat_examples	lugat:71768	bad
+башыма янъы бир фикир кельди: башымда янъы бир фикир пейда олды	явиилась новая мысль	lugat_examples	lugat:71768	bad
 топлашувгъа кельмеси шарт	явка на собрание обязательна	lugat_examples	lugat:71769	train
 сийрек олгъан шей	редкое явление	lugat_examples	lugat:71770	train
 къуджур бир шей	странное явление	lugat_examples	lugat:71770	train
@@ -47210,7 +47210,7 @@ kt	ru	source	group	split
 роялистлер	роялисты	lugat_examples	lugat:78497	train
 бир пармакьлы брезент къолчакъ	рукавицы брезентовые	lugat_examples	lugat:78502	train
 атешлик бир пармакълы къолчакълар	рукавицы костровые	lugat_examples	lugat:78502	train
-тарзда къуртулып тюшме	вертикальный сброс вертикаль	lugat_examples	lugat:78605	dev
+тарзда къуртулып тюшме	вертикальный сброс вертикаль	lugat_examples	lugat:78605	bad
 малюматлар	статистические сведения статистик	lugat_examples	lugat:78607	train
 ярыкъ чыкъарма	спектральное свечение спектраль	lugat_examples	lugat:78621	train
 шаатлардан соргъу сорамакъ	допрос свидетелей	lugat_examples	lugat:78622	train
@@ -47357,7 +47357,7 @@ kt	ru	source	group	split
 группалашма хасиети	сочетательое свойство	lugat_examples	lugat:79031	train
 къошувнынъ группалашма хасиети	сочетательое свойство сложения	lugat_examples	lugat:79031	train
 бирлештирмек къануны	сочетательый закон	lugat_examples	lugat:79031	train
-теминатыны къорчалагъан васталар	средства защиты программного обеспечения программа	lugat_examples	lugat:79069	test
+теминатыны къорчалагъан васталар	средства защиты программного обеспечения программа	lugat_examples	lugat:79069	bad
 васталары	информатизации информатизация	lugat_examples	lugat:79069	train
 автоматлаштырылгъан информация системалары ве оларнынъ технологияларыны теминлеген васталар	средства обеспечения автоматизированных информационных систем и их технологий	lugat_examples	lugat:79069	test
 изинсиз доступтан къорчалагъан васталар	средства защиты от несанкционированного доступа	lugat_examples	lugat:79069	test
@@ -47370,7 +47370,7 @@ kt	ru	source	group	split
 дереджеи къанун	степенной закон	lugat_examples	lugat:79101	train
 дереджели сыра	степенной ряд	lugat_examples	lugat:79101	train
 диречик шеклинде диаграмма	столбчатая диаграмма	lugat_examples	lugat:79115	train
-оркест телли алетлер оркестри	струный	lugat_examples	lugat:79152	dev
+оркест телли алетлер оркестри	струный	lugat_examples	lugat:79152	bad
 кемане къуйругъы	струнодержатель скрипки	lugat_examples	lugat:79153	train
 халкъ акими	народный судья	lugat_examples	lugat:79168	train
 ярыш акими	судья соревнований	lugat_examples	lugat:79168	train
@@ -47383,7 +47383,7 @@ kt	ru	source	group	split
 текстли меселелер	текстовые задачи	lugat_examples	lugat:79252	train
 метинли хабер	текстовое сообщение	lugat_examples	lugat:79252	train
 метин муаррири	текстовый редактор	lugat_examples	lugat:79252	train
-файл метин файлы	текстовый	lugat_examples	lugat:79252	dev
+файл метин файлы	текстовый	lugat_examples	lugat:79252	bad
 хызмети терминалы	терминал сервисного обслуживания сервис	lugat_examples	lugat:79293	train
 терминаль вазиет	терминальное состояние	lugat_examples	lugat:79294	train
 терминаль тертибат	терминальное устройство	lugat_examples	lugat:79294	train
@@ -48079,8 +48079,8 @@ kt	ru	source	group	split
 кийик гуль	бот. шиповник, дикая роза	lugat_examples	lugat:5729	train
 копек гулю Ускутск. гов.	одуванчик	lugat_examples	lugat:5729	train
 “Баарь кельсе, ачса гуллер, къырмызысын къокъларым”	Когда придёт весна, расцветут розы, я прильну к красной розе	lugat_examples	lugat:5729	train
-гумф этип атмакъ	бабахнуть	lugat_examples	lugat:5758	dev
-гумф этип тюшмек грохнуться гумф этип бомба патлады	взорвалась бомба	lugat_examples	lugat:5758	dev
+гумф этип атмакъ	бабахнуть	lugat_examples	lugat:5758	bad
+гумф этип тюшмек грохнуться гумф этип бомба патлады	взорвалась бомба	lugat_examples	lugat:5758	bad
 гурджи чайы	грузинский чай	lugat_examples	lugat:5779	train
 «Гурьде сесмен джырлайман” фольк.	Пою задорным голосом	lugat_examples	lugat:5784	train
 анда гурюль-гурюль сув акъа	там с грохотом течёт вода	lugat_examples	lugat:5789	train
@@ -48103,7 +48103,7 @@ kt	ru	source	group	split
 ресим дагъламакъ	выжигать рисунок	lugat_examples	lugat:5993	train
 сувукъ юзюмни дагълады	холод обжёг мне лицо	lugat_examples	lugat:5993	train
 “Дагълар дагълады бени, корьген агълады бени»	Холод гор обжигал меня, всем до слез жалко было видеть меня	lugat_examples	lugat:5993	train
-“Дагълар-ташлар инъледи тюфек сесинден»	От выстрела застонали горы и скалы	lugat_examples	lugat:5998	dev
+“Дагълар-ташлар инъледи тюфек сесинден»	От выстрела застонали горы и скалы	lugat_examples	lugat:5998	bad
 дайы, бу кимнмнъ эви?	дядя, это чей дом?	lugat_examples	lugat:6038	train
 дайымнынъ агъасы	двоюродный брат, кузен	lugat_examples	lugat:6038	train
 дев дайын	диал. здоровый, как див	lugat_examples	lugat:6041	train
@@ -48197,7 +48197,7 @@ kt	ru	source	group	split
 дёрдюнджи система геол.	четвертичная система	lugat_examples	lugat:6486	train
 деребей къырал	феодальный монарх	lugat_examples	lugat:6490	train
 деребей кесильмек	превратиться в тирана	lugat_examples	lugat:6490	train
-«Алла дердини берген сонъ дерманыны да берир» посл.	Если Бог послал болезнь, то Он пошлёт и излечение от неё	lugat_examples	lugat:6505	dev
+«Алла дердини берген сонъ дерманыны да берир»	Если Бог послал болезнь, то Он пошлёт и излечение от неё	lugat_examples	lugat:6505	dev
 дерслерни азырламакъ	готовить уроки	lugat_examples	lugat:6513	train
 дерсте	на уроке	lugat_examples	lugat:6513	train
 дерстен чыкъты	вышел с урока	lugat_examples	lugat:6513	train
@@ -48713,7 +48713,7 @@ kt	ru	source	group	split
 Алла керимдир	Бог милостив	lugat_examples	lugat:10429	train
 «Керичнинъ ёллары эниш, чалбаш бора пек яман эриш»	Дороги в Керчь ухабистые, а седоголовый верблюд очень упрям	lugat_examples	lugat:10433	train
 Керич ярымадасы	Керченский полуостров	lugat_examples	lugat:10433	train
-«Бир къотурлы къой бутюн сюрюни кёрлар» посл.	Одна паршивая овца всё стадо портит	lugat_examples	lugat:10440	test
+«Бир къотурлы къой бутюн сюрюни кёрлар» посл.	Одна паршивая овца всё стадо портит	lugat_examples	lugat:10440	bad
 шамата шарт кесильди	шум сразу прекратился	lugat_examples	lugat:10487	train
 3.: такъаттан кесильмек	обессилеть	lugat_examples	lugat:10487	train
 4.: емектен кесильмек	не есть	lugat_examples	lugat:10487	train
@@ -48959,7 +48959,7 @@ kt	ru	source	group	split
 котировка япкъан	котировочный	lugat_examples	lugat:11546	train
 котировка япкъан комиссия	котировочная комиссия	lugat_examples	lugat:11546	train
 кочебе олмакъ	быть кочевником	lugat_examples	lugat:11557	train
-“Язгъа чыкъсам, эв салсам, крамет джапсам, ай	” Дождаться бы мне лета, построил бы я дом, покрыл бы черепицей	lugat_examples	lugat:11586	test
+“Язгъа чыкъсам, эв салсам, крамет джапсам, ай	” Дождаться бы мне лета, построил бы я дом, покрыл бы черепицей	lugat_examples	lugat:11586	bad
 кредитни къайтарып бермек	возвращать, погашать кредит	lugat_examples	lugat:11596	train
 кредитни къайтарып бермеге къабилиети олмакъ	быть кредитоспособным	lugat_examples	lugat:11596	train
 кредит алмакъ	брать кредит	lugat_examples	lugat:11596	train
@@ -48973,7 +48973,7 @@ kt	ru	source	group	split
 янъы кумюш	мельхиор	lugat_examples	lugat:11804	train
 Узакъ Куньдогъуш	Дальний Восток	lugat_examples	lugat:11827	train
 о анда кунь-ярыкъ корьмей	он там не видит света	lugat_examples	lugat:11839	dev
-«Анасыны севмеген, Ватаныны севмеген къайда да барса, кунь-ярыкъ корьмез	» посл. Кто не любит свою мать, тот не любит свою Родину, где бы ни был, ничего хорошего не увидит	lugat_examples	lugat:11839	dev
+«Анасыны севмеген, Ватаныны севмеген къайда да барса, кунь-ярыкъ корьмез	» посл. Кто не любит свою мать, тот не любит свою Родину, где бы ни был, ничего хорошего не увидит	lugat_examples	lugat:11839	bad
 куню-сааты беллими?	время известно?	lugat_examples	lugat:11841	train
 куню-сааты етмек	исполняться – о сроках	lugat_examples	lugat:11841	train
 куню-сааты етмеген	время ещё не подошло	lugat_examples	lugat:11841	train
@@ -49007,7 +49007,7 @@ kt	ru	source	group	split
 пенджерелернинъ аралыкъларыны кягъытнен япыштырып чыкъмакъ	оклеить бумагой щели в окнах	lugat_examples	lugat:12031	test
 кягъытларны къарыштырмакъ	тасовать карты	lugat_examples	lugat:12031	train
 кягъыт къумарбазы	картёжник	lugat_examples	lugat:12031	train
-бумажный дивар кягъыты	бумажные обои	lugat_examples	lugat:12031	test
+бумажный дивар кягъыты	бумажные обои	lugat_examples	lugat:12031	bad
 кягъыт дестеси	колода карт	lugat_examples	lugat:12031	train
 кямиллик аттестаты	аттестат зрелости	lugat_examples	lugat:12040	train
 кяфирнинъ баласы	ах ты, негодник	lugat_examples	lugat:12050	train
@@ -49674,8 +49674,8 @@ kt	ru	source	group	split
 эмир-уль муслимин	повелитель мусульман – селлиф	lugat_examples	lugat:15755	train
 мусульман адам	справедливый человек	lugat_examples	lugat:15777	train
 пек мусульман бир къадын	очень благочестивая женщина	lugat_examples	lugat:15777	dev
-«Яхшылыкъ япмакъ – мусульман адетлерининъ биридир»	Делать добро – один из обычаев мусульман	lugat_examples	lugat:15777	dev
-Сен кимсинъ? – Эльхам дюлюлля мусульманым	– Ты кто? – Я мусульманин	lugat_examples	lugat:15777	dev
+«Яхшылыкъ япмакъ – мусульман адетлерининъ биридир»	Делать добро – один из обычаев мусульман	lugat_examples	lugat:15777	bad
+Сен кимсинъ? – Эльхам дюлюлля мусульманым	– Ты кто? – Я мусульманин	lugat_examples	lugat:15777	bad
 еди мусхаф – бир Къуран	семь “мусхафов” составляют один Коран	lugat_examples	lugat:15780	train
 буюк мутефиккир	колосс мысли	lugat_examples	lugat:15798	train
 Исмаил Гаспринский – халкъымызнынъ улу мутефиккиридир	Исмаил Гаспринский – великий мыслитель крымскотатарского народа	lugat_examples	lugat:15798	train
@@ -49729,7 +49729,7 @@ kt	ru	source	group	split
 нагъыш йинеси	игла для вышивания	lugat_examples	lugat:16046	train
 нагъыш нагъыышламакъ	вышивать	lugat_examples	lugat:16046	train
 миллий нагъыш – халкънынъ кениш таркъалгъан амелий санатынынъ биридир	народная вышивка – самый распространённый вид декоративно-прикладного искусства	lugat_examples	lugat:16046	test
-он эки усулдан бири – алтын къафес усулында япылгъан нагъыш	вышивка, выполненная в технике “алтын хафес” – “золотая клетка”	lugat_examples	lugat:16046	test
+он эки усулдан бири – алтын къафес усулында япылгъан нагъыш	вышивка, выполненная в технике “алтын хафес” – “золотая клетка”	lugat_examples	lugat:16046	bad
 надан къалмакъ	остаться неучем	lugat_examples	lugat:16059	train
 «Надан досттан дана душман яхшыдыр» посл.	Лучше сведущий недруг, чем глупый друг	lugat_examples	lugat:16059	train
 «Наданнен лаф эткендже, ирфаннен таш ташыгъанынъ яхшыдыр» посл. букв.	Чем говорить с невеждой, лучше с просвещённым камни таскать	lugat_examples	lugat:16059	train
@@ -50065,9 +50065,9 @@ kt	ru	source	group	split
 от басмакъ	зарасти, порости	lugat_examples	lugat:17717	train
 от егенлер био.	травоядные	lugat_examples	lugat:17717	train
 от шекилли осюмликлер био.	травянистые растения	lugat_examples	lugat:17717	train
-«Яш юрегим от къа янды, яр»	моё Моё молодое сердце сгорело в огне	lugat_examples	lugat:17718	test
-мен тандырнынъ отында къалдым	перен. я попал в огонь тандыра	lugat_examples	lugat:17718	test
-от баскъан хораздай секириклей диал.	прыгает, как наступивший на огонь петух	lugat_examples	lugat:17718	test
+«Яш юрегим от къа янды, яр»	моё Моё молодое сердце сгорело в огне	lugat_examples	lugat:17718	bad
+мен тандырнынъ отында къалдым	я попал в огонь тандыра	lugat_examples	lugat:17718	test
+от баскъан хораздай секириклей	прыгает, как наступивший на огонь петух	lugat_examples	lugat:17718	test
 открытка ёлламакъ	послать открытку	lugat_examples	lugat:17745	train
 открытка ал­макъ	получить открытку	lugat_examples	lugat:17745	train
 официант олып ишлемек	работать официантом	lugat_examples	lugat:17819	train
@@ -50841,7 +50841,7 @@ kt	ru	source	group	split
 ич терлемеси	брюшной тиф	lugat_examples	lugat:24324	train
 эшкенли терлеме	сыпной тиф	lugat_examples	lugat:24324	train
 къайтавлагъан терлеме	возвратный тиф	lugat_examples	lugat:24324	train
-термаль сувлар геол.	термы	lugat_examples	lugat:24335	dev
+термаль сувлар	термы	lugat_examples	lugat:24335	dev
 фельсефе терминлери	философские термины	lugat_examples	lugat:24339	train
 терминлер лугъаты	терминологический словарь	lugat_examples	lugat:24339	train
 математика терминлери	математические термины	lugat_examples	lugat:24339	train
@@ -51384,10 +51384,10 @@ kt	ru	source	group	split
 къара чай	чай чорный	lugat_examples	lugat:28771	train
 ешиль чай	чай зелёный	lugat_examples	lugat:28771	train
 сютлю чай	чай с молоком	lugat_examples	lugat:28771	train
-пиалагъа чай къоймакъ	налить в пиалу чай	lugat_examples	lugat:28771	dev
+пиалагъа чай къоймакъ	налить в пиалу чай	lugat_examples	lugat:28771	bad
 сакът ол, орьтю устюне чай тёкме	осторожно, не пролей чай на скатерть	lugat_examples	lugat:28771	dev
 чайынъ былтырки олгъан	чай твой остыл	lugat_examples	lugat:28771	dev
-яйла чайы бот.	яйличный чай	lugat_examples	lugat:28771	dev
+яйла чайы бот.	яйличный чай	lugat_examples	lugat:28771	bad
 чай ичмек	пить чай	lugat_examples	lugat:28771	train
 башынъ тёпесинде бир чалаш олмакъ керек	над головой должна быть крыша	lugat_examples	lugat:28868	train
 „Чалашкъа бардым, тай сойдылар, татараш ичине май къойдылар”	пришёл я к ним, они угостили меня пельменями из мяса жеребёнка	lugat_examples	lugat:28868	train
@@ -51493,7 +51493,7 @@ kt	ru	source	group	split
 шан-шурет не олгъаныны бильмек	вкусить славы	lugat_examples	lugat:30253	train
 янъы шапке	новая шапка	lugat_examples	lugat:30258	train
 шапкени киймек	надеть шапку	lugat_examples	lugat:30258	train
-шапке ни чыкъармакъ	снять шапку	lugat_examples	lugat:30258	test
+шапке ни чыкъармакъ	снять шапку	lugat_examples	lugat:30258	bad
 ава шары	воздушный шар	lugat_examples	lugat:30278	train
 уфюрип толдурылгъан шарлар	надувные шары	lugat_examples	lugat:30278	train
 достане шарж	дружеский шарж	lugat_examples	lugat:30287	train
@@ -51699,8 +51699,8 @@ kt	ru	source	group	split
 эттен тюшмек	похудеть	lugat_examples	lugat:31888	train
 этинден тюшкен	перен. он похудел	lugat_examples	lugat:31888	train
 кемигинде эт осьмей	никак не может поправиться, пополнеть	lugat_examples	lugat:31888	dev
-„Кемигинъде эт къалдырмам, ай”	я сделаю так, что у тебя останутся одни кости	lugat_examples	lugat:31888	dev
-эт – этке, сорпа – бетке	диал. означ. и мясо и бульон – одинаково полезны	lugat_examples	lugat:31888	dev
+„Кемигинъде эт къалдырмам, ай”	я сделаю так, что у тебя останутся одни кости	lugat_examples	lugat:31888	bad
+эт – этке, сорпа – бетке	диал. означ. и мясо и бульон – одинаково полезны	lugat_examples	lugat:31888	bad
 этик норма	этическая норма	lugat_examples	lugat:31899	train
 этика – озюни алып барма топлумы	этика это совокупность норм поведения	lugat_examples	lugat:31900	train
 этикет – джемиетте къабул олунгъан арекет тарзы тертиби	этикет это установленный порядок поведения	lugat_examples	lugat:31901	train
@@ -51920,7 +51920,7 @@ kt	ru	source	group	split
 базы бирлери	некоторые из них, кое-кто из них	lugat_examples	lugat:33063	train
 базысы	иной, другой	lugat_examples	lugat:33063	train
 Къызыл Байракълы ист.	Краснознамённый	lugat_examples	lugat:33089	train
-байрамалды тедбирлер предпраздничные мероприятия, байрамалды азырлыкълар	предпраздничные приготовления	lugat_examples	lugat:33092	test
+байрамалды тедбирлер предпраздничные мероприятия, байрамалды азырлыкълар	предпраздничные приготовления	lugat_examples	lugat:33092	bad
 бензин бакы	бензиновый бак	lugat_examples	lugat:33107	train
 эбедий бакире Азрет-и Мерьем	Святая Непорочная Дева Мария	lugat_examples	lugat:33112	train
 авескярлар концертини бакъма	смотр художественной самодеятельности	lugat_examples	lugat:33144	train
@@ -52147,7 +52147,7 @@ kt	ru	source	group	split
 Авам халкъ	простой народ	lugat_examples	lugat:167	train
 Къувушлы аванджы Седали агъа	нарезал табак коушанец Седали ага	lugat_examples	lugat:187	train
 бирер джилек къапып, авеслигинден кечермиз	съев по одной землянике	lugat_examples	lugat:226	train
-автоматнынъ бир сыра атмасы	автматная очередь	lugat_examples	lugat:319	dev
+автоматнынъ бир сыра атмасы	автматная очередь	lugat_examples	lugat:319	bad
 онынъ чырайы агъарды	его лицо побледнело	lugat_examples	lugat:440	train
 Агъзы-бурнунадже толдурылгъан чувал	мешок наполненный под завязку	lugat_examples	lugat:458	train
 Ад-сан белли олмагъан бир адам	никому не известное лицо	lugat_examples	lugat:643	train
@@ -52527,7 +52527,7 @@ kt	ru	source	group	split
 онъа нисбетен бу яхшы	по сравнению с ним этот хорош	lugat_examples	lugat:16622	train
 ерлер номералы	пронумерованные места	lugat_examples	lugat:16727	train
 агъачларнынъ бир обасы къуруй, бир обасы къуруды	одна куча дров сохнет	lugat_examples	lugat:16835	train
-Обасында от биткен	травою	lugat_examples	lugat:16836	dev
+Обасында от биткен	травою	lugat_examples	lugat:16836	bad
 обалап коймакъ	собрать в кучу	lugat_examples	lugat:16838	train
 Обасы мында	все здесь	lugat_examples	lugat:16849	train
 огде	впереди	lugat_examples	lugat:16895	train
@@ -53325,7 +53325,7 @@ kt	ru	source	group	split
 акъча джоймакъ	терять деньги	lugat_examples	lugat:7641	train
 ель уфюре	ветер веет	lugat_examples	lugat:7945	train
 ель тийген тараф	наветренная сторона	lugat_examples	lugat:7945	dev
-ель тиймеген ер	заветрие	lugat_examples	lugat:7945	dev
+ель тиймеген ер	заветрие	lugat_examples	lugat:7945	bad
 ель тиймеген тараф	укрытая от ветра сторона	lugat_examples	lugat:7945	dev
 кеткен тарафынъа уфюрген ель	попутный ветер	lugat_examples	lugat:7945	dev
 даимий ельлер	постоянные ветры	lugat_examples	lugat:7945	train
@@ -54960,7 +54960,7 @@ kt	ru	source	group	split
 сув артувы	разлив, половодье, паводки	lugat_examples	lugat:21916	train
 сув ташкъыны	наводнение	lugat_examples	lugat:21916	train
 сув акъынтысы	поток воды	lugat_examples	lugat:21916	train
-сув ую­рюлюви	водоворот, пучина	lugat_examples	lugat:21916	test
+сув уюрюлюви	водоворот, пучина	lugat_examples	lugat:21916	test
 карбон сувлары	хим. углеводы	lugat_examples	lugat:21916	train
 сув номайлыгъы	обилие воды	lugat_examples	lugat:21916	train
 сув анбары	водохра­нилище	lugat_examples	lugat:21916	train
@@ -55003,8 +55003,8 @@ kt	ru	source	group	split
 буз киби сувукъ сув	вода, холодная, как лёд	lugat_examples	lugat:21965	dev
 мында чокъракъларнынъ суву буз киби сувукъ	здесь, в родниках, вода студена, как лёд	lugat_examples	lugat:21965	dev
 сувукъ шорба	холодный, остывший суп	lugat_examples	lugat:21965	train
-сувукъ бир адам	хо­лодный человек	lugat_examples	lugat:21965	dev
-сувукъ селямлаш­макъ	поздороваться холодно	lugat_examples	lugat:21965	dev
+сувукъ бир адам	холодный человек	lugat_examples	lugat:21965	dev
+сувукъ селямлашмакъ	поздороваться холодно	lugat_examples	lugat:21965	dev
 Сувурмакъып алмакъ	вытащить гвоздь	lugat_examples	lugat:21982	train
 бирининъ джанына суикъаст этмек	покушаться на чью-л. жизнь	lugat_examples	lugat:22006	train
 адам сурети олгъан акъча	монета с изображением человека	lugat_examples	lugat:22067	train
@@ -55165,7 +55165,7 @@ kt	ru	source	group	split
 чалгъы такъымы	инструментальный ансамбль	lugat_examples	lugat:23012	train
 бир талайы тура бир талайы отура эди	часть стояла, часть сидела	lugat_examples	lugat:23027	train
 мейданда бир талай адам бар эди	на площади было скопище людей	lugat_examples	lugat:23027	train
-фашистлер оны копеклерге талатты	фашисты отдали его на растерзание собакам роздирання	lugat_examples	lugat:23050	test
+фашистлер оны копеклерге талатты	фашисты отдали его на растерзание собакам роздирання	lugat_examples	lugat:23050	bad
 талебелер	учащиеся	lugat_examples	lugat:23068	train
 талебе дефтери	ученическая тетрадь	lugat_examples	lugat:23068	train
 1-инджи сыныф талебеси	первоклассник	lugat_examples	lugat:23068	train
@@ -55312,9 +55312,9 @@ kt	ru	source	group	split
 къашыкъларнен тасыр-тусур тасырдай	гремит ложками	lugat_examples	lugat:23513	train
 тасыр-тусур бир шейлер япа	постукивая, что-то делает	lugat_examples	lugat:23513	train
 тасыр-тусур кельди	пришёл шумно	lugat_examples	lugat:23513	train
-„Къайда бакъсам, эр бир ерде корьдим татар сачылгъан”	куда б я ни посмотрел, вижу, как разбросаны татары	lugat_examples	lugat:23519	dev
+„Къайда бакъсам, эр бир ерде корьдим татар сачылгъан”	куда б я ни посмотрел, вижу, как разбросаны татары	lugat_examples	lugat:23519	bad
 Къырым татарлары – Къырымнынъ ярашыгъы ве айырылмаз парчасы	крымские татары – неотъемлемая часть Крыма	lugat_examples	lugat:23519	dev
-„Татар бар мы деп ким сорай – мына, мен барман, адын-санын таныгъан джаш татарман”	если спросят, есть ли тут татарин, я отвечу: есть – вот он я, молодой татарин, который помнит о своих корнях: є – ось він я, молодий татарин, який пам’ятає про своє коріння	lugat_examples	lugat:23519	dev
+„Татар бар мы деп ким сорай – мына, мен барман, адын-санын таныгъан джаш татарман”	если спросят, есть ли тут татарин, я отвечу: есть – вот он я, молодой татарин, который помнит о своих корнях: є – ось він я, молодий татарин, який пам’ятає про своє коріння	lugat_examples	lugat:23519	bad
 татий-татий этмек	ходить	lugat_examples	lugat:23531	train
 татий-татий эт!	говорят ребёнку, приучая его ходить	lugat_examples	lugat:23531	train
 татиль вакътында	во время каникул	lugat_examples	lugat:23532	train
@@ -55663,7 +55663,7 @@ kt	ru	source	group	split
 чапа тиш	кривые выпирающие вперёд зубы	lugat_examples	lugat:24851	train
 чапа тиш адам	человек с торчащими зубами	lugat_examples	lugat:24851	test
 азув тиш	коренной зуб	lugat_examples	lugat:24851	train
-азув тиштен алдын тургъан	предкоренной зуб	lugat_examples	lugat:24851	test
+азув тиштен алдын тургъан	предкоренной зуб	lugat_examples	lugat:24851	bad
 кесиджи тишлер	резцы	lugat_examples	lugat:24851	train
 усть тишлер	верхние зубы	lugat_examples	lugat:24851	train
 аст тишлер	нижние зубы	lugat_examples	lugat:24851	train
@@ -55683,7 +55683,7 @@ kt	ru	source	group	split
 тишлери тюшмек	выпадать	lugat_examples	lugat:24851	train
 тиш сырытмакъ	скалить зубы	lugat_examples	lugat:24851	train
 тиши къамашмакъ	набить оскомину	lugat_examples	lugat:24851	train
-тиш къамашмасы тиш	оскомина	lugat_examples	lugat:24851	test
+тиш къамашмасы тиш	оскомина	lugat_examples	lugat:24851	bad
 тишининъ агърысы тутты	у него разболелся зуб	lugat_examples	lugat:24851	test
 тишим агъырып башлады	у меня зуб начал болеть	lugat_examples	lugat:24851	test
 тишимнинъ агърысы къалды	у меня зуб перестал болеть	lugat_examples	lugat:24851	test
@@ -56398,7 +56398,7 @@ kt	ru	source	group	split
 харач сатылмакъ	пойти с молотка	lugat_examples	lugat:28117	train
 хардал газы хим.	горчичный газ	lugat_examples	lugat:28129	train
 ихтималдан харыч вакъиа	невероятный случай	lugat_examples	lugat:28156	train
-инсанларнынъ хас душманлары	злейшийе враги человечества	lugat_examples	lugat:28158	dev
+инсанларнынъ хас душманлары	злейшийе враги человечества	lugat_examples	lugat:28158	bad
 бир хасиети олмакъ	обладать каким-л. свойством	lugat_examples	lugat:28163	train
 эр шейнинъ озь бир хасиети бар	у каждой вещи есть свои особенности, свойства	lugat_examples	lugat:28163	train
 агъыр хаста	тяжёлый больной, тяжелобольной	lugat_examples	lugat:28170	train
@@ -56589,7 +56589,7 @@ kt	ru	source	group	split
 чарпсын!	где там!	lugat_examples	lugat:29098	train
 Акъчанъыз чокътыр? – Я-я, чарпсын!	– Денег у вас, наверное, много? – Да где там!	lugat_examples	lugat:29098	train
 столнынъ аякълары чарпынды	у стола перекосились ножки	lugat_examples	lugat:29103	train
-2.: эки фикир чарпышты	столкнулись два мнения	lugat_examples	lugat:29105	dev
+эки фикир чарпышты	столкнулись два мнения	lugat_examples	lugat:29105	dev
 чаршенбеден сонъ	после среды	lugat_examples	lugat:29115	train
 эр чаршенбе	каждую среду	lugat_examples	lugat:29115	train
 бир чаршенбе кечирип	через одну среду	lugat_examples	lugat:29115	train
@@ -56639,7 +56639,7 @@ kt	ru	source	group	split
 чёльмекчилер	керамисты	lugat_examples	lugat:29340	train
 айнынъ чембери	диск луны	lugat_examples	lugat:29347	train
 серник чёпю	спичечная щепка	lugat_examples	lugat:29363	train
-орталыкъны чёплюк толдырып къоймакъ	насорить	lugat_examples	lugat:29371	dev
+орталыкъны чёплюк толдырып къоймакъ	насорить	lugat_examples	lugat:29371	bad
 о ернинъ чёплюкини мен сипирип алдым	я вымел мусор, который был там	lugat_examples	lugat:29371	dev
 мен сени черттим	я тебя запятнал	lugat_examples	lugat:29421	train
 къалем чертмек	чинить перо	lugat_examples	lugat:29421	train
@@ -56964,7 +56964,7 @@ kt	ru	source	group	split
 эвсиз къалмакъ	остаться без крова	lugat_examples	lugat:31059	train
 эвсизлер	не имеющие дома, бездомные	lugat_examples	lugat:31059	train
 эвсиз-баркъсыз къалмакъ	остаться ни с чем	lugat_examples	lugat:31060	train
-къойларны эгерекке айдап алып кирип къапат	диал. загони овец в кошару и закрой	lugat_examples	lugat:31071	dev
+къойларны эгерекке айдап алып кирип къапат	загони овец в кошару и закрой	lugat_examples	lugat:31071	dev
 джюйрюкни эгерлемек	оседлать скакуна	lugat_examples	lugat:31073	train
 эгерлеп оламамакъ	не мочь оседлать	lugat_examples	lugat:31073	train
 тек эглендженен вакъыт кечирильмей	одними развлечениями время не проводят	lugat_examples	lugat:31110	train
@@ -58165,7 +58165,7 @@ kt	ru	source	group	split
 ян тарафтан	с боков чего-л.	lugat_examples	lugat:37746	train
 бир шейнинъ эр эки янында	по бокам чего-л.	lugat_examples	lugat:37746	train
 самырнынъ аркъасы янларындан зияде къара	спина соболя темнее, чем бока	lugat_examples	lugat:37746	train
-бот. ян тамыр	боковой корень	lugat_examples	lugat:37749	dev
+ян тамыр	боковой корень	lugat_examples	lugat:37749	dev
 ян къабургъа	боковое ребро	lugat_examples	lugat:37749	train
 пич филис	боковой побег	lugat_examples	lugat:37749	train
 янашадан эскен ель	боковой ветер	lugat_examples	lugat:37749	dev
@@ -58630,13 +58630,13 @@ kt	ru	source	group	split
 талебенинъ тыш къыяфети	внешний вид ученика	lugat_examples	lugat:40015	dev
 тыш къыяфетининъ бенъземеси	внешнее сходство	lugat_examples	lugat:40015	dev
 хастанынъ мучелерини корип чыкъмакъ	внешний осмотр больного	lugat_examples	lugat:40015	dev
-био. усть ортю	внешний покров	lugat_examples	lugat:40015	dev
+усть ортю	внешний покров	lugat_examples	lugat:40015	dev
 онынъ тышкъы ювашлыгъына алданмакъ мумкюн	его внешнее спокойствие обманчиво	lugat_examples	lugat:40015	dev
 оданынъ тышкъа бакъкъан пенджерелери	внешние окна комнаты	lugat_examples	lugat:40015	dev
 мемлекеттен тыш базар	внешний рынок	lugat_examples	lugat:40015	dev
 тышкъы сиясет	внешняя политика	lugat_examples	lugat:40015	train
 тыш къуветлери	внешние силы	lugat_examples	lugat:40015	train
-тыш мемлекетлерд тиджарет	внешняя торговля	lugat_examples	lugat:40015	dev
+тыш мемлекетлерд тиджарет	внешняя торговля	lugat_examples	lugat:40015	bad
 дикъкъатыны джельп этмек	привлекать внимание	lugat_examples	lugat:40023	train
 дикъкъатны озюне джельп этмек	обратить на себя внимание	lugat_examples	lugat:40023	train
 дикъкъаткъа ляйыкъ	достойный внимания	lugat_examples	lugat:40023	train
@@ -58706,9 +58706,9 @@ kt	ru	source	group	split
 имкяны олмакъ	иметь возможность	lugat_examples	lugat:40364	train
 кетмеге имкян бар	вы имеете возможность уехать	lugat_examples	lugat:40364	test
 бир шейнинъ оладжагъына инанмакъ	верить в возможность чего-л.	lugat_examples	lugat:40364	test
-кельмеге имкян ёкъ, кочип кельмекнинъ имкяны ёкъ	нет возможности переезда кочип	lugat_examples	lugat:40364	test
-къуртарыла билир исе, оны къуртармакъ керек	нужно спасти по возможности всё не	lugat_examples	lugat:40364	test
-къуртарып олсакъ, оны къуртармакъ керек	не	lugat_examples	lugat:40364	test
+кельмеге имкян ёкъ, кочип кельмекнинъ имкяны ёкъ	нет возможности переезда кочип	lugat_examples	lugat:40364	bad
+къуртарыла билир исе, оны къуртармакъ керек	нужно спасти по возможности всё не	lugat_examples	lugat:40364	bad
+къуртарып олсакъ, оны къуртармакъ керек	не	lugat_examples	lugat:40364	bad
 мумкюн дередже бундан къачынмакъ керек	по мере возможности этого следует избегать	lugat_examples	lugat:40364	test
 имкянны къачырмакъ	упустить возможность	lugat_examples	lugat:40364	train
 ички имкяниетлер	внутренние возможности	lugat_examples	lugat:40364	train
@@ -58759,7 +58759,7 @@ kt	ru	source	group	split
 сербест фиятнен	по вольной цене	lugat_examples	lugat:40550	train
 арткъач сербест шакъа	слишком вольная шутка	lugat_examples	lugat:40550	test
 сербест лакъырдылар	вольные разговоры	lugat_examples	lugat:40550	train
-истесенъ, оны яп	4.: ты волен делать, что тебе угодно не	lugat_examples	lugat:40550	test
+истесенъ, оны яп	4.: ты волен делать, что тебе угодно не	lugat_examples	lugat:40550	bad
 истесенъиз, буны япа билесинъиз	вы вольны это сделать	lugat_examples	lugat:40550	test
 бильгенинъиз киби япа билесинъиз	вы вольны поступать по-своему	lugat_examples	lugat:40550	test
 ираде кучю	сила воли	lugat_examples	lugat:40568	train
@@ -58981,7 +58981,7 @@ kt	ru	source	group	split
 умют эткенимизден де яхшы олды	вышло лучше, чем ожидали	lugat_examples	lugat:41970	dev
 бу материалдан яхшы антер чыкъар	из этой материи выйдет хорошее платье	lugat_examples	lugat:41970	dev
 эркянындан чыкъмакъ	выйти из состава комиссии комиссия	lugat_examples	lugat:41970	train
-боя дженктен чыкъмакъ	выйти из	lugat_examples	lugat:41970	dev
+боя дженктен чыкъмакъ	выйти из	lugat_examples	lugat:41970	bad
 янъы дерслик чыкъты	вышел новый учебник	lugat_examples	lugat:41970	dev
 олгъан акъчам битти	у меня вышли все деньги	lugat_examples	lugat:41970	dev
 муддети битти	срок уже вышел	lugat_examples	lugat:41970	train
@@ -59540,7 +59540,7 @@ kt	ru	source	group	split
 сен ичюн	для тебя	lugat_examples	lugat:45769	train
 ким ичюн?	для кого?	lugat_examples	lugat:45769	train
 неге?	для чего?	lugat_examples	lugat:45769	train
-балаларъа оюнджакълар сатын алмакъ	купить игрушки для детей	lugat_examples	lugat:45769	dev
+балаларъа оюнджакълар сатын алмакъ	купить игрушки для детей	lugat_examples	lugat:45769	bad
 сигар ичмекнинъ сагълыкъкъа зарары бар	курить вредно для здоровья	lugat_examples	lugat:45769	dev
 балалар эдебияты	литература для детей	lugat_examples	lugat:45769	train
 тюб урбасы долабы	шкаф для белья	lugat_examples	lugat:45769	dev
@@ -60222,7 +60222,7 @@ kt	ru	source	group	split
 бозукъ килит	испорченный замок	lugat_examples	lugat:51984	train
 чюрюген тишлер	испорченные зубы	lugat_examples	lugat:51984	train
 бозулгъан азыкъ маллары	испорченные продукты	lugat_examples	lugat:51984	test
-салат бозулгъан салата	испорченный	lugat_examples	lugat:51984	test
+салат бозулгъан салата	испорченный	lugat_examples	lugat:51984	bad
 бозукъ кейф	испорченное настроение	lugat_examples	lugat:51984	train
 ахлыкъы бозукъ адам	испорченный человек	lugat_examples	lugat:51984	test
 къоркъу ичинде	в испуге	lugat_examples	lugat:52005	train
@@ -60574,7 +60574,7 @@ kt	ru	source	group	split
 къалакъланмакъ	копаться в гардеробе гардеробда	lugat_examples	lugat:54578	train
 къарыштырмакъ	гардеробны	lugat_examples	lugat:54578	train
 потфельде къалакъланмакъ	копаться в портфеле	lugat_examples	lugat:54578	train
-башындан кечкенлерни бирер-бирер козь огюне кетимек	копаться в своих переживаниях	lugat_examples	lugat:54578	test
+башындан кечкенлерни бирер-бирер козь огюне кетимек	копаться в своих переживаниях	lugat_examples	lugat:54578	bad
 сен ненен огърашасынъ шу?	ты что там копаешься?	lugat_examples	lugat:54578	test
 учь капик	три копейки	lugat_examples	lugat:54583	train
 погов. капикни саймагъан кумюшни тапмаз	копейка рубль бережёт	lugat_examples	lugat:54583	train
@@ -60963,7 +60963,7 @@ kt	ru	source	group	split
 лентасы	конвейерная лента конвейер	lugat_examples	lugat:56512	train
 тыртыр	гусеничная лента	lugat_examples	lugat:56512	train
 лентасына язмакъ	записать на магнитофонную ленту магнитофон	lugat_examples	lugat:56512	train
-реки йылан киби созулгъан озен	лента	lugat_examples	lugat:56512	test
+реки йылан киби созулгъан озен	лента	lugat_examples	lugat:56512	bad
 тенбелликни енъмек	побороть в себе лень	lugat_examples	lugat:56522	train
 татлы юкъысырамадан козьлерим юмулып кете	2.: Сладкая лень смыкает глаза	lugat_examples	lugat:56522	train
 чам орманы, чамлыкъ	сосновый лес	lugat_examples	lugat:56540	train
@@ -61111,12 +61111,12 @@ kt	ru	source	group	split
 янъы ай	серп луны	lugat_examples	lugat:57165	train
 толгъун ай, айнынъ он дёрдю	полная луна	lugat_examples	lugat:57165	dev
 бети айнынъ он дёрдю киби	лицо, как полная луна	lugat_examples	lugat:57165	dev
-луне ай ярыгъында кезме	прогулка при	lugat_examples	lugat:57165	dev
+луне ай ярыгъында кезме	прогулка при	lugat_examples	lugat:57165	bad
 ай айдынлыгъы	лунное сияние	lugat_examples	lugat:57170	train
 ай ярыгъында	при лунном свете	lugat_examples	lugat:57170	train
 айдын гедже	лунная ночь	lugat_examples	lugat:57170	train
 ай ярыкъ геджелери, айдын геджелер	лунные ночи	lugat_examples	lugat:57170	train
-дан да яхшы	лучше чем… …	lugat_examples	lugat:57193	test
+дан да яхшы	лучше чем… …	lugat_examples	lugat:57193	bad
 кеч олсун, хайырлысы олсун	лучше поздно, чем никогда	lugat_examples	lugat:57193	test
 даа яхшы	тем лучше	lugat_examples	lugat:57193	train
 бугунь ава яхшыджа	сегодня погода лучше	lugat_examples	lugat:57193	test
@@ -61124,11 +61124,11 @@ kt	ru	source	group	split
 ондан яхшы кимсе йырлап оламаз	лучше его никто не споёт	lugat_examples	lugat:57193	test
 хаста кунь-куньден тюзеле	больной с каждым днём чувствует себя лучше	lugat_examples	lugat:57193	test
 эсир олмакътан олюм яхшыдыр	лучше смерть, чем рабство	lugat_examples	lugat:57193	test
-погов. акъыл акъылдан устюндир	ум хорошо, а два лучше	lugat_examples	lugat:57193	test
+акъыл акъылдан устюндир	ум хорошо, а два лучше	lugat_examples	lugat:57193	test
 эски дост душман олмаз	старый друг лучше новых двух	lugat_examples	lugat:57193	test
-аз олсун, саз олсун	лучше меньше да лучше	lugat_examples	lugat:57193	test
-посл. бугуньки тавукъ ярынки къаздан яхшыдыр	лучше синица в руки, чем журавль в небе	lugat_examples	lugat:57193	test
-погов. бинъ кере эшиткенинъден бир кере корьгенинъ яхшы	лучше один раз увидеть, чем сто раз услышать	lugat_examples	lugat:57193	test
+аз олсун, саз олсун	лучше меньше да лучше	lugat_examples	lugat:57193	bad
+бугуньки тавукъ ярынки къаздан яхшыдыр	лучше синица в руки, чем журавль в небе	lugat_examples	lugat:57193	test
+бинъ кере эшиткенинъден бир кере корьгенинъ яхшы	лучше один раз увидеть, чем сто раз услышать	lugat_examples	lugat:57193	test
 хаста тюзелип башлады	больному лучше	lugat_examples	lugat:57193	test
 мен озюмни яхшы дуйып башладым	мне лучше	lugat_examples	lugat:57193	test
 илячны ич, енгиллеширсинъ	прими лекарство, тебе станет лучше	lugat_examples	lugat:57193	test
@@ -62021,13 +62021,13 @@ kt	ru	source	group	split
 балалар отны таптады	дети намяли траву	lugat_examples	lugat:60575	train
 омузларны эзип-эзип окъаламакъ	намять плечи	lugat_examples	lugat:60575	train
 чокъ бахшыш кетирмек	нанести подарков	lugat_examples	lugat:60581	train
-халкъымыз – иджжаткяр халкъ	наш народ – созидатель	lugat_examples	lugat:60882	dev
+халкъымыз – иджжаткяр халкъ	наш народ – созидатель	lugat_examples	lugat:60882	bad
 мында яхшы адамлар яшай	народ здесь хороший	lugat_examples	lugat:60882	dev
 халкъ ичинден чыкъкъанлар	выходцы из народа	lugat_examples	lugat:60882	dev
 эмекдар халкъ	трудовой народ	lugat_examples	lugat:60882	train
-де даяныкълы экен бу спортчылар миллети!	какой выносливый народ эти спортсмены! не	lugat_examples	lugat:60882	dev
+де даяныкълы экен бу спортчылар миллети!	какой выносливый народ эти спортсмены! не	lugat_examples	lugat:60882	bad
 мейдан адамнен толгъан	площадь заполнена народом	lugat_examples	lugat:60882	dev
-сокакъларда пек чокъ адам бар	улицы полны народу	lugat_examples	lugat:60882	dev
+сокакъларда пек чокъ адам бар	улицы полны народу	lugat_examples	lugat:60882	bad
 топлашувда адам чокъ эди	на собрании было много народу	lugat_examples	lugat:60882	dev
 тертипни бозмакъ	нарушить порядок	lugat_examples	lugat:60923	train
 планы бирининъ планларыны бозмакъ	нарушить чьи-л.	lugat_examples	lugat:60923	train
@@ -62762,8 +62762,8 @@ kt	ru	source	group	split
 ай-ай, не джояджакъ ве не тападжагъынъны эвельден бильсенъ	не знаешь, где найдёшь, где потеряешь	phrases	lemma:ай-ай	train
 ай-ай, ойле олса эди	шутл. если бы да кабы	phrases	lemma:ай-ай	train
 ай-ай, оладжакъ шейни эвельден бильсенъ де	кабы знать да ведать	phrases	lemma:ай-ай	train
-айды шуны?; демесе?	что ты говоришь? что вы говорите?	phrases	lemma:айды	dev
-айды, ольмез; айды, бир шей олмаз	голова не отвалится у кого	phrases	lemma:айды	dev
+айды шуны?; демесе?	что ты говоришь? что вы говорите?	phrases	lemma:айды	bad
+айды, ольмез	голова не отвалится у кого	phrases	lemma:айды	dev
 айды, пек ойле балабан адам дегиль; ким олгъан шу?	не велика птица	phrases	lemma:адам	train
 зарары ёкъ	не велика важность	phrases	lemma:айды-айды	train
 айланайым дедим; бир шейсиз	просто так	phrases	lemma:айланайым	train
@@ -63168,7 +63168,7 @@ kt	ru	source	group	split
 бабадан оксюз къалмакъ; бабасыз къалмакъ	потерять отца	phrases	lemma:баба	train
 бабасынынъ фиятыны сорамакъ	загнуть цену	phrases	lemma:баба	train
 бабасынынъ озю; бабасынынъ бурнундан тюшкен	вылитый отец	phrases	lemma:баба	train
-баб-б-бам сен къачмакъ	уносить ноги	phrases	lemma:къачмакъ	dev
+баб-б-бам сен къачмакъ	уносить ноги	phrases	lemma:къачмакъ	bad
 багълайыджы алкъа	связующее звено	phrases	lemma:алкъа	train
 багъны бакъсанъ – багъ олур, бакъмасанъ – дагъ олур	без хорошего ухода нет хорошего дохода	phrases	lemma:багъ	train
 „Багъышланъыз,”– демек	просить извинения у кого	phrases	lemma:айып	train
@@ -64612,7 +64612,7 @@ kt	ru	source	group	split
 джентильменджесине мукъавеле	джентльменское соглашение	phrases	lemma:анълашма	train
 джеп акъчасы	карманные расходы	phrases	lemma:акъча	train
 джесаретке кельмек; джесаретини топламакъ	собираться с духом	phrases	lemma:бир	train
-джесюрджесине эляк олмакъ; джесюрлер олюминен ольмек	пасть смертью храбрых	phrases	lemma:да	dev
+джесюрджесине эляк олмакъ	пасть смертью храбрых	phrases	lemma:да	dev
 джесюрлик куреш вакътында пейда ола	мужество рождается в борьбе	phrases	lemma:вакътында	train
 джесюрликтен эписинден устюн чыкъмакъ	превзойти всех мужеством	phrases	lemma:да	dev
 джеэннем машнасы	адская машина	phrases	lemma:да	train
@@ -64635,7 +64635,7 @@ kt	ru	source	group	split
 дикъкъат-итибарындан къачмакъ	выпадать с поля зрения	phrases	lemma:да	train
 дикъкъаткъа ляйыкъ	стоит внимания	phrases	lemma:дикъкъат	train
 дикъкъатны бир шейге джельп этмек	сосредоточивать внимание на чём	phrases	lemma:бир	train
-дикъкъатны джельп этмек; джумленинъ дикъкъатыны озюне джельп этмек	привлекать к себе внимание	phrases	lemma:да	dev
+дикъкъатны джельп этмек	привлекать к себе внимание	phrases	lemma:да	dev
 дикъкъатынъыз ичюн миннетдарлыкъ бильдирем; дикъкъат эткенинъиз ичюн тешеккюр этем	благодарю за внимание	phrases	lemma:бильдирмек	train
 динини-йыманыны сёгмек	на чём свет стоит ругать	phrases	lemma:авам	train
 динълемеге биле истемей	слышать не хочет	phrases	lemma:бильмек	train
@@ -64697,21 +64697,21 @@ kt	ru	source	group	split
 дюньянынъ малыны берсенъ биле кельмез	калачом не заманишь	phrases	lemma:адамакъ	train
 дюньянынъ четине; бабамнынъ артына	к чёрту на рога, к чёрту на кулички	phrases	lemma:арт	train
 еди кере ольче, бир кере кес	семь раз отмерь, а раз отрежь	phrases	lemma:бир	train
-еди къат кокте олмакъ; озюни еди къат кокте дуймакъ	на седьмом небе	phrases	lemma:дуймакъ	dev
+еди къат кокте олмакъ	на седьмом небе	phrases	lemma:дуймакъ	dev
 еди къат тер тёкти	семь потов сошло с кого	phrases	lemma:еди	train
 ёкъ олды деп сай	пиши пропало	phrases	lemma:гъайып	train
-ёкъ ол огюмден; ёкъ ол козюм огюнден	уходи прочь с глаз	phrases	lemma:да	dev
+ёкъ ол огюмден	уходи прочь с глаз	phrases	lemma:да	dev
 ёкъ олса, ёкъ	нет так нет	phrases	lemma:олмакъ	train
 ёкъ, джаным, ойле дегиль	ничего подобного	phrases	lemma:дегиль	train
 ёкъ, ёкъ, Алла разы олсун	и не подумаю	phrases	lemma:алла	train
 ёкъ-ёкъ, Алла разы олсун, манъа керекмей; пек керек эди о манъа!	как прошлогодний снег	phrases	lemma:алла	train
 ёкъ-ёкъ, Алла разы олсун; бакъ я да бакъ сен оны!	как бы не так	phrases	lemma:алла	train
-ёкъкъа чаре ёкъ; ёкъ шей – ёкъ	на нет суда нет	phrases	lemma:да	dev
+ёкъкъа чаре ёкъ	на нет суда нет	phrases	lemma:да	dev
 ёкъкъа чыкъармакъ	свести на нет	phrases	lemma:чыкъармакъ	train
 ёкъкъа чыкъмакъ	сходить на нет	phrases	lemma:чыкъмакъ	train
 ёл алмакъ; ёлгъа чыкъмакъ; ёлуна реван олмакъ	двигаться в путь	phrases	lemma:алмакъ	train
 ёл косьтериджи йылдыз	путеводная звезда	phrases	lemma:да	dev
-ёлдан чыкъмакъ; ёлны шашырмакъ	сходить с пути	phrases	lemma:да	dev
+ёлдан чыкъмакъ	сходить с пути	phrases	lemma:да	dev
 ёлгъа чыкъмаздан эвель олгъан насиат; ёл алды насиаты	напутственное слово	phrases	lemma:адам	train
 ёлгъа чыкъсанъ, ёллугъынъ янынъда олсун	едешь на день, а хлеба бери на неделю	phrases	lemma:аш	train
 ёлда ятмай	не валяется	phrases	lemma:ятмакъ	train
@@ -64724,7 +64724,7 @@ kt	ru	source	group	split
 ёлуны ачмакъ	убирать с дороги	phrases	lemma:ачмакъ	train
 ёлуны кесмек	становиться поперёк дороги кому	phrases	lemma:кесмек	train
 ёлуны шашыргъан киби юрьмек	ходит как потерянный	phrases	lemma:да	dev
-ёлуны шашырмакъ; ёлундан сапмакъ	сбиваться с пути	phrases	lemma:да	dev
+ёлуны шашырмакъ	сбиваться с пути	phrases	lemma:да	dev
 ель къайда уфюрсе, анда кетмек	плыть по течению	phrases	lemma:анда	train
 ель уфюрген тарафкъа; ель къайда уфюрсе, анда	куда ветер дует	phrases	lemma:анда	train
 ель уфюрген тарафкъа кетмек; ель къайда уфюрсе, анда кетмек	идти, куда ветер дует	phrases	lemma:анда	train
@@ -64760,7 +64760,7 @@ kt	ru	source	group	split
 жереп атмакъ	бросать жребий	phrases	lemma:атмакъ	train
 жереп манъа тюшти	жребий пал	phrases	lemma:ве	train
 жереп ташланды; жереп чекильди	жребий брошен	phrases	lemma:жереп	train
-жувулдап ягъмур ягъа, шиведе: къопкъанен къуйгъандайын джавун джава	хляби небесные разверзлись	phrases	lemma:да	dev
+жувулдап ягъмур ягъа, шиведе: къопкъанен къуйгъандайын джавун джава	хляби небесные разверзлись	phrases	lemma:да	bad
 жувулдап ягъмакъ	ливмя лить	phrases	lemma:акъкъында	train
 жувулдап ягъмур яга	дождь как из ведра	phrases	lemma:жувулдамакъ	train
 завкъ-сефанен кечкен яшайыш	праздная жизнь	phrases	lemma:да	dev
@@ -64912,10 +64912,10 @@ kt	ru	source	group	split
 иш еринден кочьти	лёд тронулся	phrases	lemma:ер	train
 иш еринден къыбырдамай	а воз и ныне там	phrases	lemma:да	dev
 иш токътап къалды	дело заглохло	phrases	lemma:иш	train
-иш юрюше; ишимиз онъ кете	дело на мази	phrases	lemma:да	dev
+иш юрюше	дело на мази	phrases	lemma:да	dev
 иш юрюше; иш яхшы кете	дело спорится	phrases	lemma:иш	train
 иш юрюшмей	дело не клеится	phrases	lemma:да	train
-иш юрюшмей; ишлер къартоп	дело не ладится	phrases	lemma:да	dev
+иш юрюшмей	дело не ладится	phrases	lemma:да	dev
 иш япмагъан янълышмай	кто не пашет, у того и огрехов нет	phrases	lemma:да	dev
 ишни битирген сонъ, кезмек де мумкюн	кончил дело, гуляй смело	phrases	lemma:битирмек	train
 ишанч багъламакъ	вселять надежду	phrases	lemma:багъламакъ	train
@@ -64965,7 +64965,7 @@ kt	ru	source	group	split
 йинелер устюнде отурмакъ	как на иголках	phrases	lemma:да	dev
 йип богъазына демек	оставить на произвол судьбы	phrases	lemma:богъаз	train
 йип индже еринден узюле	где тонко, там и рвётся	phrases	lemma:да	dev
-йыкъылгъанны урмайлар; йыкъылгъанны тепмейлер	лежачего не бьют	phrases	lemma:да	dev
+йыкъылгъанны урмайлар	лежачего не бьют	phrases	lemma:да	dev
 йыкъылып къалгъандже; эси кеткендже	до упаду	phrases	lemma:йыкъылмакъ	train
 йылан киби бургъучланмакъ	извиваться ужом	phrases	lemma:бургъучланмакъ	train
 йыланнынъ тили киби тили бар; тили зеэр	злой на язык	phrases	lemma:бар	train
@@ -65009,7 +65009,7 @@ kt	ru	source	group	split
 анъламакъ мумкюн	сам за себя говорит	phrases	lemma:анъламакъ	train
 кельмешекнинъ бири	залётная птица	phrases	lemma:адам	train
 кемалатлыкънынъ юкъары нокътасы	книжн. верх совершенства	phrases	lemma:да	dev
-кемиклери чыкъып къалгъан; къакъач киби	кожа да кости	phrases	lemma:да	dev
+кемиклери чыкъып къалгъан	кожа да кости	phrases	lemma:да	dev
 кемиклеринде эт осьмемек	высохнуть как сухарь	phrases	lemma:кемик	train
 кене озь дегенини япа	опять за своё	phrases	lemma:бильмек	train
 озь дегенини япып башламакъ	начинать своё	phrases	lemma:айтмакъ	train
@@ -65038,7 +65038,7 @@ kt	ru	source	group	split
 кескин сёз	крепкое слово	phrases	lemma:биберли	train
 кестирип айтмакъ	отрезать	phrases	lemma:айтмакъ	train
 кет мындан!; аякъларынъны авуштыр мындан!	прочь отсюда	phrases	lemma:авуштырмакъ	train
-„Кет мындан!”– демек	показать на двери	phrases	lemma:да	dev
+„Кет мындан!”– демек	показать на двери	phrases	lemma:да	bad
 кет, джеэннем ол	к чёрту	phrases	lemma:джейнем	train
 кет, джеэннем ол; гъайып олмакъ	ко всем чертям, к чертям собачьим	phrases	lemma:гъайып	train
 кеткен сайын енгиль олмай	час от часу не легче	phrases	lemma:да	dev
@@ -65050,7 +65050,7 @@ kt	ru	source	group	split
 кетсин, козюм корьмесин; корьмеге козюм ёкъ	с глаз долой – из сердца вон	phrases	lemma:кетмек	train
 кеч къалмакъ – ольмек демектир	промедление смерти подобно	phrases	lemma:кеч	train
 кечкен куннен; кечкен куннинъ тарихынен	задним числом	phrases	lemma:кечмек	train
-кечкен кунь кери къайтмаз; кечкен куньлерни кери къайтарамазсынъ	вчерашнего дня не воротишь	phrases	lemma:да	dev
+кечкен кунь кери къайтмаз; кечкен куньлерни кери къайтарамазсынъ	вчерашнего дня не воротишь	phrases	lemma:да	bad
 кечкенге мази дерлер	кто старое помянет, тому глаз вон	phrases	lemma:демек	train
 кечмиши белли олмагъан	тёмное прошлое	phrases	lemma:белли	train
 кечмишнинъ аляметлери	тени прошлого	phrases	lemma:алямет	train
@@ -65365,7 +65365,7 @@ kt	ru	source	group	split
 къафасында эр шей къарма-къарышыкъ	каша в голове у кого	phrases	lemma:баш	train
 къафасында мийи олмагъан адам; башында акълы ёкъ	пустая голова	phrases	lemma:адам	train
 къача-къач этмек; табана къувет къачмакъ; баб-б-бам сен къачмакъ	обращаться в бегство	phrases	lemma:къача-къач	train
-къачакълап юрьмек; къачакъта олмакъ	быть в бегах	phrases	lemma:къачакъ	dev
+къачакълап юрьмек	быть в бегах	phrases	lemma:къачакъ	dev
 къачмагъа ёл бакъмакъ	смотреть в кусты	phrases	lemma:арамакъ	train
 къачып къуртулмакъ	спасаться бегством	phrases	lemma:къачмакъ	train
 къачыргъан сёзюнъни къайтарамазсынъ	слово не воробей	phrases	lemma:къачырмакъ	dev
@@ -65405,7 +65405,7 @@ kt	ru	source	group	split
 къолундан кельгенини япмакъ; къолундан кельген эр шейни япмакъ	сделать всё возможное	phrases	lemma:кельмек	train
 къолундан къачырмакъ	упускать из рук	phrases	lemma:къачырмакъ	train
 къолунъ сынса, енъ ичинде къалсын	не выносить сор из избы	phrases	lemma:ара	train
-къолуны коксюне къойып	положа руку на сердце	phrases	lemma:да	dev
+къолуны коксюне къойып	положа руку на сердце	phrases	lemma:да	bad
 къолуны узатмакъ	протянуть руку	phrases	lemma:алмакъ	train
 къомшудан къотур юкъар; кимге баш къошсанъ, онъа бенъзерсинъ	с кем поведёшься, от того и наберёшься	phrases	lemma:баш	train
 къомшунынъ тавугъы – къаз, корюне	в чужих руках ломоть велик	phrases	lemma:апай	train
@@ -65414,7 +65414,7 @@ kt	ru	source	group	split
 къоркъубильмез бирининъ джесюрлиги	отчаянная храбрость	phrases	lemma:адам	train
 къоркъугъа тюшмек	труса праздновать	phrases	lemma:къоркъу	train
 къоркъугъа тюшмек; отю патлай	страх берёт кого	phrases	lemma:джакъ	train
-къоркъудан отю патламакъ	остолбенеть	phrases	lemma:да	dev
+къоркъудан отю патламакъ	остолбенеть	phrases	lemma:да	bad
 къоркъып къалтыр-къалтыр къалтырамакъ	бросать в дрожь кого	phrases	lemma:да	dev
 къркъакъ базыргян не кяр этер не зарар	волков бояться – в лес не ходить	phrases	lemma:базыргян	train
 къуванчта да, къайгъыда да берабер олмакъ	делить горе	phrases	lemma:берабер	train
@@ -65454,10 +65454,10 @@ kt	ru	source	group	split
 къушлар учкъан юксеклигинден	с высоты птичьего полёта	phrases	lemma:къуш	train
 къыбыр-къыбыр, бир дакъкъа тынмай	вертится как сорока на колу	phrases	lemma:бир	train
 къыдыргъан белясыны да тапа шиведе: була, Мевлясыны да	кто за чем пойдёт, то и найдёт	phrases	lemma:беля	train
-къыдыргъан тапар; къыдырсанъыз – тапарсынъыз	ищите и обрящете	phrases	lemma:да	dev
+къыдыргъан тапар; къыдырсанъыз – тапарсынъыз	ищите и обрящете	phrases	lemma:да	bad
 къыдыргъаныны тапты; ох олсун	туда ему и дорога	phrases	lemma:беля	train
 къыдырмасанъ – тапмазсынъ	чего не поищешь, того и не сыщешь	phrases	lemma:арамакъ	train
-къыз киби утанчакъ	фольк. Красная девица	phrases	lemma:да	dev
+къыз киби утанчакъ	Красная девица	phrases	lemma:да	dev
 къызгъанч козьнен	завистливыми глазами	phrases	lemma:бакъкъаламакъ	train
 къызгъын чалгъы вакъты	горячее время	phrases	lemma:вакъыт	train
 къызым, санъа айтам, келиним, сен динъле	тонкий намёк на толстые обстоятельства	phrases	lemma:айтмакъ	train
@@ -65506,7 +65506,7 @@ kt	ru	source	group	split
 лафны башкъа тарафкъа бурмакъ	заминать разговор	phrases	lemma:башкъа	train
 лафны узакътан башламакъ	говорить издалека	phrases	lemma:алмакъ	train
 лафы чокъ – иши ёкъ	шуму много, а толку мало	phrases	lemma:да	dev
-лафы чокънынъ – иши ёкъ; лафы чокъ, иши – ёкъ	кто много говорит, тот мало делает	phrases	lemma:да	dev
+лафы чокънынъ – иши ёкъ	кто много говорит, тот мало делает	phrases	lemma:да	dev
 тишлеп-тишлеп алмакъ	язвить на чей счёт	phrases	lemma:алмакъ	train
 лафынъда ве арекетлеринъде сакът ол	полегче на поворотах	phrases	lemma:арекет	train
 лафыны денъиштирмек	петь другую песню	phrases	lemma:денъиштирмек	train
@@ -65532,7 +65532,7 @@ kt	ru	source	group	split
 маддесине келишмемек	приходиться не по вкусу	phrases	lemma:келишмемек	train
 маджера пешинде олгъан	искатель приключений	phrases	lemma:да	dev
 мазунлыкъкъа алып бармакъ	приводить в уныние	phrases	lemma:алмакъ	train
-мазунлыкъкъа къапылмакъ; гъам-къасеветке далмакъ	впадать в уныние	phrases	lemma:гъам-къасевет	test
+мазунлыкъкъа къапылмакъ	впадать в уныние	phrases	lemma:гъам-къасевет	test
 майлы мышыкъ бакъышы	масляный взор	phrases	lemma:бакъыш	train
 майлы мышыкъ киби эткен къабаатыны биле	знает кошка, чьё мясо съела	phrases	lemma:бильмек	train
 маймул киби айланмакъ	вертеться юлой	phrases	lemma:айланмакъ	train
@@ -65542,7 +65542,7 @@ kt	ru	source	group	split
 корьмейип сатын алмакъ; устю къапалы базарлыкъ этмек	кота в мешке купить	phrases	lemma:алмакъ	train
 манъа не ондан; меним не ишим	мне какая печаль	phrases	lemma:ве	train
 маневий азыкъ; маневий ихтиядж	духовная пища	phrases	lemma:азыкъ	train
-маниа олмакъ; сед чекильген олмакъ	быть помехой	phrases	lemma:маниа	dev
+маниа олмакъ	быть помехой	phrases	lemma:маниа	dev
 маниа ашмакъ	брать барьер	phrases	lemma:ашмакъ	train
 маниалар къурмакъ; седлер чекмек	чинить препятствия	phrases	lemma:къурмакъ	train
 маниалары эксик олгъан ёлнен юрьмек	идти по линии наименьшего сопротивления	phrases	lemma:да	dev
@@ -65574,7 +65574,7 @@ kt	ru	source	group	split
 мен не хызмет эте билем санъа?	чем могу быть полезен?	phrases	lemma:бильмек	train
 козь боямакъ	пускать пыль в глаза	phrases	lemma:бойле	train
 мен онъа не дейим де, о манъа не дей	я про сапоги, а он про пироги	phrases	lemma:де	train
-дели дегилим; делим ёкъса	козёл отпущения	phrases	lemma:да	dev
+дели дегилим	козёл отпущения	phrases	lemma:да	dev
 мен сени яраттым, мен де сени гъайып этерим	я тебя породил, я тебя и убью	phrases	lemma:гъайып	train
 мен шакъа этмейим; шакъа-шакъа – юрек якъа	кроме шуток	phrases	lemma:мен	train
 онынъ не олгъаныны бильмек	видеть насквозь кого	phrases	lemma:бильмек	train
@@ -65620,7 +65620,7 @@ kt	ru	source	group	split
 муим бир роль ойнамакъ	играть роль	phrases	lemma:бир	train
 муим дереджеге етмек	приобрести значение	phrases	lemma:артмакъ	train
 муитни къыздырмакъ	книжн. накалять атмосферу	phrases	lemma:дередже	train
-мумия киби отура	сидит как мумия	phrases	lemma:да	dev
+мумия киби отура	сидит как мумия	phrases	lemma:да	bad
 мумкюн олгъаны къадар яхшы	как нельзя лучше	phrases	lemma:ве	train
 мумкюн, ве эм де керек	можно и должно	phrases	lemma:ве	train
 мунасебет ара бозгъунлыгъынен битмек	зубы поломать на ком, на чём, об кого, обо что	phrases	lemma:ара	train
@@ -65664,7 +65664,7 @@ kt	ru	source	group	split
 насыл джевап береджегини бильмеди; не демеге бильмеди	не нашёл, что ответить	phrases	lemma:бермек	train
 насыл боран къопты да сени мында кетирди	какой ветер занёс	phrases	lemma:боран	train
 насыл да олса...	так или иначе	phrases	lemma:да	dev
-насыл кельди, ойле де кетти; кельгени киби де кетти	как пришло, так и ушло	phrases	lemma:да	dev
+насыл кельди, ойле де кетти	как пришло, так и ушло	phrases	lemma:да	dev
 насыл махлюкътыр бу?; бу насыл махлюкъ?	шутл. что за зверь	phrases	lemma:бу	train
 насыл олгъаны белли дегиль	невесть какой	phrases	lemma:белли	train
 насыл олса да	хоть как	phrases	lemma:да	dev
@@ -65707,10 +65707,10 @@ kt	ru	source	group	split
 не вакъыттан берли?	с каких пор?	phrases	lemma:берли	train
 не демеге бильмемек; айтмагъа сёзю къалмамакъ	крыть нечем	phrases	lemma:айтмакъ	train
 не демекке?	с какой стати?	phrases	lemma:не	train
-не десенъ де...; не япсанъ да...	как не крути, как ни верти	phrases	lemma:да	dev
+не десенъ де...	как не крути, как ни верти	phrases	lemma:да	dev
 не десенъ де...	что ни говори	phrases	lemma:де	train
 не джанынъ истей...; истеген шейинъ...	что угодно	phrases	lemma:джан	train
-не ерде олса да; не ерде олмасын	где бы то ни было	phrases	lemma:да	dev
+не ерде олса да	где бы то ни было	phrases	lemma:да	dev
 не истесенъ, бар	уст. чего изволите	phrases	lemma:бар	train
 не истесень яп; истегенинъ киби ойнат	хоть верёвку вей	phrases	lemma:истемек	train
 не ичюн ве неге	зачем и для чего	phrases	lemma:ве	train
@@ -65726,12 +65726,12 @@ kt	ru	source	group	split
 не оласа-олсун деп...	очертя голову	phrases	lemma:демек	train
 аралары бозулды	чёрная кошка пробежала между кем	phrases	lemma:ара	train
 не олды я онъа?; не хыяр олды я онъа?	какая муха укусила кого	phrases	lemma:не	train
-не олса олсун; ольсем олерим, къалсам къалырым	что будет, то будет	phrases	lemma:да	dev
+не олса олсун	что будет, то будет	phrases	lemma:да	dev
 не олса-олсун	что бы то ни было	phrases	lemma:алмакъ	train
 не олса-олсун, тек къавгъа олмасын	худой мир лучше доброй ссоры	phrases	lemma:да	dev
 не расткельсе, ...	что попало	phrases	lemma:не	train
 не расткельсе, оны	какой попало	phrases	lemma:не	train
-не сачсанъ, о чыкъар; къазангъа не ташласанъ, къашыгъынъа да о чыкъар	что посеешь, то и пожнёшь	phrases	lemma:да	dev
+не сачсанъ, о чыкъар	что посеешь, то и пожнёшь	phrases	lemma:да	dev
 не селям не келям	ни ответа ни привета	phrases	lemma:келям	train
 не турып олмакъ, не отурып	ни стать ни сесть	phrases	lemma:не	train
 не тюшюнеджегини бильмемек	теряться в догадках	phrases	lemma:бильмек	train
@@ -65887,8 +65887,8 @@ kt	ru	source	group	split
 озюне кельмек; эси кельмек	приходить в себя	phrases	lemma:кельмек	train
 озюне компания япмакъ	составить себе компанию	phrases	lemma:бенъземек	train
 озюне санем этмек	создать кумира	phrases	lemma:да	dev
-озюне чекмеген сюрюнип ольсюн; озюнъки якъын	своя рубашка ближе к телу	phrases	lemma:да	dev
-озюне эминлик; озюне эмин олма	уверенность в себе	phrases	lemma:да	dev
+озюне чекмеген сюрюнип ольсюн	своя рубашка ближе к телу	phrases	lemma:да	dev
+озюне эминлик	уверенность в себе	phrases	lemma:да	dev
 озюне юва япмакъ	свить гнездо	phrases	lemma:озь	train
 душман къазанмакъ	наживать врага	phrases	lemma:душман	train
 ёл ачмакъ	прокладывать	phrases	lemma:ачмакъ	train
@@ -66052,11 +66052,11 @@ kt	ru	source	group	split
 онен шакъа этмеге олмай; о, шакъа анъламай; онъа шакъа кечмей	с ним шутки плохи	phrases	lemma:анъламакъ	train
 иш битмей	не делает погоды кто, что	phrases	lemma:битмек	train
 онъа бир тюрлю лаф тесир этмей, инатнынъ бири	хоть кол на голове теши кому	phrases	lemma:бир	train
-онъа эпбир; дюнья янса, иши ёкъ ёкъ	ему всё трын-трава	phrases	lemma:да	dev
+онъа эпбир	ему всё трын-трава	phrases	lemma:да	dev
 онъа ярашмай	не к лицу кому	phrases	lemma:ве	train
 онъа бир шей тесир этмей	как горох об стенку	phrases	lemma:бир	train
 истесе атеш алып янсын	всё нипочём	phrases	lemma:алмакъ	train
-онъа не олды шу?; не олды шунъа	какая муха укусила его	phrases	lemma:да	dev
+онъа не олды шу?	какая муха укусила его	phrases	lemma:да	dev
 онъа оны япмакъ бир шей дегиль	ничего не стоить кому сделать что	phrases	lemma:бир	train
 онъа пара акъып тура	грести загребать деньги лопатой	phrases	lemma:акъмакъ	train
 онъа пек япышалар	липнут к нему как мухи	phrases	lemma:о	train
@@ -66106,7 +66106,7 @@ kt	ru	source	group	split
 кимсенен иши ёкъ	нет дела кому до кого	phrases	lemma:бильмек	train
 къолундан эр шей келе; къоллары алтын кесе	и швец, и жнец, и в дуду игрец	phrases	lemma:алтын	train
 лафы арам	и речи нет о чём	phrases	lemma:арам	train
-лафынынъ дады ёкъ; лафындан къусаджагъынъ келе	уши вянут от чего	phrases	lemma:да	dev
+лафынынъ дады ёкъ	уши вянут от чего	phrases	lemma:да	dev
 машалласы бар	выглядеть молодцом	phrases	lemma:бар	train
 меракълы ери да шунда даа	в том-то и фокус	phrases	lemma:да	dev
 сагълыгъы еринде	здоровья ему не занимать	phrases	lemma:еринде	train
@@ -66261,7 +66261,7 @@ kt	ru	source	group	split
 садакъанен яшамакъ	жить подачками	phrases	lemma:да	train
 садыкъ дост; джан досту	верный друг	phrases	lemma:ве	train
 сайгъы ве урьмет саиби олмакъ	быть в почёте	phrases	lemma:ве	train
-сайгъы саиби олмакъ; урьмети олмакъ	быть в почёте	phrases	lemma:да	dev
+сайгъы саиби олмакъ	быть в почёте	phrases	lemma:да	dev
 сайгъы-итибар саиби тавырыны алмакъ	принимать солидный вид	phrases	lemma:алмакъ	train
 сайгъылы джемаат	честной народ	phrases	lemma:да	train
 сайлавларда рей бермейип къалдырмакъ	прокатать на вороных	phrases	lemma:бир	train
@@ -66299,7 +66299,7 @@ kt	ru	source	group	split
 сафны бозмакъ	ломать ряды	phrases	lemma:бир	train
 къум киби	как песок морской	phrases	lemma:киби	train
 сачлары ап-акъ олгъан; сачларына къырав тюшкен	как лунь седой	phrases	lemma:ап-акъ	train
-сачма лафлар этмек; замзакъ масалы окъумакъ	болтать чепуху	phrases	lemma:да	dev
+сачма лафлар этмек	болтать чепуху	phrases	lemma:да	dev
 сачма лафнынъ озю	чистейший вздор	phrases	lemma:да	dev
 сачма эмиш-демиш	вздорный слух	phrases	lemma:сачма	train
 сачма-сапан сёзлер	ерунда на постном масле	phrases	lemma:сачма-сабан	train
@@ -66331,7 +66331,7 @@ kt	ru	source	group	split
 сёзюни туткъан; бир сёзде тургъан; сёзюне садыкъ	верный своему слову	phrases	lemma:адам	train
 сёзюни тутмакъ	сдержать слово	phrases	lemma:сёз	train
 сёзюни тутмакъ; сёзюнинъ саиби олмакъ	сдерживать слово	phrases	lemma:олмакъ	train
-сёзюни тутмамакъ; дегенинден къайтмакъ	нарушить слово	phrases	lemma:да	dev
+сёзюни тутмамакъ	нарушить слово	phrases	lemma:да	dev
 селям алейкум	доброго здоровья	phrases	lemma:селям	train
 селям алейкум	моё почтение	phrases	lemma:да	train
 Селяметине коре Келямети	каков Савва, такова ему и слава	phrases	lemma:корьмек	train
@@ -66397,7 +66397,7 @@ kt	ru	source	group	split
 сонъки тамчысынадже; сонъки тамчысына къадар	всё до капельки	phrases	lemma:дамла	train
 сонъки темсильджи; сонъки могикан; могиканларнынъ сонъкиси	последний из могикан	phrases	lemma:бир	train
 сонъу белли	один конец	phrases	lemma:бармакъ	train
-сонъу ёкъ; уджу-буджу ёкъ	нет конца	phrases	lemma:да	dev
+сонъу ёкъ	нет конца	phrases	lemma:да	dev
 сонъуна исе...; сонъгъулыкъкъа исе...	в заключение	phrases	lemma:исе	train
 сонъунынъ башланмасы	начало конца	phrases	lemma:башланма	train
 сорай-сорай Стамбулгъа етерсинъ	язык до Киева доведёт	phrases	lemma:етмек	train
@@ -66420,7 +66420,7 @@ kt	ru	source	group	split
 сурукъ къадар бою бар, зерре къадар акълы ёкъ	летами ушёл, а ума не дошёл	phrases	lemma:акълы	train
 сурукънынъ эки уджу да булашыкъ; таякънынъ эки уджу бар	палка о двух концах	phrases	lemma:бар	train
 сыгъынакъ акъкъы бермек	предоставлять право убежища	phrases	lemma:акъкъы	train
-сыгъырны сагъгъан киби сагъмакъ	ирон. дойная корова	phrases	lemma:да	dev
+сыгъырны сагъгъан киби сагъмакъ	дойная корова	phrases	lemma:да	dev
 сыджагъы олмакъ; сыджакънен ятмакъ	лежать в жару	phrases	lemma:олмакъ	train
 сыджакъ сёз юреклернинъ ягъыны ирите	ласковое слово что весенний день	phrases	lemma:джыллы	train
 бир шей япмакъ меджбуриетинде къалдырмакъ	припирать в угол кого	phrases	lemma:бир	train
@@ -66446,7 +66446,7 @@ kt	ru	source	group	split
 табиат къучагъында	на лоне природы	phrases	lemma:къучакъ	train
 табиат эвляды	уст. шутл. дитя природы	phrases	lemma:табиат	train
 табиатнынъ оюны	игра природы	phrases	lemma:оюн	train
-табиий шей; олуджыдыр	в природе вещей	phrases	lemma:да	dev
+табиий шей	в природе вещей	phrases	lemma:да	dev
 табиий афет; табиат афети	стихийное бедствие	phrases	lemma:афет	train
 табиий сайланма	естественный отбор	phrases	lemma:да	train
 табиий сынъырлар	естественные границы	phrases	lemma:сынъыр	train
@@ -66465,7 +66465,7 @@ kt	ru	source	group	split
 такъдирини сынамакъ	искушать судьбу	phrases	lemma:сынамакъ	train
 такъдирнинъ эмринен	книжн. волею судеб	phrases	lemma:да	train
 талап этмек	предъявлять требование	phrases	lemma:талап	train
-талийнинъ джильвеси; къадернинъ истизасы	книжн. ирония судьбы	phrases	lemma:да	dev
+талийнинъ джильвеси	книжн. ирония судьбы	phrases	lemma:да	dev
 там акълы олмакъ	быть правым	phrases	lemma:акълы	train
 арбий азырлыкъта олгъан	в полной готовности	phrases	lemma:азырлыкъ	train
 догрусыны айтмакъ	правду-матку говорить	phrases	lemma:айтмакъ	train
@@ -66477,7 +66477,7 @@ kt	ru	source	group	split
 тамам-тамам	в обрез	phrases	lemma:тамам-тамам	train
 тамам-тамам	в самый раз	phrases	lemma:келишмек	train
 тамамынен эмин олмакъ	быть в полной уверенности	phrases	lemma:бутюнлей	train
-тамамынен шашмалатмакъ; шашмалатып къоймакъ	сбить с толку	phrases	lemma:да	dev
+тамамынен шашмалатмакъ	сбить с толку	phrases	lemma:да	dev
 тамчы-тамчы...; тама-тама...	капля по капле	phrases	lemma:тама-тама	train
 тамшанып отурмакъ	глотать слюнки	phrases	lemma:отурмакъ	train
 тамыр атмакъ	пускать корни	phrases	lemma:атмакъ	train
@@ -66557,7 +66557,7 @@ kt	ru	source	group	split
 тиз чёкип яшагъандже, ольгенинъ яхшы	лучше умереть стоя, чем жить на коленях	phrases	lemma:о	train
 тизгинлерини башкъасынынъ элине бермек	ходить на поводу чьём, у кого	phrases	lemma:арекет	train
 тийильмеген алда	в нетронутом виде	phrases	lemma:ал	train
-тийип лаф этмек	подтрунивать	phrases	lemma:да	dev
+тийип лаф этмек	подтрунивать	phrases	lemma:да	bad
 тикенсиз гуль олмай	нет розы без шипов	phrases	lemma:гуль	train
 тикленип турмакъ	торчком стоять	phrases	lemma:да	train
 тили бармай	язык не поворачивается	phrases	lemma:айтмакъ	train
@@ -66603,7 +66603,7 @@ kt	ru	source	group	split
 еринден кочюрмек	сдвигать с мёртвой точки	phrases	lemma:бир	train
 толу шекильде	в полной форме	phrases	lemma:толу	train
 тонъкъанынъ-тонъкъасы; матювнинъ-матюви	глуп как сивый мерин	phrases	lemma:тонъкъанынъ-тонъкъасы; матювнинъ-матюви	train
-топ-толу; истегенинъ къадар	полным-полно	phrases	lemma:да	dev
+топ-толу; истегенинъ къадар	полным-полно	phrases	lemma:да	bad
 тувгъан эв	родные пенаты	phrases	lemma:ватан	train
 тургъан акъикъат	старая истина	phrases	lemma:акъикъат	train
 тургъан еринде чапмакъ	бег на месте	phrases	lemma:еринде	train
@@ -66629,7 +66629,7 @@ kt	ru	source	group	split
 тынъкъыны чыкъармамакъ	не сметь пикнуть	phrases	lemma:да	train
 тыныш алмайып; башыны котермейип	не разгибая спины	phrases	lemma:алм	train
 тырнакъ тюбюнден кир къыдырмакъ	привередничать	phrases	lemma:кирмек	train
-тыштан йылтырамакъ; тыштан йылтырай, ичтен къалтырай	внешний лоск	phrases	lemma:да	dev
+тыштан йылтырамакъ	внешний лоск	phrases	lemma:да	dev
 тюбюнде атеш яна	земля горит под ногами у кого	phrases	lemma:атеш	train
 тюбюнден кесильген киби авдарылды	как сноп повалился	phrases	lemma:авдарылмакъ	train
 тюбю-тамырындан	в корне	phrases	lemma:тюбю-тамырындан	train
@@ -66652,7 +66652,7 @@ kt	ru	source	group	split
 узакъ кечмиште; къадимий заманларда; Адем атанынъ кунюнде	в далёком прошлом	phrases	lemma:адем	train
 узакъкъа ынтылмакъ	рваться вдаль	phrases	lemma:да	train
 узакътан давулнынъ сеси хош келе	за морем телушка полушка, да рубль перевоз	phrases	lemma:да	dev
-узун лаф; сонъу олмагъан лаф	долгая песня	phrases	lemma:да	dev
+узун лаф	долгая песня	phrases	lemma:да	dev
 узункъулакътан эшиттим	сорока на хвосте принесла	phrases	lemma:узункъулакъ	train
 укюм сюрмек	вступать в права	phrases	lemma:башламакъ	train
 Улу Ватан дженкининъ ветераны	ветеран Великой Отечественной войны	phrases	lemma:ватан	train
@@ -66678,7 +66678,7 @@ kt	ru	source	group	split
 урып эсини алмакъ	спустить шкуру с кого	phrases	lemma:алмакъ	train
 урып эзмесини чыкъармакъ	намять бока кому	phrases	lemma:да	dev
 урьлюк, тенълик, къардашлыкъ	свобода, равенство, братство	phrases	lemma:да	dev
-урьмет саиби; урьмет къазангъан инсан	окружённый ореолом почёта	phrases	lemma:да	dev
+урьмет саиби	окружённый ореолом почёта	phrases	lemma:да	dev
 урьмет сакъалгъа дегиль – акъылгъа	не за бороду – за ум жалуют	phrases	lemma:акъыл	train
 урьмет этмек; сайгъы косьтермек	отдавать честь	phrases	lemma:косьтермек	train
 урьмети олмакъ	в почёте	phrases	lemma:да	train
@@ -66777,7 +66777,7 @@ kt	ru	source	group	split
 хызметине коре фият кесмек	оценить по достоинству кого	phrases	lemma:инмек	train
 хырсыз тутулса – иши иш	по заслугам вора жалуют	phrases	lemma:иш	train
 хырсызлыкънен тутулмагъан – хырсыз сайылмай	не пойман – не вор	phrases	lemma:адам	train
-хырсызны тили туттура; хырсыз хырлы олмаз	на воре шапка горит	phrases	lemma:да	dev
+хырсызны тили туттура	на воре шапка горит	phrases	lemma:да	dev
 хыяр алырсынъ; алдынъ хыяр	чорта лысого	phrases	lemma:алмакъ	train
 чабик-чабик	на скорую руку	phrases	lemma:аджеле-аджеле	train
 чагъырылгъан мусафир	званый гость	phrases	lemma:мусафир	train
@@ -66856,7 +66856,7 @@ kt	ru	source	group	split
 шакъа деп къабул этмек	принимать за шутку	phrases	lemma:демек	train
 шакъа тарзында; шакъа шеклинде	в шутку	phrases	lemma:тарз	train
 шакъагъа вакъты ёкъ	не до шуток кому	phrases	lemma:ал	train
-шакъанъ четте турсун; шакъаны ташла; шакъа кечмей	шутки в сторону	phrases	lemma:да	dev
+шакъанъ четте турсун	шутки в сторону	phrases	lemma:да	dev
 шакъа-шакъа – юрек яка; шакъа дегиль	шутки шутками	phrases	lemma:бу	train
 шамата котермек, шамата къопармакъ	поднимать шум	phrases	lemma:котермек	train
 шаматалы яшайыш	шумная жизнь	phrases	lemma:шаматалы	train
@@ -66867,7 +66867,7 @@ kt	ru	source	group	split
 шахсий менлик дуйгъусы	чувство собственного достоинства	phrases	lemma:дуйгъу	train
 шахсий хусусиетлери олмамакъ	не иметь своего лица	phrases	lemma:олмакъ	train
 шахсий эсаплар	личные счёты	phrases	lemma:шахсий	train
-шах-шах-шах кульмек; кулип ольмек	смеяться	phrases	lemma:да	dev
+шах-шах-шах кульмек	смеяться	phrases	lemma:да	dev
 шахыс культы	культ личности	phrases	lemma:кульмек	train
 шашмалап къалмакъ	сбиваться с толку	phrases	lemma:да	train
 шашмалап къалмакъ	быть в заблуждении	phrases	lemma:къалмакъ	train
@@ -66962,7 +66962,7 @@ kt	ru	source	group	split
 экинджи плангъа чекильмек	отходить на второй план	phrases	lemma:да	dev
 экисини бир этмек; экисини бир корьмек	ставить знак равенства	phrases	lemma:бир	train
 экиюзьлю адам; экиюзьлю Янус	книжн. Двуликий Янус	phrases	lemma:адам	train
-экиюзьлюлик арекетилери япмакъ	вести двойную игру	phrases	lemma:да	dev
+экиюзьлюлик арекетилери япмакъ	вести двойную игру	phrases	lemma:да	bad
 экиюзьлюлик япмакъ; тышы йылтырай, ичи къалтырай	кривить душой	phrases	lemma:ич	train
 эксилип башламакъ; эксилип бармакъ	идти на убыль	phrases	lemma:бармакъ	train
 эли-аягъы къалтырамакъ	поджилки трясутся	phrases	lemma:къалтырамакъ	train
@@ -66983,7 +66983,7 @@ kt	ru	source	group	split
 эмек адамлары; чалышкъан адамлар	люди труда	phrases	lemma:адам	train
 эмек ветераны	ветеран труда	phrases	lemma:ветеран	train
 эмиетини котермек ичюн	для большей важности	phrases	lemma:ичюн	train
-эмин олунъыз; шекинъиз олмасын	будьте уверены, вне всякого сомнения	phrases	lemma:да	dev
+эмин олунъыз	будьте уверены, вне всякого сомнения	phrases	lemma:да	dev
 эминлигини ёкъ этмемек	не терять почвы под ногами	phrases	lemma:да	dev
 эминликнен башламакъ	брать старт	phrases	lemma:алмакъ	train
 эмиш-демиш джайратмакъ	пускать молву	phrases	lemma:да	train
@@ -67055,7 +67055,7 @@ kt	ru	source	group	split
 эр шей еринде	всё налицо	phrases	lemma:еринде	train
 эр шей еринде; эр шей яхшы	всё в порядке	phrases	lemma:еринде	train
 эр шей инсан ичюн, эр шей инсан хайырына	всё во имя человека, всё для блага человека	phrases	lemma:инсан	train
-эр шей ола; чешит-чешит ола	всяко бавает	phrases	lemma:да	dev
+эр шей ола; чешит-чешит ола	всяко бавает	phrases	lemma:да	bad
 эр шей яхшы битти; не шиш янды, не кебап	всё обошлось хорошо	phrases	lemma:битмек	train
 эр шей яхшы олур	всё перемелется	phrases	lemma:олмакъ	train
 эр шей яхшы, эр шей еринде	тишь да гладь	phrases	lemma:еринде	train
@@ -67118,7 +67118,7 @@ kt	ru	source	group	split
 эшек ольсе	когда рак свистнет	phrases	lemma:бир	train
 эшекке отургъан сонъ къокъусына даянаджанъ	любишь кататься – люби и саночки возить	phrases	lemma:да	dev
 эшитмеге эшитти, лякин ненинъ-неси олгъаныны бильмей	слышал звон, да не знает, где он	phrases	lemma:бильмек	train
-эшитмемезликке урмакъ; эшитмеген киби этмек	пропускать мимо ушей	phrases	lemma:да	dev
+эшитмемезликке урмакъ	пропускать мимо ушей	phrases	lemma:да	dev
 юварлангъан къуту – тапкъан къапагъын; экиси де бир къалыптан чыкъкъан	два сапога пара	phrases	lemma:бир	train
 югенни озь къолунда тутмакъ	держать вожжи в руках	phrases	lemma:къол	train
 юз йыл корюшмедик; сени корьген бей олсун	сколько лет, сколько зим	phrases	lemma:бей	train
@@ -67225,7 +67225,7 @@ kt	ru	source	group	split
 я олур, я ёкъ	не то будет, не то нет	phrases	lemma:да	dev
 я олур да, я ёкъ – белли дегиль	бабушка надвое сказала	phrases	lemma:белли	train
 я олюм, я къалым	либо пан, либо пропал	phrases	lemma:къалым	train
-явашча ашыкъ; айды, пек ашыкъма	медленно торопись	phrases	lemma:айды	dev
+явашча ашыкъ	медленно торопись	phrases	lemma:айды	dev
 явашчыкътан къулагъына айтмакъ; къулагъына пысырдап айтмакъ	сказать на ухо	phrases	lemma:айтмакъ	train
 акълы кельмек; акъыл-балигъ олып башламакъ	доходить ума-разума	phrases	lemma:акълы	train
 ягъланмагъан копчек киби	как несмазанное колесо	phrases	lemma:гъыйчылдамакъ	train
@@ -67235,7 +67235,7 @@ kt	ru	source	group	split
 язда эрингеннинъ къышта ашы олмай	лето пролежишь – зимой с сумой побежишь	phrases	lemma:аш	train
 язнынъ бир куню къышнынъ бир афтасыны бакъа	летний день за зимнюю неделю	phrases	lemma:афта	train
 язнынъ чиллесинде	в разгар лета	phrases	lemma:чилле	train
-языкълар олсун; языкълар олсун да языкълар олсун	какая досада	phrases	lemma:да	dev
+языкълар олсун	какая досада	phrases	lemma:да	dev
 язылгъан шей омюрлик къала, ёкъ олмай	что написано пером, то не вырубишь топором	phrases	lemma:да	dev
 якъасына япышмакъ	брать за шиворот	phrases	lemma:якъа	train
 якъасынынъ эки уджу бир кельмей	концы не сходятся	phrases	lemma:бир	train
@@ -67250,7 +67250,7 @@ kt	ru	source	group	split
 ялан айтмакъ – Алланынъ огюнде гуняхкяр олмакъ	врать – не мякину жевать	phrases	lemma:айтмакъ	train
 ялан айтмакъ онынъ ичюн бир шей дегиль	врёт не краснея	phrases	lemma:айтмакъ	train
 ялан илле чыкъа; ялан бир кунь ола чыкъа	всякая неправда обличается	phrases	lemma:бир	train
-ялан я да къуруштырма устасы; яланджынынъ-яланджысы	врёт, что уши вянут	phrases	lemma:да	dev
+ялан я да къуруштырма устасы	врёт, что уши вянут	phrases	lemma:да	dev
 яландан кулькю	неискренний смех	phrases	lemma:да	train
 яландан агъламакъ	пускать слезу	phrases	lemma:агъламакъ	train
 яландан козьяш тёкмек	лить крокодиловы слёзы	phrases	lemma:агъламакъ	train
@@ -67272,7 +67272,7 @@ kt	ru	source	group	split
 янгъынны корюклемек; янгъынгъа корюкнен кетмек	подливать масла в огонь	phrases	lemma:кетмек	train
 ян-джувукъ йибермемек	на пушечный выстрел не подпускать	phrases	lemma:бильмек	train
 ян-джувукъ кельмей	не идёт в сравнение	phrases	lemma:кельмек	train
-янмаса – тютемез; ель эсмесе, япракъ тепренмез	нет дыма без огня	phrases	lemma:да	dev
+янмаса – тютемез	нет дыма без огня	phrases	lemma:да	dev
 янълыш адреске	не по адресу	phrases	lemma:адрес	train
 янълыш япмакъ; янълышкъа ёл бермек	давать промах	phrases	lemma:бермек	train
 янълыш адреске; адреснен янълыштынъ мен сизинъ деген	не по адресу	phrases	lemma:адам	train
@@ -67294,10 +67294,10 @@ kt	ru	source	group	split
 ян-янаша	бок о бок	phrases	lemma:ян-янаша	train
 япаджагъыны япмакъ	сослужить службу	phrases	lemma:бир	train
 япалакъ-япалакъ къар ягъа	снег валит хлопьями	phrases	lemma:къар	train
-япамайджакъ шейини ишандырмакъ; ишандырып – япмамакъ	бросаться словами	phrases	lemma:да	dev
+япамайджакъ шейини ишандырмакъ	бросаться словами	phrases	lemma:да	dev
 джан бермек	поплатиться головой	phrases	lemma:бермек	train
 ишини яхшы япмай; къолундан бир шей кельмей	швец Данило, что шьёт – всё гнило	phrases	lemma:бир	train
-яхшылыгъынъ огюнъе чыкъар; яхшылыкъ япсанъ – огюнъе чыкъар	хорошая слава лежит, а худая по дорожке бежит	phrases	lemma:да	dev
+яхшылыгъынъ огюнъе чыкъар	хорошая слава лежит, а худая по дорожке бежит	phrases	lemma:да	dev
 нетиджесини ёкъкъа чыкъармакъ	сводить к нулю	phrases	lemma:бир	train
 устюни ачмакъ	выводить на чистую воду	phrases	lemma:ачмакъ	train
 ярамаз копек индемейип тишлей	злая собака кусает исподтишка	phrases	lemma:копек	train
@@ -67748,7 +67748,7 @@ kt	ru	source	group	split
 Акъайгъа чыкъмакъ.	Выходить замуж.	phrasebook	pb:акъайгъа чыкъмакъ.	train
 Эвленмек.	Жениться.	phrasebook	pb:эвленмек.	train
 Апайынъыз ненен огъраша?//Къадынынъ къаерде чалыша?	Чем занимается твоя жена?	phrasebook	pb:апайынъыз ненен огъраша?//къадынынъ (-ыз) къаерде чалыша?	train
-Меним апайым мектепте чадыша, ана тилинден дерс бере.	Моя жена работает в школе, преподает родной язык.	phrasebook	pb:меним апайым мектепте чадыша, ана тилинден дерс бере.	test
+Меним апайым мектепте чалыша, ана тилинден дерс бере.	Моя жена работает в школе, преподает родной язык.	phrasebook	pb:меним апайым мектепте чадыша, ана тилинден дерс бере.	test
 Агъамнынъ апайы эвде отура, балаларны тербиелей.	Жена моего брата сидит дома, воспитывает детей.	phrasebook	pb:агъамнынъ апайы эвде отура, балаларны тербиелей.	train
 Онынъ къадыны колхозда чалыша.	Его жена работает в колхозе.	phrasebook	pb:онынъ къадыны колхозда чалыша.	train
 Акъайынъ ниерде чалыша?	Чем занимается твой муж?	phrasebook	pb:акъайынъ (-ыз) ниерде чалыша?	train
@@ -67952,7 +67952,7 @@ kt	ru	source	group	split
 Къою ашлардан мен пирнич боткъасыны сы марлайым.	На второе я заказываю рисовую кашу	phrasebook	pb:къою ашлардан мен пирнич боткъасыны сы марлайым.	train
 Къою ашлардан мен къарабогъдай боткъасыны сы марлайым.	На второе я заказываю гречневую кашу	phrasebook	pb:къою ашлардан мен къарабогъдай боткъасыны сы марлайым.	train
 Къою ашлардан мен тюй боткъасыны сы марлайым.	На второе я заказываю пшенную кашу	phrasebook	pb:къою ашлардан мен тюй боткъасыны сы марлайым.	train
-Къою ашлардан мен пиляв сы марлайым.	На второе я заказываю плов	phrasebook	pb:къою ашлардан мен пиляв сы марлайым.	test
+Къою ашлардан мен пиляв сы марлайым.	На второе я заказываю плов	phrasebook	pb:къою ашлардан мен пиляв сы марлайым.	bad
 Къою ашлардан мен сарма сы марлайым.	На второе я заказываю голубцы	phrasebook	pb:къою ашлардан мен сарма сы марлайым.	train
 Къою ашлардан мен долма сы марлайым.	На второе я заказываю перец фаршированный	phrasebook	pb:къою ашлардан мен долма сы марлайым.	train
 Риджа этем, манъа къавурылгъан эт къавурылгъан къара джигер кетиринъиз.	Принесите, пожалуйста жареное мясо	phrasebook	pb:риджа этем, манъа къавурылгъан эт къавурылгъан къара джигер кетиринъиз (беринъиз).	train
@@ -68249,7 +68249,7 @@ kt	ru	source	group	split
 Китапханеде Аджем//Фарс тилинде газета ве журналлар кърымтатар тилинде бармы?	Есть ли в библиотеке журналы и газеты на персидском языке произведения Пушкина на крымскотатарском языке?	phrasebook	pb:китапханеде аджем//фарс тилинде газета ве журналлар кърымтатар тилинде бармы?	train
 Бу китап къолда.	Эта книга на руках.	phrasebook	pb:бу китап къолда.	train
 Бу китапларны меним абонементимде къалдырынъыз.	Оставьте, пожалуйста, эти книги на моем абонементе.	phrasebook	pb:бу китапларны меним абонементимде къалдырынъыз.	train
-Кыч кйтап алмакъ мумкюн?	Сколько книг можно взять?	phrasebook	pb:кыч кйтап алмакъ мумкюн?	test
+Къач китап алмакъ мумкюн?	Сколько книг можно взять?	phrasebook	pb:кыч кйтап алмакъ мумкюн?	test
 Китаплар къач куньге бериле?	На сколько дней выдаются книги?	phrasebook	pb:китаплар къач куньге бериле?	train
 Мен радиоприемник сатын алмакъ истейим.	Я хочу купить радиоприемник	phrasebook	pb:мен радиоприемник сатын алмакъ истейим.	train
 Мен ренкли телевизор сатын алмакъ истейим.	Я хочу купить цветной телевизор	phrasebook	pb:мен ренкли телевизор сатын алмакъ истейим.	train
@@ -68326,7 +68326,7 @@ kt	ru	source	group	split
 Бу йырджынынъ фамилиясы ким?	Как фамилия этого певца?	phrasebook	pb:бу йырджынынъ фамилиясы ким?	train
 Бу оюнджынынъ фамилиясы ким?	Как фамилия этого щицы?	phrasebook	pb:бу оюнджынынъ фамилиясы ким?	train
 Бу клоуннынъ фамилиясы ким?	Как фамилия этого клоуна?	phrasebook	pb:бу клоуннынъ фамилиясы ким?	train
-Бу СССР халкъ артисти	Это народный артист СССР	phrasebook	pb:бу ссср халкъ артисти	dev
+Бу СССР халкъ артисти	Это народный артист СССР	phrasebook	pb:бу ссср халкъ артисти	bad
 Бу Республикада нам кы-	Это заслуженный артист	phrasebook	pb:бу республикада нам кы-	train
 Бу зангъан артист	Это республики	phrasebook	pb:бу зангъан артист	train
 Антракт не вакъыт оладжакъ?	Когда начнется антракт?	phrasebook	pb:антракт не вакъыт оладжакъ?	train
@@ -68408,7 +68408,7 @@ kt	ru	source	group	split
 оладжакъ.	Дворце спорта.	phrasebook	pb:(медениет эвинде) оладжакъ.	train
 Сиз ойнайсызмы?	Вы танцуете?	phrasebook	pb:сиз ойнайсызмы?	train
 Сиз насыл оюнларны бегенесиз?	Какие танцы вы любите?	phrasebook	pb:сиз насыл оюнларны бегенесиз?	train
-Мен къайтарма оюныны бегенем.	Я люблю кайтарму.	phrasebook	pb:мен къайтарма (вальс, танго) оюныны бегенем.	dev
+Мен къайтарма оюныны бегенем.	Я люблю кайтарму.	phrasebook	pb:мен къайтарма (вальс, танго) оюныны бегенем.	bad
 Сиз яхшы ойнайсынъыз.	танцуете.	phrasebook	pb:сиз яхшы ойнайсынъыз.	train
 СПОРТ	спорт	phrasebook	pb:спорт	train
 Сиз насыл	Каким видом спорта вы занимаетесь?	phrasebook	pb:сиз насыл	train
@@ -95284,7 +95284,6 @@ kt	ru	source	group	split
 бекчи олып турмакъ	стоять на страже	seyran_phraseology	seyran_phraseology:бекчи олып турмакъ	train
 белли бир дереджегедже	до известной степени	seyran_phraseology	seyran_phraseology:белли бир дереджегедже	train
 белли бир кучьлюклернен	со скрипом	seyran_phraseology	seyran_phraseology:белли бир кучьлюклернен	train
-сёзюни тутмамакъ	нарушать слово	seyran_phraseology	seyran_phraseology:сёзюни тутмамакъ	train
 истесе эр ер атеш алып янсын	после нас хоть потоп	seyran_phraseology	seyran_phraseology:истесе эр ер атеш алып янсын	train
 бизим адам	нашего поля ягода	seyran_phraseology	seyran_phraseology:бизим адам	train
 бизим де олур тоюмыз	будет и на нашей улице праздник	seyran_phraseology	seyran_phraseology:бизим де олур тоюмыз	train
@@ -95373,7 +95372,6 @@ kt	ru	source	group	split
 бир-бирине пек бенъзей	капля в каплю кто	seyran_phraseology	seyran_phraseology:бир-бирине пек бенъзей	train
 бир-бирининъ къыркъына етишмесин	хрен редьки не слаще	seyran_phraseology	seyran_phraseology:бир-бирининъ къыркъына етишмесин	train
 адетте олгъаны киби кечмек	идти своим чередом	seyran_phraseology	seyran_phraseology:адетте олгъаны киби кечмек	train
-дикъкъатны джельп этмек	делать упор на чём	seyran_phraseology	seyran_phraseology:дикъкъатны джельп этмек	train
 бирден ёкъ олып кетти	как корова языком слизала	seyran_phraseology	seyran_phraseology:бирден ёкъ олып кетти	train
 бирден кочьмек	заводиться с полуоборота	seyran_phraseology	seyran_phraseology:бирден кочьмек	train
 бирден-бир	один единственный	seyran_phraseology	seyran_phraseology:бирден-бир	train
@@ -95495,7 +95493,6 @@ kt	ru	source	group	split
 онынъ эткен иши	на совести у кого	seyran_phraseology	seyran_phraseology:онынъ эткен иши	train
 агъзына чёп биле алмады	маковой росинки во рту не было	seyran_phraseology	seyran_phraseology:агъзына чёп биле алмады	train
 бугуньки куннинъ меселеси	злоба дня	seyran_phraseology	seyran_phraseology:бугуньки куннинъ меселеси	train
-бугуньки тавукъ ярынки къаздан яхшыдыр	лучше синица в руках, чем журавель в небе	seyran_phraseology	seyran_phraseology:бугуньки тавукъ ярынки къаздан яхшыдыр	train
 бугъа киби окюрьмек	кричать благим матом	seyran_phraseology	seyran_phraseology:бугъа киби окюрьмек	train
 бундан яхшы адам олур	выйдет толк из кого	seyran_phraseology	seyran_phraseology:бундан яхшы адам олур	train
 буны сен не демекке айтасынъ?	к чему вы это клоните?	seyran_phraseology	seyran_phraseology:буны сен не демекке айтасынъ?	train
@@ -95552,7 +95549,6 @@ kt	ru	source	group	split
 дженкте олмады	не нюхать пороху	seyran_phraseology	seyran_phraseology:дженкте олмады	train
 дженкте эляк олмакъ	лечь головою	seyran_phraseology	seyran_phraseology:дженкте эляк олмакъ	train
 джесаретке кельмек	собираться с духом	seyran_phraseology	seyran_phraseology:джесаретке кельмек	train
-дживан къыз	Красная девица	seyran_phraseology	seyran_phraseology:дживан къыз	train
 дживан огълан	писаный красавец	seyran_phraseology	seyran_phraseology:дживан огълан	train
 джумлемизнинъ менфааты ичюн	для общей пользы	seyran_phraseology	seyran_phraseology:джумлемизнинъ менфааты ичюн	train
 джумленинъ тааджибине	ко всеобщему удивлению	seyran_phraseology	seyran_phraseology:джумленинъ тааджибине	train
@@ -95628,7 +95624,6 @@ kt	ru	source	group	split
 тюбюне тюшмек	до капли	seyran_phraseology	seyran_phraseology:тюбюне тюшмек	train
 ичте алы ёкъ	моченьки нет	seyran_phraseology	seyran_phraseology:ичте алы ёкъ	train
 иш барып чатаджакъ	дело идёт к чему	seyran_phraseology	seyran_phraseology:иш барып чатаджакъ	train
-иш юрюше	дело спорится	seyran_phraseology	seyran_phraseology:иш юрюше	train
 ишанчнен яшамакъ	ласкать себя надеждой	seyran_phraseology	seyran_phraseology:ишанчнен яшамакъ	train
 ишим башымнынъ сачындан чокъ	по горло по горло	seyran_phraseology	seyran_phraseology:ишим башымнынъ сачындан чокъ	train
 ишим богъурдакътан	по уши	seyran_phraseology	seyran_phraseology:ишим богъурдакътан	train
@@ -95957,7 +95952,6 @@ kt	ru	source	group	split
 табьятсызнынъ бири	вздорный характер	seyran_phraseology	seyran_phraseology:табьятсызнынъ бири	train
 тавшан юрекли	заячья душа	seyran_phraseology	seyran_phraseology:тавшан юрекли	train
 такъдирнинъ эмринен	волею судеб	seyran_phraseology	seyran_phraseology:такъдирнинъ эмринен	train
-талийнинъ джильвеси	ирония судьбы	seyran_phraseology	seyran_phraseology:талийнинъ джильвеси	train
 танъ ата	светает	seyran_phraseology	seyran_phraseology:танъ ата	train
 танъ атмаздан	ни свет ни заря	seyran_phraseology	seyran_phraseology:танъ атмаздан	train
 тап терлетти	в пот бросило	seyran_phraseology	seyran_phraseology:тап терлетти	train
@@ -96162,7 +96156,6 @@ kt	ru	source	group	split
 ёлгъа кетирмек	образумить	seyran_krt_rus	seyran_krt_rus:ёлгъа кетирмек	train
 ёлгъа кетирильмек	быть направленным на путь истинный	seyran_krt_rus	seyran_krt_rus:ёлгъа кетирильмек	train
 ёлуны кесмек	преградить дорогу	seyran_krt_rus	seyran_krt_rus:ёлуны кесмек	train
-ёлуны шашырмакъ	сбиться с пути	seyran_krt_rus	seyran_krt_rus:ёлуны шашырмакъ	train
 ёл котермек	выносить дорогу	seyran_krt_rus	seyran_krt_rus:ёл котермек	train
 ёлунда	в порядке	seyran_krt_rus	seyran_krt_rus:ёлунда	train
 механизмлер ёлунда эди	механизмы были в порядке	seyran_krt_rus	seyran_krt_rus:механизмлер ёлунда эди	train
@@ -102512,7 +102505,6 @@ kt	ru	source	group	split
 олып оламай	не может осуществиться	seyran_krt_rus	seyran_krt_rus:олып оламай	train
 не олгъан?	что там случилось?, что там произошло?	seyran_krt_rus	seyran_krt_rus:не олгъан?	train
 олур!	хватит!	seyran_krt_rus	seyran_krt_rus:олур!	train
-не олса олсун	будь	seyran_krt_rus	seyran_krt_rus:не олса олсун	train
 мен хызметчи олып чалышам	я работаю служащим	seyran_krt_rus	seyran_krt_rus:мен хызметчи олып чалышам	train
 олды ве оладжакъ	было и будет	seyran_krt_rus	seyran_krt_rus:олды ве оладжакъ	train
 ойле олды ве ойле де оладжакъ	так было, так и будет	seyran_krt_rus	seyran_krt_rus:ойле олды ве ойле де оладжакъ	train
@@ -108639,7 +108631,6 @@ kt	ru	source	group	split
 мадденен, агъыз дадынен	с аппетитом	seyran_rus_krt	seyran_rus_krt:мадденен, агъыз дадынен	train
 маддесини къозгъамакъ	дразнить аппетит	seyran_rus_krt	seyran_rus_krt:маддесини къозгъамакъ	train
 маддесини ачмакъ	возбуждать аппетит	seyran_rus_krt	seyran_rus_krt:маддесини ачмакъ	train
-къашкъыр маддеси	волчий аппетит	seyran_rus_krt	seyran_rus_krt:къашкъыр маддеси	train
 бир къарарынен ашамакъ	умерить свои аппетиты	seyran_rus_krt	seyran_rus_krt:бир къарарынен ашамакъ	train
 мадде ачкъан	аппетитный	seyran_rus_krt	seyran_rus_krt:мадде ачкъан	train
 аппретура ичюн къулланылгъан	аппретурный	seyran_rus_krt	seyran_rus_krt:аппретура ичюн къулланылгъан	train
@@ -110487,7 +110478,6 @@ kt	ru	source	group	split
 пиреге аит	блоха	seyran_rus_krt	seyran_rus_krt:пиреге аит	train
 эмиети олмагъан шей ичинде етишмемезлик къыдырып тапма	блошиный укус	seyran_rus_krt	seyran_rus_krt:эмиети олмагъан шей ичинде етишмемезлик къыдырып тапма	train
 зина	блуд	seyran_rus_krt	seyran_rus_krt:зина	train
-ёлуны шашырмакъ	блудить	seyran_rus_krt	seyran_rus_krt:ёлуны шашырмакъ	train
 адресатны къыдырып шашмалап юрьмек	блудить в поисках адресата	seyran_rus_krt	seyran_rus_krt:адресатны къыдырып шашмалап юрьмек	train
 бозукълыкъ	блудливость	seyran_rus_krt	seyran_rus_krt:бозукълыкъ	train
 тавшан киби къоркъакъ, мышыкъ киби хырсыз	блудлив как кошка, труслив как заяц	seyran_rus_krt	seyran_rus_krt:тавшан киби къоркъакъ, мышыкъ киби хырсыз	train
@@ -112515,7 +112505,6 @@ kt	ru	source	group	split
 корюне	видно	seyran_rus_krt	seyran_rus_krt:корюне	train
 бунынъ ойле олмагъаны корюнип тура	видно, что это не так	seyran_rus_krt	seyran_rus_krt:бунынъ ойле олмагъаны корюнип тура	train
 зифт къаранлыкъ	ни зги не видно	seyran_rus_krt	seyran_rus_krt:зифт къаранлыкъ	train
-сонъу ёкъ	конца и края не видно	seyran_rus_krt	seyran_rus_krt:сонъу ёкъ	train
 корюнген	видный	seyran_rus_krt	seyran_rus_krt:корюнген	train
 корюнген бир ерде	на видном месте	seyran_rus_krt	seyran_rus_krt:корюнген бир ерде	train
 шекиль бермек	видоизменить	seyran_rus_krt	seyran_rus_krt:шекиль бермек	train
@@ -116085,7 +116074,6 @@ kt	ru	source	group	split
 балдыр-баджакълар	голь	seyran_rus_krt	seyran_rus_krt:балдыр-баджакълар	train
 гольф ойнамакъ	играть в гольф	seyran_rus_krt	seyran_rus_krt:гольф ойнамакъ	train
 гомеопатик доза, пек аз микъдар	гомеопатическая доза	seyran_rus_krt	seyran_rus_krt:гомеопатик доза, пек аз микъдар	train
-шах-шах-шах кульмек	гомерический смех	seyran_rus_krt	seyran_rus_krt:шах-шах-шах кульмек	train
 гомоген	гомогенный	seyran_rus_krt	seyran_rus_krt:гомоген	train
 сес-шамата	гомон	seyran_rus_krt	seyran_rus_krt:сес-шамата	train
 гомосексуализм	гомосексуализм	seyran_rus_krt	seyran_rus_krt:гомосексуализм	train
@@ -117310,7 +117298,6 @@ kt	ru	source	group	split
 девиация	девиация	seyran_rus_krt	seyran_rus_krt:девиация	train
 етишкен къыз	девица	seyran_rus_krt	seyran_rus_krt:етишкен къыз	train
 къызлыкъ вакътында	в девицах	seyran_rus_krt	seyran_rus_krt:къызлыкъ вакътында	train
-утанчакъ йигит	красная девица	seyran_rus_krt	seyran_rus_krt:утанчакъ йигит	train
 къызлыкъ деври	девичество	seyran_rus_krt	seyran_rus_krt:къызлыкъ деври	train
 къызлыгъында, къызлыкъ девринде	в девичестве	seyran_rus_krt	seyran_rus_krt:къызлыгъында, къызлыкъ девринде	train
 къызлыкъ девриндеки	девичий	seyran_rus_krt	seyran_rus_krt:къызлыкъ девриндеки	train
@@ -118812,7 +118799,6 @@ kt	ru	source	group	split
 автомобиллер къатнагъан ёл	автомобильная дорог	seyran_rus_krt	seyran_rus_krt:автомобиллер къатнагъан ёл	train
 шоссе ёлу	шоссейная дорог	seyran_rus_krt	seyran_rus_krt:шоссе ёлу	train
 ёл ичинде, ёл ортасында	посреди дороги	seyran_rus_krt	seyran_rus_krt:ёл ичинде, ёл ортасында	train
-ёлуны шашырмакъ	сбиться с дороги	seyran_rus_krt	seyran_rus_krt:ёлуны шашырмакъ	train
 ёлумыз бир, ёлумыз бир тюше	нам по дороге	seyran_rus_krt	seyran_rus_krt:ёлумыз бир, ёлумыз бир тюше	train
 ёлда-ызда, ёлларда	на всех дорогах	seyran_rus_krt	seyran_rus_krt:ёлда-ызда, ёлларда	train
 и ёлуны кесмек	преградить дорогу	seyran_rus_krt	seyran_rus_krt:и ёлуны кесмек	train
@@ -120232,7 +120218,6 @@ kt	ru	source	group	split
 кунеш тесиринде йылтырамакъ	заблестеть в лучах солнца	seyran_rus_krt	seyran_rus_krt:кунеш тесиринде йылтырамакъ	train
 козьлеринде козьяшлар пейда олды	на глазах заблестели слёзы	seyran_rus_krt	seyran_rus_krt:козьлеринде козьяшлар пейда олды	train
 ёлуны шашыргъан	заблудившийся	seyran_rus_krt	seyran_rus_krt:ёлуны шашыргъан	train
-ёлуны шашырмакъ	заблудиться	seyran_rus_krt	seyran_rus_krt:ёлуны шашырмакъ	train
 и	заблудший	seyran_rus_krt	seyran_rus_krt:и	train
 янълышмакъ	заблуждаться	seyran_rus_krt	seyran_rus_krt:янълышмакъ	train
 къочкъар къара къойны тюртип ольдюрди	баран забодал чёрную овцу	seyran_rus_krt	seyran_rus_krt:къочкъар къара къойны тюртип ольдюрди	train
@@ -121986,7 +121971,6 @@ kt	ru	source	group	split
 болдургъанындан аякълары устюнде турамай	у него ноги заплетаются от усталости	seyran_rus_krt	seyran_rus_krt:болдургъанындан аякълары устюнде турамай	train
 аркъа	заплечный	seyran_rus_krt	seyran_rus_krt:аркъа	train
 джеллят	заплечный мастер заплечных дел мастер	seyran_rus_krt	seyran_rus_krt:джеллят	train
-ёлуны шашырмакъ	заплутаться	seyran_rus_krt	seyran_rus_krt:ёлуны шашырмакъ	train
 заплыв	заплыв	seyran_rus_krt	seyran_rus_krt:заплыв	train
 брасс усулынен юз метр ялдам	заплыв брассом на сто метров	seyran_rus_krt	seyran_rus_krt:брасс усулынен юз метр ялдам	train
 шишкен бет	заплывшее лицо	seyran_rus_krt	seyran_rus_krt:шишкен бет	train
@@ -122439,7 +122423,6 @@ kt	ru	source	group	split
 инълемек	застонать	seyran_rus_krt	seyran_rus_krt:инълемек	train
 машна токътады	машина застопорила	seyran_rus_krt	seyran_rus_krt:машна токътады	train
 трактор токътады	трактор застопорился	seyran_rus_krt	seyran_rus_krt:трактор токътады	train
-иш юрюшмей	дело застопорилось	seyran_rus_krt	seyran_rus_krt:иш юрюшмей	train
 чокъ вакъыт тургъан	застоявшийся	seyran_rus_krt	seyran_rus_krt:чокъ вакъыт тургъан	train
 чокъ вакъыт багълы тургъан ат	застоявшийся конь	seyran_rus_krt	seyran_rus_krt:чокъ вакъыт багълы тургъан ат	train
 чокъ вакъыт багълы тургъан	застоялый	seyran_rus_krt	seyran_rus_krt:чокъ вакъыт багълы тургъан	train
@@ -127065,7 +127048,6 @@ kt	ru	source	group	split
 бир ерге	кое-куда	seyran_rus_krt	seyran_rus_krt:бир ерге	train
 бет ве къол териси	кож лица и рук	seyran_rus_krt	seyran_rus_krt:бет ве къол териси	train
 техника териси	техническая кожа	seyran_rus_krt	seyran_rus_krt:техника териси	train
-кемиклери чыкъып къалгъан	кож да кости	seyran_rus_krt	seyran_rus_krt:кемиклери чыкъып къалгъан	train
 бар кучюнен тырышмакъ	лезть из кожи вон, из кожи лезть зор бермек	seyran_rus_krt	seyran_rus_krt:бар кучюнен тырышмакъ	train
 сувукъ бузлата	мороз по коже дерёт	seyran_rus_krt	seyran_rus_krt:сувукъ бузлата	train
 къалын уджюз йипли токъума	чёртова кож	seyran_rus_krt	seyran_rus_krt:къалын уджюз йипли токъума	train
@@ -127688,7 +127670,6 @@ kt	ru	source	group	split
 эр ихтималгъа къаршы	на тот конец	seyran_rus_krt	seyran_rus_krt:эр ихтималгъа къаршы	train
 ич олмагъанда	на худой конец	seyran_rus_krt	seyran_rus_krt:ич олмагъанда	train
 эр ерден, эр бир ерден	со всех концов	seyran_rus_krt	seyran_rus_krt:эр ерден, эр бир ерден	train
-сонъу ёкъ	нет конца чему	seyran_rus_krt	seyran_rus_krt:сонъу ёкъ	train
 иши битти	дело с концом делу конец	seyran_rus_krt	seyran_rus_krt:иши битти	train
 ёкъ этмек	концы хоронить концы в воду	seyran_rus_krt	seyran_rus_krt:ёкъ этмек	train
 изини биле къалдырмамакъ	хоронить концы	seyran_rus_krt	seyran_rus_krt:изини биле къалдырмамакъ	train
@@ -129526,7 +129507,6 @@ kt	ru	source	group	split
 сув тавугъы	водяная курочка	seyran_rus_krt	seyran_rus_krt:сув тавугъы	train
 дагъ тавугъы	горная курочка	seyran_rus_krt	seyran_rus_krt:дагъ тавугъы	train
 шимальге ёл алмакъ	взять курс на север	seyran_rus_krt	seyran_rus_krt:шимальге ёл алмакъ	train
-ёлуны шашырмакъ	потерять курс	seyran_rus_krt	seyran_rus_krt:ёлуны шашырмакъ	train
 ёлуны денъиштирмек	изменить курс	seyran_rus_krt	seyran_rus_krt:ёлуны денъиштирмек	train
 бельгиленген ёлнен кетмек	лечь на курс	seyran_rus_krt	seyran_rus_krt:бельгиленген ёлнен кетмек	train
 тарих курсу	курс истории	seyran_rus_krt	seyran_rus_krt:тарих курсу	train
@@ -133515,7 +133495,6 @@ kt	ru	source	group	split
 пиреден деве япмакъ	делать из мухи слона	seyran_rus_krt	seyran_rus_krt:пиреден деве япмакъ	train
 сарош олмакъ	быть под мухой	seyran_rus_krt	seyran_rus_krt:сарош олмакъ	train
 чибин къанатынынъ сеси дуюла	слышно как муха пролетит	seyran_rus_krt	seyran_rus_krt:чибин къанатынынъ сеси дуюла	train
-онъа не олды шу?	муха укусила	seyran_rus_krt	seyran_rus_krt:онъа не олды шу?	train
 къуш учурмаз	у него муха не пролетит	seyran_rus_krt	seyran_rus_krt:къуш учурмаз	train
 чибин туткъан шей	мухоловка	seyran_rus_krt	seyran_rus_krt:чибин туткъан шей	train
 кер	мухортый	seyran_rus_krt	seyran_rus_krt:кер	train
@@ -140946,7 +140925,6 @@ kt	ru	source	group	split
 шакъагъа чевирмек	обратить в шутку	seyran_rus_krt	seyran_rus_krt:шакъагъа чевирмек	train
 парагъа чевирмек	обратить в капитал	seyran_rus_krt	seyran_rus_krt:парагъа чевирмек	train
 барыны-ёкъуны парагъа чевирмек	обратить всё имущество в деньги	seyran_rus_krt	seyran_rus_krt:барыны-ёкъуны парагъа чевирмек	train
-дикъкъатны джельп этмек	обратить внимание	seyran_rus_krt	seyran_rus_krt:дикъкъатны джельп этмек	train
 лафны башкъа тарафкъа айландырмакъ	обратить разговор к другому предмету	seyran_rus_krt	seyran_rus_krt:лафны башкъа тарафкъа айландырмакъ	train
 тыр-мыр этмек	обратить в бегство	seyran_rus_krt	seyran_rus_krt:тыр-мыр этмек	train
 оджагъа мураджаат этмек	обрати к учителю	seyran_rus_krt	seyran_rus_krt:оджагъа мураджаат этмек	train
@@ -141242,7 +141220,6 @@ kt	ru	source	group	split
 бу шараитте	при данных обстоятельствах	seyran_rus_krt	seyran_rus_krt:бу шараитте	train
 эр анги вазиетте	при любых обстоятельствах	seyran_rus_krt	seyran_rus_krt:эр анги вазиетте	train
 къорантада юзь берген вазиетке коре	по семейным обстоятельствам	seyran_rus_krt	seyran_rus_krt:къорантада юзь берген вазиетке коре	train
-не олса олсун	ни при каких обстоятельствах	seyran_rus_krt	seyran_rus_krt:не олса олсун	train
 бираз агъыр вазиетте олмакъ	находиться в затруднительных обстоятельствах	seyran_rus_krt	seyran_rus_krt:бираз агъыр вазиетте олмакъ	train
 шараитке коре	смотря на обстоятельства	seyran_rus_krt	seyran_rus_krt:шараитке коре	train
 тесаддюфлернинъ бир ерге кельмеси	стечение обстоятельств	seyran_rus_krt	seyran_rus_krt:тесаддюфлернинъ бир ерге кельмеси	train
@@ -144631,7 +144608,6 @@ kt	ru	source	group	split
 талебелерге янъы мевзуны усталыкънен анълатмакъ	умело преподнести новую тему учащимся	seyran_rus_krt	seyran_rus_krt:талебелерге янъы мевзуны усталыкънен анълатмакъ	train
 маниа	препятствие	seyran_rus_krt	seyran_rus_krt:маниа	train
 манианы ашмакъ	взять препятствие	seyran_rus_krt	seyran_rus_krt:манианы ашмакъ	train
-маниа олмакъ	препятствовать	seyran_rus_krt	seyran_rus_krt:маниа олмакъ	train
 давалашма	пререкание	seyran_rus_krt	seyran_rus_krt:давалашма	train
 давалашмакъ	пререкаться	seyran_rus_krt	seyran_rus_krt:давалашмакъ	train
 токътап-токътап чыкъкъан давушлар	прерывистые звуки	seyran_rus_krt	seyran_rus_krt:токътап-токътап чыкъкъан давушлар	train
@@ -151601,7 +151577,6 @@ kt	ru	source	group	split
 топракънынъ сув ве ава режими	водный и воздушный режим почвы	seyran_terminology	seyran_terminology:топракънынъ сув ве ава режими	train
 сувдан къоркъма хасталыгъы	водобоязнь	seyran_terminology	seyran_terminology:сувдан къоркъма хасталыгъы	train
 сув ташыгъан машна	водовозка	seyran_terminology	seyran_terminology:сув ташыгъан машна	train
-сув уюрюлюви	водоворот	seyran_terminology	seyran_terminology:сув уюрюлюви	train
 сув котериджи иншаат	водозабор	seyran_terminology	seyran_terminology:сув котериджи иншаат	train
 гемининъ сувгъа кирген къысмынынъ колеми	водоизмещение	seyran_terminology	seyran_terminology:гемининъ сувгъа кирген къысмынынъ колеми	train
 далгъыджы къалпагъы	водолазный колокол	seyran_terminology	seyran_terminology:далгъыджы къалпагъы	train
@@ -156635,7 +156610,6 @@ kt	ru	source	group	split
 иш япмайып отурмакъ - инсанны боза	безделье портит человека	seyran_dersleri	seyran_dersleri:иш япмайып отурмакъ - инсанны боза	train
 юзю къызармайып	без угрызения совести	seyran_dersleri	seyran_dersleri:юзю къызармайып	train
 утанмай-арланмай	без малейшего зазрения совести	seyran_dersleri	seyran_dersleri:утанмай-арланмай	train
-шакъанъ четте турсун	шутки прочь	seyran_dersleri	seyran_dersleri:шакъанъ четте турсун	train
 мен шакъа этмейим	без шуток	seyran_dersleri	seyran_dersleri:мен шакъа этмейим	train
 мен шакъа этмейим	шутки прочь	seyran_dersleri	seyran_dersleri:мен шакъа этмейим	train
 хур-хур юкъламакъ	без задних ног	seyran_dersleri	seyran_dersleri:хур-хур юкъламакъ	train
@@ -156708,7 +156682,6 @@ kt	ru	source	group	split
 Алла белянъны берсин	будь ты проклят	seyran_dersleri	seyran_dersleri:алла белянъны берсин	train
 къаргъышым сени тутсун	будь ты проклят	seyran_dersleri	seyran_dersleri:къаргъышым сени тутсун	train
 ольсем олерим, къалсам къалырым	будь что будет	seyran_dersleri	seyran_dersleri:ольсем олерим, къалсам къалырым	train
-не олса олсун	была не была	seyran_dersleri	seyran_dersleri:не олса олсун	train
 сычан еди	было да сплыло	seyran_dersleri	seyran_dersleri:сычан еди	train
 сычан еди	было да быльём поросло	seyran_dersleri	seyran_dersleri:сычан еди	train
 дели киби севмек	быть без памяти	seyran_dersleri	seyran_dersleri:дели киби севмек	train
@@ -156723,7 +156696,6 @@ kt	ru	source	group	split
 юрегине ятмакъ	быть по вкусу	seyran_dersleri	seyran_dersleri:юрегине ятмакъ	train
 ярашмакъ	идти	seyran_dersleri	seyran_dersleri:ярашмакъ	train
 элинде къокъла олмакъ	быть пешкой в руках чьих	seyran_dersleri	seyran_dersleri:элинде къокъла олмакъ	train
-маниа олмакъ	служить препятствием	seyran_dersleri	seyran_dersleri:маниа олмакъ	train
 козьде тутмакъ	быть на примете	seyran_dersleri	seyran_dersleri:козьде тутмакъ	train
 козю ачыкъ олмакъ	держать ухо востро	seyran_dersleri	seyran_dersleri:козю ачыкъ олмакъ	train
 козю ачыкъ олмакъ	быть настороже	seyran_dersleri	seyran_dersleri:козю ачыкъ олмакъ	train
@@ -156894,8 +156866,6 @@ kt	ru	source	group	split
 оплап-сыйпамакъ	гладить по шерсти	seyran_dersleri	seyran_dersleri:оплап-сыйпамакъ	train
 башыны сыйпамакъ	гладить по голове	seyran_dersleri	seyran_dersleri:башыны сыйпамакъ	train
 олар къавгъалы	чёрная кошка пробежала	seyran_dersleri	seyran_dersleri:олар къавгъалы	train
-сачма лафлар этмек	нести вздор	seyran_dersleri	seyran_dersleri:сачма лафлар этмек	train
-сачма лафлар этмек	лить колокола	seyran_dersleri	seyran_dersleri:сачма лафлар этмек	train
 ачувы чыкъмакъ	разгневаться	seyran_dersleri	seyran_dersleri:ачувы чыкъмакъ	train
 эки аягъыны бир чызмагъа сокъмакъ	гнуть в дугу	seyran_dersleri	seyran_dersleri:эки аягъыны бир чызмагъа сокъмакъ	train
 дёрт буклеп, эки къатламакъ	гнуть в бараний рог	seyran_dersleri	seyran_dersleri:дёрт буклеп, эки къатламакъ	train
@@ -156907,7 +156877,6 @@ kt	ru	source	group	split
 уйдурмалар уйдурмакъ	обманывать	seyran_dersleri	seyran_dersleri:уйдурмалар уйдурмакъ	train
 ялан айтмакъ	врать	seyran_dersleri	seyran_dersleri:ялан айтмакъ	train
 ялан айтмакъ	морочить	seyran_dersleri	seyran_dersleri:ялан айтмакъ	train
-сачма лафлар этмек	говорить нелепость	seyran_dersleri	seyran_dersleri:сачма лафлар этмек	train
 файдасына айтмакъ	говорить в пользу	seyran_dersleri	seyran_dersleri:файдасына айтмакъ	train
 санчып айтмакъ	говорить колкости	seyran_dersleri	seyran_dersleri:санчып айтмакъ	train
 санчып-санчып алмакъ	говорить колкости	seyran_dersleri	seyran_dersleri:санчып-санчып алмакъ	train
@@ -156919,7 +156888,6 @@ kt	ru	source	group	split
 къолуна силя алмайып	голыми руками	seyran_dersleri	seyran_dersleri:къолуна силя алмайып	train
 башым айлана	голова кружится, в голове туманится	seyran_dersleri	seyran_dersleri:башым айлана	train
 башынъ бармы	голова на плечах	seyran_dersleri	seyran_dersleri:башынъ бармы	train
-айды, ольмез	голова не отвалится	seyran_dersleri	seyran_dersleri:айды, ольмез	train
 айды, бир шей олмаз	голова не отвалится	seyran_dersleri	seyran_dersleri:айды, бир шей олмаз	train
 башым къабакъ киби	голова как пивной котёл	seyran_dersleri	seyran_dersleri:башым къабакъ киби	train
 бир баш юксек	головой выше	seyran_dersleri	seyran_dersleri:бир баш юксек	train
@@ -157073,7 +157041,6 @@ kt	ru	source	group	split
 лезетини алмакъ	находить вкус	seyran_dersleri	seyran_dersleri:лезетини алмакъ	train
 къыш баскъандже	до белых мух	seyran_dersleri	seyran_dersleri:къыш баскъандже	train
 къыш кельмезден эвель	до белых мух	seyran_dersleri	seyran_dersleri:къыш кельмезден эвель	train
-яхшылыгъынъ огюнъе чыкъар	худая слава бежит, а добрая лежит	seyran_dersleri	seyran_dersleri:яхшылыгъынъ огюнъе чыкъар	train
 яхшы этип пайыны бермек	всыпать горячих	seyran_dersleri	seyran_dersleri:яхшы этип пайыны бермек	train
 акъыл къоймакъ	всыпать горячих	seyran_dersleri	seyran_dersleri:акъыл къоймакъ	train
 сагълам акъыл-ферасет	здравый ум	seyran_dersleri	seyran_dersleri:сагълам акъыл-ферасет	train
@@ -157249,7 +157216,6 @@ kt	ru	source	group	split
 джебине далмакъ	залезать в карман чей	seyran_dersleri	seyran_dersleri:джебине далмакъ	train
 юзю къызырмакъ	заливаться румянцем	seyran_dersleri	seyran_dersleri:юзю къызырмакъ	train
 юзю чюкюндир киби къызармакъ	заливаться румянцем	seyran_dersleri	seyran_dersleri:юзю чюкюндир киби къызармакъ	train
-шах-шах-шах кульмек	заливаться смехом	seyran_dersleri	seyran_dersleri:шах-шах-шах кульмек	train
 озь дегенинде турмакъ	оставаться при своём мнении	seyran_dersleri	seyran_dersleri:озь дегенинде турмакъ	train
 фикрини денъиштирмемек	оставаться при своём мнении	seyran_dersleri	seyran_dersleri:фикрини денъиштирмемек	train
 бабасынынъ фиятыны сорамакъ	заламывать цену	seyran_dersleri	seyran_dersleri:бабасынынъ фиятыны сорамакъ	train
@@ -157621,7 +157587,6 @@ kt	ru	source	group	split
 тамчы-тамчы	капля за каплею	seyran_dersleri	seyran_dersleri:тамчы-тамчы	train
 буюк миннетдарлыкъ бильдирем	очень благодарен	seyran_dersleri	seyran_dersleri:буюк миннетдарлыкъ бильдирем	train
 пек миннетдарым	покорно благодарю	seyran_dersleri	seyran_dersleri:пек миннетдарым	train
-бугуньки тавукъ ярынки къаздан яхшыдыр	не сули журавля в небе, а дай синицу в руки	seyran_dersleri	seyran_dersleri:бугуньки тавукъ ярынки къаздан яхшыдыр	train
 эрте тургъан къысметли ола	раньше начнёшь, скорее кончишь	seyran_dersleri	seyran_dersleri:эрте тургъан къысметли ола	train
 юрегини тельчелемек	терзать душу	seyran_dersleri	seyran_dersleri:юрегини тельчелемек	train
 тышы йылтырай, ичи къалтырай	кривить душой	seyran_dersleri	seyran_dersleri:тышы йылтырай, ичи къалтырай	train
@@ -157868,7 +157833,6 @@ kt	ru	source	group	split
 козюне корюнмемек	на глаза не показываться	seyran_dersleri	seyran_dersleri:козюне корюнмемек	train
 бир бакъкъанда	на первый взгляд	seyran_dersleri	seyran_dersleri:бир бакъкъанда	train
 дегенини сёзсюз япмакъ	на поводу быть	seyran_dersleri	seyran_dersleri:дегенини сёзсюз япмакъ	train
-языкълар олсун	к величайшему сожалению	seyran_dersleri	seyran_dersleri:языкълар олсун	train
 языкълар олсун да языкълар олсун	к величайшему сожалению	seyran_dersleri	seyran_dersleri:языкълар олсун да языкълар олсун	train
 бутюп белялар онынъ башына тюше	на бедного Макара все шишки валятся	seyran_dersleri	seyran_dersleri:бутюп белялар онынъ башына тюше	train
 къарма- къарышыкъ этип къоймакъ	напустить туману	seyran_dersleri	seyran_dersleri:къарма- къарышыкъ этип къоймакъ	train
@@ -158028,7 +157992,6 @@ kt	ru	source	group	split
 има биле этильмеди	нет и намёка	seyran_dersleri	seyran_dersleri:има биле этильмеди	train
 бир шейнинъ насыл япылгъанындан хабери ёкъ	неспособен кто	seyran_dersleri	seyran_dersleri:бир шейнинъ насыл япылгъанындан хабери ёкъ	train
 къабилиети ёкъ	не умеет кто	seyran_dersleri	seyran_dersleri:къабилиети ёкъ	train
-сонъу ёкъ	нет конца и края	seyran_dersleri	seyran_dersleri:сонъу ёкъ	train
 бир де бу етишмей эди	не было печали черти накачали	seyran_dersleri	seyran_dersleri:бир де бу етишмей эди	train
 ишим азлыкъ эткен, даа бу да меним башыма	не было печали черти накачали	seyran_dersleri	seyran_dersleri:ишим азлыкъ эткен, даа бу да меним башыма	train
 битмей-тюкенмей	нет перевода	seyran_dersleri	seyran_dersleri:битмей-тюкенмей	train
@@ -158061,7 +158024,6 @@ kt	ru	source	group	split
 арджы дегиль	не по зубам	seyran_dersleri	seyran_dersleri:арджы дегиль	train
 агъзынынъ къашыгъы дегиль	не по зубам	seyran_dersleri	seyran_dersleri:агъзынынъ къашыгъы дегиль	train
 меним арджым дегиль	не по мне	seyran_dersleri	seyran_dersleri:меним арджым дегиль	train
-сонъу ёкъ	непочатый край	seyran_dersleri	seyran_dersleri:сонъу ёкъ	train
 болдан-бол	непочатый край	seyran_dersleri	seyran_dersleri:болдан-бол	train
 иштен чыкъарылгъан	не у дел кто	seyran_dersleri	seyran_dersleri:иштен чыкъарылгъан	train
 ишсиз къалгъан	не у дел кто	seyran_dersleri	seyran_dersleri:ишсиз къалгъан	train
@@ -158409,9 +158371,6 @@ kt	ru	source	group	split
 къурбан этмек	приносить в жертву	seyran_dersleri	seyran_dersleri:къурбан этмек	train
 джандан бегендим	прийтись по душе	seyran_dersleri	seyran_dersleri:джандан бегендим	train
 тилини тыймакъ	придерживать свой язык	seyran_dersleri	seyran_dersleri:тилини тыймакъ	train
-табиий шей	в порядке вещей	seyran_dersleri	seyran_dersleri:табиий шей	train
-табиий шей	естественно	seyran_dersleri	seyran_dersleri:табиий шей	train
-табиий шей	разумеется	seyran_dersleri	seyran_dersleri:табиий шей	train
 якъын барманынъ чареси ёкъ	подступа нет	seyran_dersleri	seyran_dersleri:якъын барманынъ чареси ёкъ	train
 озюне чекмек	располагать к себе	seyran_dersleri	seyran_dersleri:озюне чекмек	train
 таджип этип къалмакъ	приходить в восторг отчего	seyran_dersleri	seyran_dersleri:таджип этип къалмакъ	train
@@ -158466,7 +158425,6 @@ kt	ru	source	group	split
 кулип ольмек	надрывать живот со смеху	seyran_dersleri	seyran_dersleri:кулип ольмек	train
 окюр-окюр агъламакъ	горько плакать	seyran_dersleri	seyran_dersleri:окюр-окюр агъламакъ	train
 унъкюр-унъкюр агъламакъ	плакать навзрыд	seyran_dersleri	seyran_dersleri:унъкюр-унъкюр агъламакъ	train
-шах-шах-шах кульмек	хохотать	seyran_dersleri	seyran_dersleri:шах-шах-шах кульмек	train
 салама-сакъыз олмакъ	пристать как репей	seyran_dersleri	seyran_dersleri:салама-сакъыз олмакъ	train
 бойле адамны сийрек корерсинъ	редкая птаха	seyran_dersleri	seyran_dersleri:бойле адамны сийрек корерсинъ	train
 йыл-йылдан	год от года	seyran_dersleri	seyran_dersleri:йыл-йылдан	train
@@ -158484,7 +158442,6 @@ kt	ru	source	group	split
 бир яхшылыкъ япмакъ	делать добро	seyran_dersleri	seyran_dersleri:бир яхшылыкъ япмакъ	train
 козьлерини акъайтмакъ	делать круглые глаза	seyran_dersleri	seyran_dersleri:козьлерини акъайтмакъ	train
 ола биледжек киби япмакъ	делать возможным	seyran_dersleri	seyran_dersleri:ола биледжек киби япмакъ	train
-дикъкъатны джельп этмек	делать упор	seyran_dersleri	seyran_dersleri:дикъкъатны джельп этмек	train
 айры эмиет бермек	делать упор	seyran_dersleri	seyran_dersleri:айры эмиет бермек	train
 седлер чекмек	чинить препятствия	seyran_dersleri	seyran_dersleri:седлер чекмек	train
 хызметте булунмакъ	оказать услугу	seyran_dersleri	seyran_dersleri:хызметте булунмакъ	train
@@ -158604,7 +158561,6 @@ kt	ru	source	group	split
 къабаатыны одемек	искупать вину	seyran_dersleri	seyran_dersleri:къабаатыны одемек	train
 эбедий юкъуда олмакъ	почить вечным сном	seyran_dersleri	seyran_dersleri:эбедий юкъуда олмакъ	train
 иш яхшы кете	дело спорится	seyran_dersleri	seyran_dersleri:иш яхшы кете	train
-иш юрюше	дело идёт хорошо	seyran_dersleri	seyran_dersleri:иш юрюше	train
 меселе биринен багълы	дело касается	seyran_dersleri	seyran_dersleri:меселе биринен багълы	train
 богъурдагъынадже иши бар	дел по горло	seyran_dersleri	seyran_dersleri:богъурдагъынадже иши бар	train
 лафкъа уста	бойкий на язык	seyran_dersleri	seyran_dersleri:лафкъа уста	train
@@ -158679,7 +158635,6 @@ kt	ru	source	group	split
 акълыны ойнатмакъ	сходить с ума	seyran_dersleri	seyran_dersleri:акълыны ойнатмакъ	train
 акъылдан таймакъ	мешаться умом	seyran_dersleri	seyran_dersleri:акъылдан таймакъ	train
 акъылдан таймакъ	лишаться	seyran_dersleri	seyran_dersleri:акъылдан таймакъ	train
-ёлдан чыкъмакъ	сходить с дороги	seyran_dersleri	seyran_dersleri:ёлдан чыкъмакъ	train
 ёкъкъа чыкъармакъ	сходить на нет	seyran_dersleri	seyran_dersleri:ёкъкъа чыкъармакъ	train
 ёкъкъа чыкъмакъ	идти насмарку	seyran_dersleri	seyran_dersleri:ёкъкъа чыкъмакъ	train
 маскъара этмек	клеймить позором	seyran_dersleri	seyran_dersleri:маскъара этмек	train
@@ -159072,8 +159027,6 @@ kt	ru	source	group	split
 башыны эгмек	низко кланяться	seyran_dersleri	seyran_dersleri:башыны эгмек	train
 фаалиет ичюн олдукъча чокъ имкян олмакъ	широкое поле деятельности	seyran_dersleri	seyran_dersleri:фаалиет ичюн олдукъча чокъ имкян олмакъ	train
 устю ортюли	шито-крыто	seyran_dersleri	seyran_dersleri:устю ортюли	train
-кемиклери чыкъып къалгъан	кости да кожа	seyran_dersleri	seyran_dersleri:кемиклери чыкъып къалгъан	train
-кемиклери чыкъып къалгъан	одни кости	seyran_dersleri	seyran_dersleri:кемиклери чыкъып къалгъан	train
 тишлеп-тишлеп алмакъ	шпынять	seyran_dersleri	seyran_dersleri:тишлеп-тишлеп алмакъ	train
 тапсанъ ал	поминай как звали	seyran_dersleri	seyran_dersleri:тапсанъ ал	train
 тапсанъ ал	и был таков	seyran_dersleri	seyran_dersleri:тапсанъ ал	train
@@ -159169,7 +159122,6 @@ kt	ru	source	group	split
 бир текненинъ хамыры	хрен редьки не слаще	seyran_dersleri	seyran_dersleri:бир текненинъ хамыры	train
 бир-бирининъ къыркъына етишмесин	одним миром мазаны	seyran_dersleri	seyran_dersleri:бир-бирининъ къыркъына етишмесин	train
 селямына коре келямы	как аукнется так и откликнется	seyran_dersleri	seyran_dersleri:селямына коре келямы	train
-языкълар олсун	какая жалость	seyran_dersleri	seyran_dersleri:языкълар олсун	train
 языкълар олсун да языкълар олсун	какая жалость	seyran_dersleri	seyran_dersleri:языкълар олсун да языкълар олсун	train
 вай анам-баба-а-ам, бу недир бу	какой кошмар	seyran_dersleri	seyran_dersleri:вай анам-баба-а-ам, бу недир бу	train
 бойле озю насыл	каков собой	seyran_dersleri	seyran_dersleri:бойле озю насыл	train
@@ -159614,7 +159566,6 @@ kt	ru	source	group	split
 кореджеги бар	он получит!	seyran_dersleri	seyran_dersleri:кореджеги бар	train
 ускюли	конопля	seyran_dersleri	seyran_dersleri:ускюли	train
 ана тамыр	корень главный	seyran_dersleri	seyran_dersleri:ана тамыр	train
-ян тамыр	корень боковой	seyran_dersleri	seyran_dersleri:ян тамыр	train
 йымшакъ тенли	моллюск	seyran_dersleri	seyran_dersleri:йымшакъ тенли	train
 бель кемик	позвоночник	seyran_dersleri	seyran_dersleri:бель кемик	train
 баш мийининъ ярым куррелери	полушария головного мозга	seyran_dersleri	seyran_dersleri:баш мийининъ ярым куррелери	train
@@ -165907,7 +165858,6 @@ kt	ru	source	group	split
 кемане яйы	смычок	kru2002	kru2002:кемане яйы	train
 кембрий	кембрийский	kru2002	kru2002:кембрий	train
 къамыш кемик	большеберцовая кость	kru2002	kru2002:къамыш кемик	train
-кемиклери чыкъып къалгъан	очень худой	kru2002	kru2002:кемиклери чыкъып къалгъан	train
 кемирчек	эластический хрящ	kru2002	kru2002:кемирчек	train
 кенар	край, кромка	kru2002	kru2002:кенар	train
 учькошеликнинъ кенары	ребро треугольника	kru2002	kru2002:учькошеликнинъ кенары	train
@@ -178129,7 +178079,6 @@ kt	ru	source	group	split
 шадлыкъ	веселье	useinov1994	useinov1994:шадлыкъ	train
 шает кельмейджек олсанъыз	если вы не придёте	useinov1994	useinov1994:шает кельмейджек олсанъыз	train
 шаин	зое. сокол	useinov1994	useinov1994:шаин	train
-гузель шайлы къыз	красная девица	useinov1994	useinov1994:гузель шайлы къыз	train
 шайтанаты	зое. богомол	useinov1994	useinov1994:шайтанаты	train
 шакъий	шутник	useinov1994	useinov1994:шакъий	train
 шакъырдавукъ алма	сорт яблок	useinov1994	useinov1994:шакъырдавукъ алма	train

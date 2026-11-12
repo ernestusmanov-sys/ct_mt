@@ -20,6 +20,7 @@ import pymorphy3
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, "D:/Claude/ct_morph")
 from ct_morph.analyzer import default, is_known  # noqa: E402
+from clean_eval import clean  # noqa: E402
 
 AN, MORPH = default(), pymorphy3.MorphAnalyzer()
 WORD = re.compile(r"[А-Яа-яЁё]+(?:-[А-Яа-яЁё]+)*")
@@ -73,6 +74,16 @@ def norm(s):
 
 base = list(csv.DictReader(open(ROOT / "data/pairs.tsv", encoding="utf-8"), delimiter="\t"))
 held = {r["kt"].lower() for r in base if r["split"] != "train"} | {r["ru"].lower() for r in base if r["split"] != "train"}
+# чистка проверочных наборов (build/clean_eval.py): огрехи разбора словаря исправляются или выбывают (split = bad)
+n_bad = 0
+for r in base:
+    if r["split"] != "train":
+        c = clean(r["kt"], r["ru"])
+        if c is None:
+            r["split"], n_bad = "bad", n_bad + 1
+        else:
+            r["kt"], r["ru"] = c
+            held |= {c[0].lower(), c[1].lower()}
 seen = {(r["kt"].lower(), r["ru"].lower()) for r in base}
 new, stat = [], collections.Counter()
 for name, thr in SOURCES.items():
@@ -107,6 +118,8 @@ with open(ROOT / "data/pairs_v2.tsv", "w", encoding="utf-8", newline="") as f:
     w.writeheader()
     w.writerows(base + new)
 lines = [f"было {len(base)}, добавлено {len(new)}, всего {len(base) + len(new)}"]
+by = collections.Counter(r["split"] for r in base)
+lines.append(f"  проверка после чистки: dev {by['dev']}, test {by['test']}, убрано {n_bad}")
 for name in SOURCES:
     row = {k[1]: v for k, v in stat.items() if k[0] == name}
     if row:
