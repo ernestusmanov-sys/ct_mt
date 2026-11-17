@@ -166,11 +166,9 @@ class DriveSync(TrainerCallback):
         src = f"{args.output_dir}/checkpoint-{state.global_step}"
         total = done_steps + state.global_step
         dst = f"{CKPT}/checkpoint-{total}"
-        # Сначала убрать прежнюю копию: на Диске места на две нет. Если сессия оборвётся в этот момент —
-        # теряется один интервал сохранения, не больше.
-        for old in glob.glob(f"{CKPT}/checkpoint-*"):
-            if old != dst:
-                drive_rm(old)
+        # Сначала записать новую копию, и только потом удалить прежние (места на Диске на две хватает, 17.11):
+        # обрыв во время записи не должен оставлять Диск без целого чекпойнта. Целый = есть config.json
+        # (пишется после весов) — только такие подхватываются при продолжении.
         os.makedirs(dst, exist_ok=True)
         sd = {k: v.half().contiguous() for k, v in load_file(f"{src}/model.safetensors").items()}
         save_file(sd, f"{dst}/model.safetensors", metadata={"format": "pt"})
@@ -179,22 +177,50 @@ class DriveSync(TrainerCallback):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copy(f"{src}/{f}", dst)
         json.dump({"total_steps": total, "time": time.strftime("%F %T")}, open(f"{dst}/progress.json", "w"))
+        getattr(os, "sync", lambda: None)()
+        for old in glob.glob(f"{CKPT}/checkpoint-*"):
+            if old != dst:
+                drive_rm(old)
         print(f"сохранено на Диск: {dst}", flush=True)
+
+
+# Обучение кусками (SEG_STEPS): бесплатный Colab обрывает ~4-часовой прогон (tat 15.11 на 0,79 эпохи,
+# 16.11 на 0,54). Каждый запуск делает не больше SEG_STEPS шагов, сохраняет веса на Диск и выходит;
+# следующий запуск продолжает с последнего чекпойнта на Диске. LR продолжает общую линейную кривую:
+# стартует с той доли LR, до которой дошли бы без обрыва, и падает до нуля к концу всех эпох.
+SEG_STEPS = int(os.environ.get("SEG_STEPS", "0"))
+total_steps = int(EPOCHS * steps_per_epoch)
+lr_now = LR * max(0.0, 1 - done_steps / total_steps) if ckpts else LR
+print(f"шагов всего {total_steps}, пройдено {done_steps}, LR сейчас {lr_now:.2e}"
+      + (f", в этом куске не больше {SEG_STEPS}" if SEG_STEPS else ""), flush=True)
+
+
+class SegmentStop(TrainerCallback):
+    def on_step_end(self, args, state, control, **kw):
+        if SEG_STEPS and state.global_step >= SEG_STEPS:
+            control.should_save = True
+            control.should_training_stop = True
+        return control
 
 
 args = Seq2SeqTrainingArguments(
     output_dir=LOCAL_CKPT or CKPT, per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
-    learning_rate=LR, num_train_epochs=epochs_left,
-    warmup_steps=0 if ckpts else int(0.03 * steps_per_epoch * (1 if os.environ.get("INIT_MODEL") else EPOCHS)),
+    learning_rate=lr_now, num_train_epochs=epochs_left,
+    warmup_steps=200 if ckpts else int(0.03 * steps_per_epoch * (1 if os.environ.get("INIT_MODEL") else EPOCHS)),
     weight_decay=0.01, lr_scheduler_type="linear",
     fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=SAVE_STEPS, save_strategy="steps",
     save_steps=SAVE_STEPS, save_total_limit=1, save_only_model=True, report_to=[], logging_steps=200,
     dataloader_num_workers=2)
 trainer = Seq2SeqTrainer(model=model, args=args, train_dataset=Pairs(split["train"]), eval_dataset=Pairs(split["dev"]),
                          data_collator=DataCollatorForSeq2Seq(tok, model=model), processing_class=tok,
-                         callbacks=[DriveSync()] if LOCAL_CKPT else None)
+                         callbacks=([DriveSync()] if LOCAL_CKPT else []) + [SegmentStop()])
 t0 = time.time()
 trainer.train()
+if SEG_STEPS and done_steps + trainer.state.global_step < total_steps - 10:
+    getattr(os, "sync", lambda: None)()
+    print(f"КУСОК ГОТОВ: пройдено {done_steps + trainer.state.global_step} из {total_steps} шагов "
+          f"за {round((time.time() - t0) / 60, 1)} мин. Запустите ещё раз — продолжит с Диска.", flush=True)
+    raise SystemExit(0)
 report["train_minutes"] = round((time.time() - t0) / 60, 1)
 report["after"] = evaluate(split["test"], "после")
 
