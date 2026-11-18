@@ -97880,6 +97880,7 @@ kt	ru	source	group	split
 ёл бурулышында	на повороте дороги	seyran_krt_rus	seyran_krt_rus:ёл бурулышында	train
 бурум-бурум чыкъмакъ	клубиться	seyran_krt_rus	seyran_krt_rus:бурум-бурум чыкъмакъ	train
 онынъ бурну тыкъалгъан	ему нос заложило	seyran_krt_rus	seyran_krt_rus:онынъ бурну тыкъалгъан	train
+Айя буруну	мыс Айя	seyran_krt_rus	seyran_krt_rus:айя буруну	train
 Яхшы Умют буруну	мыс Доброй Надежды	seyran_krt_rus	seyran_krt_rus:яхшы умют буруну	train
 бурну тюбюнде	под носом	seyran_krt_rus	seyran_krt_rus:бурну тюбюнде	train
 бурнуны котермек	возноситься	seyran_krt_rus	seyran_krt_rus:бурнуны котермек	train
@@ -101820,6 +101821,7 @@ kt	ru	source	group	split
 муддетини бельгилемек	уточнить сроки	seyran_krt_rus	seyran_krt_rus:муддетини бельгилемек	train
 муддетли	ограниченный . сроком	seyran_krt_rus	seyran_krt_rus:муддетли	train
 муддетсиз бермек	отдать . в бессрочное пользование	seyran_krt_rus	seyran_krt_rus:муддетсиз бермек	train
+муессер олмакъ	становиться возможным	seyran_krt_rus	seyran_krt_rus:муессер олмакъ	train
 онъа Москваны корьмеге муессер олды	ему удалось видеть Москву	seyran_krt_rus	seyran_krt_rus:онъа москваны корьмеге муессер олды	train
 даа муессер олмады	пока ещё не удалось	seyran_krt_rus	seyran_krt_rus:даа муессер олмады	train
 пек муим	очень важный	seyran_krt_rus	seyran_krt_rus:пек муим	train
@@ -103368,7 +103370,6 @@ kt	ru	source	group	split
 садеджесине	по-простому	seyran_krt_rus	seyran_krt_rus:садеджесине	train
 садыкъ къалмакъ	оставаться верным	seyran_krt_rus	seyran_krt_rus:садыкъ къалмакъ	train
 сёзюне садыкъ олмакъ	быть верным своему слову	seyran_krt_rus	seyran_krt_rus:сёзюне садыкъ олмакъ	train
-садры	чиновник	seyran_krt_rus	seyran_krt_rus:садры	train
 саесинде	благодаря	seyran_krt_rus	seyran_krt_rus:саесинде	train
 саз	топь	seyran_krt_rus	seyran_krt_rus:саз	train
 саз	тростник	seyran_krt_rus	seyran_krt_rus:саз	train
@@ -107068,6 +107069,7 @@ kt	ru	source	group	split
 эшитме къабилиети	слух	seyran_krt_rus	seyran_krt_rus:эшитме къабилиети	train
 мен оны эшитмекче билем	я знаю это понаслышке	seyran_krt_rus	seyran_krt_rus:мен оны эшитмекче билем	train
 эшкин ат	лошадь	seyran_krt_rus	seyran_krt_rus:эшкин ат	train
+иш эшкъы	увлечённость работой	seyran_krt_rus	seyran_krt_rus:иш эшкъы	train
 эшкъ олсун!	браво!	seyran_krt_rus	seyran_krt_rus:эшкъ олсун!	train
 эшкъ олсун балагъа!	молодец!	seyran_krt_rus	seyran_krt_rus:эшкъ олсун балагъа!	train
 эшкъынъызгъа!	во благо вам!	seyran_krt_rus	seyran_krt_rus:эшкъынъызгъа!	train
@@ -110498,6 +110500,8 @@ kt	ru	source	group	split
 аселет кельмейип озюни косьтермек	блистать отсутствием	seyran_rus_krt	seyran_rus_krt:аселет кельмейип озюни косьтермек	train
 блицкриг	блицкриг	seyran_rus_krt	seyran_rus_krt:блицкриг	train
 блицтурнир	блицтурнир	seyran_rus_krt	seyran_rus_krt:блицтурнир	train
+цилиндрлер блоку	блок цилиндров	seyran_rus_krt	seyran_rus_krt:цилиндрлер блоку	train
+сигареталар блокы	блок сигарет	seyran_rus_krt	seyran_rus_krt:сигареталар блокы	train
 зынджырлы блок	цепной блок	seyran_rus_krt	seyran_rus_krt:зынджырлы блок	train
 дифференциаль блок	дифференциальный блок	seyran_rus_krt	seyran_rus_krt:дифференциаль блок	train
 арекетли блок	подвижный блок	seyran_rus_krt	seyran_rus_krt:арекетли блок	train
@@ -110519,6 +110523,7 @@ kt	ru	source	group	split
 блокнот язылары, блокноткъа язылгъан язылар	блокнотные записи	seyran_rus_krt	seyran_rus_krt:блокнот язылары, блокноткъа язылгъан язылар	train
 сарышын кельген	блондинистый	seyran_rus_krt	seyran_rus_krt:сарышын кельген	train
 тырнакъ тюбюнден кир къыдырмакъ	искать блоху	seyran_rus_krt	seyran_rus_krt:тырнакъ тюбюнден кир къыдырмакъ	train
+блоккъа аит	блочный	seyran_rus_krt	seyran_rus_krt:блоккъа аит	train
 блок йипи	блочный канат	seyran_rus_krt	seyran_rus_krt:блок йипи	train
 азыр блоклардан файдаланмагъа мумкюн олгъан	блочный	seyran_rus_krt	seyran_rus_krt:азыр блоклардан файдаланмагъа мумкюн олгъан	train
 пиреге аит	блоха	seyran_rus_krt	seyran_rus_krt:пиреге аит	train
@@ -111021,6 +111026,7 @@ kt	ru	source	group	split
 фанилик	бренность	seyran_rus_krt	seyran_rus_krt:фанилик	train
 фани	бренный	seyran_rus_krt	seyran_rus_krt:фани	train
 жанъгъырды	бренчание	seyran_rus_krt	seyran_rus_krt:жанъгъырды	train
+рояльни данъгъырдатмакъ	бренчать на рояле	seyran_rus_krt	seyran_rus_krt:рояльни данъгъырдатмакъ	train
 гитараны аджемидже чалмакъ	бренчать на гитаре	seyran_rus_krt	seyran_rus_krt:гитараны аджемидже чалмакъ	train
 дуэль тюшкюни	бретер	seyran_rus_krt	seyran_rus_krt:дуэль тюшкюни	train
 ялан айтмакъ, ялан сёйлемек, уфюртмек	брешу, брешешь	seyran_rus_krt	seyran_rus_krt:ялан айтмакъ, ялан сёйлемек, уфюртмек	train
@@ -111325,7 +111331,6 @@ kt	ru	source	group	split
 буржуйларгъа аит	буржуйский	seyran_rus_krt	seyran_rus_krt:буржуйларгъа аит	train
 бургъулагъан	бурильный	seyran_rus_krt	seyran_rus_krt:бургъулагъан	train
 бургъуджы	бурильщик	seyran_rus_krt	seyran_rus_krt:бургъуджы	train
-буриме	буриме	seyran_rus_krt	seyran_rus_krt:буриме	train
 нефть къуюсы ачмакъ	бурить нефтяную скважину	seyran_rus_krt	seyran_rus_krt:нефть къуюсы ачмакъ	train
 аба	бурка	seyran_rus_krt	seyran_rus_krt:аба	train
 бурлакларгъа аит	бурлацкий	seyran_rus_krt	seyran_rus_krt:бурлакларгъа аит	train
@@ -113409,7 +113414,6 @@ kt	ru	source	group	split
 сач пичим	волосовидный	seyran_rus_krt	seyran_rus_krt:сач пичим	train
 аз къалды ольмеге	он был на волоске от смерти	seyran_rus_krt	seyran_rus_krt:аз къалды ольмеге	train
 зорна-зорна турмакъ	висеть на волоске	seyran_rus_krt	seyran_rus_krt:зорна-зорна турмакъ	train
-волостьке аит	волостной	seyran_rus_krt	seyran_rus_krt:волостьке аит	train
 волость башы	волостной старшина	seyran_rus_krt	seyran_rus_krt:волость башы	train
 волость идареси	волостное правление	seyran_rus_krt	seyran_rus_krt:волость идареси	train
 къылдан токъулгъан токъума	волосянка	seyran_rus_krt	seyran_rus_krt:къылдан токъулгъан токъума	train
@@ -116803,6 +116807,7 @@ kt	ru	source	group	split
 агъырлыкъ	грузило	seyran_rus_krt	seyran_rus_krt:агъырлыкъ	train
 гурджи къадыны	грузинка	seyran_rus_krt	seyran_rus_krt:гурджи къадыны	train
 гурджи	грузинский	seyran_rus_krt	seyran_rus_krt:гурджи	train
+гурджистан чайы	грузинский чай	seyran_rus_krt	seyran_rus_krt:гурджистан чайы	train
 баржагъа одун юклемек	грузить баржу дровами	seyran_rus_krt	seyran_rus_krt:баржагъа одун юклемек	train
 портта теплоходлар юклене эди	в порту грузились теплоходы	seyran_rus_krt	seyran_rus_krt:портта теплоходлар юклене эди	train
 юк машнасы	грузовик	seyran_rus_krt	seyran_rus_krt:юк машнасы	train
@@ -125719,6 +125724,7 @@ kt	ru	source	group	split
 каботажгъа аит	каботажный	seyran_rus_krt	seyran_rus_krt:каботажгъа аит	train
 эгер	кабы	seyran_rus_krt	seyran_rus_krt:эгер	train
 ай-ай, ойле олса эди, амма…	если бы да кабы	seyran_rus_krt	seyran_rus_krt:ай-ай, ойле олса эди, амма…	train
+кавалер	кавалер	seyran_rus_krt	seyran_rus_krt:кавалер	train
 орденнен такъдирленген адам	кавалер	seyran_rus_krt	seyran_rus_krt:орденнен такъдирленген адам	train
 Улу Втан дженки ордени кавалери	кавалер ордена Отечественной войны	seyran_rus_krt	seyran_rus_krt:улу втан дженки ордени кавалери	train
 Алтын Йылдыз кавалери	кавалер Золотой Звезды	seyran_rus_krt	seyran_rus_krt:алтын йылдыз кавалери	train
@@ -125768,7 +125774,6 @@ kt	ru	source	group	split
 буны эр ким биле, буны бильмеген адам ёкъ	это знает каждый	seyran_rus_krt	seyran_rus_krt:буны эр ким биле, буны бильмеген адам ёкъ	train
 гъалиба	кажется	seyran_rus_krt	seyran_rus_krt:гъалиба	train
 озь малы озюнде олгъан адам	вольный казак	seyran_rus_krt	seyran_rus_krt:озь малы озюнде олгъан адам	train
-казакин казан	казакин	seyran_rus_krt	seyran_rus_krt:казакин казан	train
 казарка	казарка	seyran_rus_krt	seyran_rus_krt:казарка	train
 къазарма	казарма	seyran_rus_krt	seyran_rus_krt:къазарма	train
 казармагъа аит	казарменный	seyran_rus_krt	seyran_rus_krt:казармагъа аит	train
@@ -128749,6 +128754,7 @@ kt	ru	source	group	split
 краниология	краниология	seyran_rus_krt	seyran_rus_krt:краниология	train
 крангъа аит	крановый	seyran_rus_krt	seyran_rus_krt:крангъа аит	train
 кран машинисти	крановый машинист	seyran_rus_krt	seyran_rus_krt:кран машинисти	train
+кран блокы	крановый блок	seyran_rus_krt	seyran_rus_krt:кран блокы	train
 тамгъа	крап	seyran_rus_krt	seyran_rus_krt:тамгъа	train
 таммакъ, тамчы-тамчы	капает	seyran_rus_krt	seyran_rus_krt:таммакъ, тамчы-тамчы	train
 къыджыткъан баскъан ер	крапивник	seyran_rus_krt	seyran_rus_krt:къыджыткъан баскъан ер	train
@@ -129053,6 +129059,7 @@ kt	ru	source	group	split
 буз кристаллары	кристаллы льда	seyran_rus_krt	seyran_rus_krt:буз кристаллары	train
 шинген кристаллар	жидкие кристаллы	seyran_rus_krt	seyran_rus_krt:шинген кристаллар	train
 молекуляр кристаллар	молекулярные кристаллы	seyran_rus_krt	seyran_rus_krt:молекуляр кристаллар	train
+дагъ хрустали	горный кристалл	seyran_rus_krt	seyran_rus_krt:дагъ хрустали	train
 кристаллизация аппараты	кристаллизационный аппарат	seyran_rus_krt	seyran_rus_krt:кристаллизация аппараты	train
 иринтилернинъ кристаллизациясы	кристаллизация растворов	seyran_rus_krt	seyran_rus_krt:иринтилернинъ кристаллизациясы	train
 кристалллангъан	кристаллизованный	seyran_rus_krt	seyran_rus_krt:кристалллангъан	train
@@ -129296,6 +129303,7 @@ kt	ru	source	group	split
 дане	крупинка	seyran_rus_krt	seyran_rus_krt:дане	train
 уфакъ данели	крупитчатый	seyran_rus_krt	seyran_rus_krt:уфакъ данели	train
 индже чекильген ундан япылгъан булка	крупитчатая булка	seyran_rus_krt	seyran_rus_krt:индже чекильген ундан япылгъан булка	train
+ири блоклы	крупноблочный	seyran_rus_krt	seyran_rus_krt:ири блоклы	train
 ири блоклы къурулыш	крупноблочное строительство	seyran_rus_krt	seyran_rus_krt:ири блоклы къурулыш	train
 ири блоклы эв	крупноблочный дом	seyran_rus_krt	seyran_rus_krt:ири блоклы эв	train
 ири габаритли	крупногабаритный	seyran_rus_krt	seyran_rus_krt:ири габаритли	train
@@ -131277,6 +131285,9 @@ kt	ru	source	group	split
 махараджа	магараджа	seyran_rus_krt	seyran_rus_krt:махараджа	train
 магистр мантиясы	магистерская мантия	seyran_rus_krt	seyran_rus_krt:магистр мантиясы	train
 магистр унваны	магистерский титул	seyran_rus_krt	seyran_rus_krt:магистр унваны	train
+демиръёл магистрали	железнодорожная магистраль	seyran_rus_krt	seyran_rus_krt:демиръёл магистрали	train
+газ магистрали	газовая магистраль	seyran_rus_krt	seyran_rus_krt:газ магистрали	train
+сув магистрали	проложить водопроводную магистраль	seyran_rus_krt	seyran_rus_krt:сув магистрали	train
 магистраль	магистральный	seyran_rus_krt	seyran_rus_krt:магистраль	train
 энъ буюк канал	магистральный канал	seyran_rus_krt	seyran_rus_krt:энъ буюк канал	train
 магистраль кабель	магистральный кабель	seyran_rus_krt	seyran_rus_krt:магистраль кабель	train
@@ -132209,7 +132220,6 @@ kt	ru	source	group	split
 менингитке аит	менингитный	seyran_rus_krt	seyran_rus_krt:менингитке аит	train
 денъиштирмеге аит	меновой	seyran_rus_krt	seyran_rus_krt:денъиштирмеге аит	train
 менструациягъа аит	менструальный	seyran_rus_krt	seyran_rus_krt:менструациягъа аит	train
-менструация цикли	менструальный цикл	seyran_rus_krt	seyran_rus_krt:менструация цикли	train
 менструация	менструация	seyran_rus_krt	seyran_rus_krt:менструация	train
 устю кельмек	менструировать	seyran_rus_krt	seyran_rus_krt:устю кельмек	train
 ментик	ментик	seyran_rus_krt	seyran_rus_krt:ментик	train
@@ -132742,6 +132752,7 @@ kt	ru	source	group	split
 минога	минога	seyran_rus_krt	seyran_rus_krt:минога	train
 мина къыдырыджы	миноискатель	seyran_rus_krt	seyran_rus_krt:мина къыдырыджы	train
 ири калибрли миномёт	крупнокалиберный миномёт	seyran_rus_krt	seyran_rus_krt:ири калибрли миномёт	train
+миномёткъа аит	миномётный	seyran_rus_krt	seyran_rus_krt:миномёткъа аит	train
 мина атеши	миномётный огонь	seyran_rus_krt	seyran_rus_krt:мина атеши	train
 миноргъа аит	минорный	seyran_rus_krt	seyran_rus_krt:миноргъа аит	train
 минор гамма	минорная гамма	seyran_rus_krt	seyran_rus_krt:минор гамма	train
@@ -133776,6 +133787,8 @@ kt	ru	source	group	split
 сабунгъа аит	мыльный	seyran_rus_krt	seyran_rus_krt:сабунгъа аит	train
 сабун пускасы киби патламакъ	лопнуть как мыльный пузырь	seyran_rus_krt	seyran_rus_krt:сабун пускасы киби патламакъ	train
 сабуноту	мыльнянка	seyran_rus_krt	seyran_rus_krt:сабуноту	train
+Айя буруны	мыс Айя	seyran_rus_krt	seyran_rus_krt:айя буруны	train
+Сарыч буруны	мыс Сарыч	seyran_rus_krt	seyran_rus_krt:сарыч буруны	train
 козюм огюне кельген	мысленный	seyran_rus_krt	seyran_rus_krt:козюм огюне кельген	train
 тасавур этильген образ	мысленный образ	seyran_rus_krt	seyran_rus_krt:тасавур этильген образ	train
 бу, асыл, акъылгъа яткъан шейми?	мыслимое ли дело?	seyran_rus_krt	seyran_rus_krt:бу, асыл, акъылгъа яткъан шейми?	train
@@ -135143,6 +135156,7 @@ kt	ru	source	group	split
 радииоприёмникни «Маяк» радиосына къоймакъ	настроить радиоприёмник на радио «Маяк»	seyran_rus_krt	seyran_rus_krt:радииоприёмникни «маяк» радиосына къоймакъ	train
 олар душман киби бакъа, олар душман дуйгъулары беслей	они настроены враждебно	seyran_rus_krt	seyran_rus_krt:олар душман киби бакъа, олар душман дуйгъулары беслей	train
 онынъ театрге бармагъа истеги бар	она настроена пойти в театр	seyran_rus_krt	seyran_rus_krt:онынъ театрге бармагъа истеги бар	train
+рояльни сазлама	настройка рояля	seyran_rus_krt	seyran_rus_krt:рояльни сазлама	train
 музыка алетлерини сазлайыджы мутехассыс	настройщик музыкальных инструментов	seyran_rus_krt	seyran_rus_krt:музыка алетлерини сазлайыджы мутехассыс	train
 и	настряпать	seyran_rus_krt	seyran_rus_krt:и	train
 оданы сувутмакъ	настудить комнату	seyran_rus_krt	seyran_rus_krt:оданы сувутмакъ	train
@@ -150463,7 +150477,6 @@ kt	ru	source	group	split
 той мерасими	свадебная церемония	seyran_rus_krt	seyran_rus_krt:той мерасими	train
 тешрифат	церемонность	seyran_rus_krt	seyran_rus_krt:тешрифат	train
 чырчыр боджек	цикада	seyran_rus_krt	seyran_rus_krt:чырчыр боджек	train
-этнопедагогика боюнджа лекциялар цикли	цикл лекций по этнопедагогике	seyran_rus_krt	seyran_rus_krt:этнопедагогика боюнджа лекциялар цикли	train
 цинга	цинга	seyran_rus_krt	seyran_rus_krt:цинга	train
 чинке	цинковый	seyran_rus_krt	seyran_rus_krt:чинке	train
 чинке тас	цинковый таз	seyran_rus_krt	seyran_rus_krt:чинке тас	train
@@ -150849,6 +150862,7 @@ kt	ru	source	group	split
 шытырды	шорох	seyran_rus_krt	seyran_rus_krt:шытырды	train
 шорты	шорты	seyran_rus_krt	seyran_rus_krt:шорты	train
 Шотландия	Шотландия	seyran_rus_krt	seyran_rus_krt:шотландия	train
+шофёрлар	шоферня	seyran_rus_krt	seyran_rus_krt:шофёрлар	train
 шофёр	шофёр	seyran_rus_krt	seyran_rus_krt:шофёр	train
 шпагат япмакъ	делать шпагат	seyran_rus_krt	seyran_rus_krt:шпагат япмакъ	train
 сач инеси	шпилька	seyran_rus_krt	seyran_rus_krt:сач инеси	train
@@ -151597,6 +151611,7 @@ kt	ru	source	group	split
 хам маден	блеск	seyran_terminology	seyran_terminology:хам маден	train
 блокада	блокада	seyran_terminology	seyran_terminology:блокада	train
 блокнотлы	блокнотный	seyran_terminology	seyran_terminology:блокнотлы	train
+блоклы шифр	блочный шифр	seyran_terminology	seyran_terminology:блоклы шифр	train
 топракъ пиреси	блошки земляные	seyran_terminology	seyran_terminology:топракъ пиреси	train
 пиреоту	блошница	seyran_terminology	seyran_terminology:пиреоту	train
 омургъалы айванлар ве инсан къафатасындаки синъирлернинъ онунджы чифти	блуждающий нерв	seyran_terminology	seyran_terminology:омургъалы айванлар ве инсан къафатасындаки синъирлернинъ онунджы чифти	train
@@ -152586,7 +152601,6 @@ kt	ru	source	group	split
 яшайыш позициясы	жизненная позиция	seyran_terminology	seyran_terminology:яшайыш позициясы	train
 аятий шекиль	жизненная форма	seyran_terminology	seyran_terminology:аятий шекиль	train
 баланынъ яшайыш ёлу	жизненный путь ребёнка	seyran_terminology	seyran_terminology:баланынъ яшайыш ёлу	train
-аят цикли	жизненный цикл	seyran_terminology	seyran_terminology:аят цикли	train
 тель	жила	seyran_terminology	seyran_terminology:тель	train
 мескен къуруджылыгъы кооперативи	жилищно-строительный кооператив	seyran_terminology	seyran_terminology:мескен къуруджылыгъы кооперативи	train
 дамарчыкъ	жилка	seyran_terminology	seyran_terminology:дамарчыкъ	train
@@ -155743,7 +155757,6 @@ kt	ru	source	group	split
 семитизм	семитизм	seyran_terminology	seyran_terminology:семитизм	train
 семитология	семитология	seyran_terminology	seyran_terminology:семитология	train
 семитлер	семиты	seyran_terminology	seyran_terminology:семитлер	train
-урлукъ бурю	семяпочка	seyran_terminology	seyran_terminology:урлукъ бурю	train
 атмыкъ ёлу	семяпровод	seyran_terminology	seyran_terminology:атмыкъ ёлу	train
 пичен сытмасы	сенная лихорадка	seyran_terminology	seyran_terminology:пичен сытмасы	train
 пичен чалгъан	сенокосец	seyran_terminology	seyran_terminology:пичен чалгъан	train
@@ -156712,7 +156725,6 @@ kt	ru	source	group	split
 чырчырбоджеклер	цикады	seyran_terminology	seyran_terminology:чырчырбоджеклер	train
 къокъулымерьем	цикламен	seyran_terminology	seyran_terminology:къокъулымерьем	train
 циклик	циклический	seyran_terminology	seyran_terminology:циклик	train
-цикллилик	цикличность	seyran_terminology	seyran_terminology:цикллилик	train
 цикля	цикля	seyran_terminology	seyran_terminology:цикля	train
 цикоий	цикорий	seyran_terminology	seyran_terminology:цикоий	train
 цимбалы	цимбалы	seyran_terminology	seyran_terminology:цимбалы	train
@@ -156743,6 +156755,7 @@ kt	ru	source	group	split
 челеста	челеста	seyran_terminology	seyran_terminology:челеста	train
 инсан	человеческий	seyran_terminology	seyran_terminology:инсан	train
 намуслылыкъ ве алчакълыкъ	человечность и подлость	seyran_terminology	seyran_terminology:намуслылыкъ ве алчакълыкъ	train
+Челюскин буруны	Челюскин мыс	seyran_terminology	seyran_terminology:челюскин буруны	train
 чёплемеот	чемерица	seyran_terminology	seyran_terminology:чёплемеот	train
 неге мусавий?	чему равно?	seyran_terminology	seyran_terminology:неге мусавий?	train
 къуртлар	черви	seyran_terminology	seyran_terminology:къуртлар	train
@@ -163229,6 +163242,7 @@ kt	ru	source	group	split
 Табиат	Характер	ocr_phrase_4993	ocr_phrase_4993:табиат	train
 Тюкюрмек	Харкать	ocr_phrase_4993	ocr_phrase_4993:тюкюрмек	train
 Макътанчакъ	Хвастливый	ocr_phrase_4993	ocr_phrase_4993:макътанчакъ	train
+Илекяр	Хитрый	ocr_phrase_4993	ocr_phrase_4993:илекяр	train
 Отьмек	Хлеб, р. -ба	ocr_phrase_4993	ocr_phrase_4993:отьмек	train
 Памукъ	Хлопок, р	ocr_phrase_4993	ocr_phrase_4993:памукъ	train
 Девюрек, батыр, мерт	Храбрый	ocr_phrase_4993	ocr_phrase_4993:девюрек, батыр, мерт	train
@@ -164911,6 +164925,740 @@ kt	ru	source	group	split
 яшына коре олмамакъ тш	не по годам	ka_kurkchi	ka_kurkchi:яшына коре олмамакъ тш	train
 агъыз толдурып лаф этмек, сёйлемек	с пеной у рта говорить	ka_kurkchi	ka_kurkchi:агъыз толдурып лаф этмек, сёйлемек	train
 авадан алмакъ	брать с потолка	ka_kurkchi	ka_kurkchi:авадан алмакъ	train
+тёбе-тёбе	горы	ka_berberova	ka_berberova:тёбе-тёбе	train
+чолукъ-чоджукъ	дитя	ka_berberova	ka_berberova:чолукъ-чоджукъ	train
+къаш-къаш	мак	ka_berberova	ka_berberova:къаш-къаш	train
+яз-къыш	круглый год	ka_berberova	ka_berberova:яз-къыш	train
+гедже-куньдюз	сутки	ka_berberova	ka_berberova:гедже-куньдюз	train
+язув-сызув	писание	ka_berberova	ka_berberova:язув-сызув	train
+сепе-сепе	брызгая	ka_berberova	ka_berberova:сепе-сепе	train
+куньдогъуштаки	на востоке	ka_berberova	ka_berberova:куньдогъуштаки	train
+аткъулакъ	щавель	ka_berberova	ka_berberova:аткъулакъ	train
+акъ	белый	ka_berberova	ka_berberova:акъ	train
+къайната	свекор	ka_berberova	ka_berberova:къайната	train
+акъмантар	боровик	ka_berberova	ka_berberova:акъмантар	train
+гонъюль	душа	ka_berberova	ka_berberova:гонъюль	train
+язын бакъ	напиши	ka_berberova	ka_berberova:язын бакъ	train
+акъкъайын мантары	подберезовик	ka_berberova	ka_berberova:акъкъайын мантары	train
+къаве ренкли	коричневый	ka_berberova	ka_berberova:къаве ренкли	train
+портакъал тюсте	оранжевый	ka_berberova	ka_berberova:портакъал тюсте	train
+ачыкъ мавы	голубоватый	ka_berberova	ka_berberova:ачыкъ мавы	train
+бакъып тур	смотри	ka_berberova	ka_berberova:бакъып тур	train
+айта къой	скажи	ka_berberova	ka_berberova:айта къой	train
+бу якъкъа	сюда	ka_berberova	ka_berberova:бу якъкъа	train
+къадифе чечек	бархатцы	ka_berberova	ka_berberova:къадифе чечек	train
+къашыкъ от	ложечница	ka_berberova	ka_berberova:къашыкъ от	train
+узакъ агъач	осина	ka_berberova	ka_berberova:узакъ агъач	train
+мышыкъ панджа	сушеница лесная	ka_berberova	ka_berberova:мышыкъ панджа	train
+къара зере	чернушка	ka_berberova	ka_berberova:къара зере	train
+къоян чечек	эспарцет	ka_berberova	ka_berberova:къоян чечек	train
+сакъа къушу	щеголь	ka_berberova	ka_berberova:сакъа къушу	train
+джем тарысы	медуница	ka_berberova	ka_berberova:джем тарысы	train
+къына мантары	дождевик	ka_berberova	ka_berberova:къына мантары	train
+батакълыкъ тарысы	ежеголовник	ka_berberova	ka_berberova:батакълыкъ тарысы	train
+бал къаймакъ чечек	бегония	ka_berberova	ka_berberova:бал къаймакъ чечек	train
+къырмызы эбен комечи	просвирняк	ka_berberova	ka_berberova:къырмызы эбен комечи	train
+къызыл боя оту	марена красильная	ka_berberova	ka_berberova:къызыл боя оту	train
+дудакъ бичим чечеклер	губоцветные	ka_berberova	ka_berberova:дудакъ бичим чечеклер	train
+къаршы-къаршы	напротив	ka_berberova	ka_berberova:къаршы-къаршы	train
+солакъ-солакъ	полные соты	ka_berberova	ka_berberova:солакъ-солакъ	train
+авуч-авуч	горстями	ka_berberova	ka_berberova:авуч-авуч	train
+янъы-янъы	новые	ka_berberova	ka_berberova:янъы-янъы	train
+мыпа-мына	только что	ka_berberova	ka_berberova:мыпа-мына	train
+буюк-буюк	огромные	ka_berberova	ka_berberova:буюк-буюк	train
+дёртер-дёртер	по четыре	ka_berberova	ka_berberova:дёртер-дёртер	train
+дирем-дирем	по частям	ka_berberova	ka_berberova:дирем-дирем	train
+долана-долана	прогуливаться	ka_berberova	ka_berberova:долана-долана	train
+богъулып-богъулып	задыхаясь	ka_berberova	ka_berberova:богъулып-богъулып	train
+булгъалап-булгъалап	обмакивая	ka_berberova	ka_berberova:булгъалап-булгъалап	train
+догърап-догърап	разрубая	ka_berberova	ka_berberova:догърап-догърап	train
+ольчеп-ольчеп	измеряя	ka_berberova	ka_berberova:ольчеп-ольчеп	train
+токътай-токътай	останавливаясь	ka_berberova	ka_berberova:токътай-токътай	train
+саркъып-саркъып	свисая	ka_berberova	ka_berberova:саркъып-саркъып	train
+басамакъ-басамакъ	поочередно	ka_berberova	ka_berberova:басамакъ-басамакъ	train
+вызыр-вызыр	быстро	ka_berberova	ka_berberova:вызыр-вызыр	train
+джош	корень	ka_berberova	ka_berberova:джош	train
+эдже	корень	ka_berberova	ka_berberova:эдже	train
+шакъ	корень	ka_berberova	ka_berberova:шакъ	train
+богъ	корень	ka_berberova	ka_berberova:богъ	train
+догъра	корень	ka_berberova	ka_berberova:догъра	train
+токъта	корень	ka_berberova	ka_berberova:токъта	train
+саркъ	корень	ka_berberova	ka_berberova:саркъ	train
+уфкъала	корень	ka_berberova	ka_berberova:уфкъала	train
+гъаля-гъуля	воркование	ka_berberova	ka_berberova:гъаля-гъуля	train
+къатыр-къутур	с хрустом	ka_berberova	ka_berberova:къатыр-къутур	train
+къат-къут	резко	ka_berberova	ka_berberova:къат-къут	train
+сабий-субий	бедненький	ka_berberova	ka_berberova:сабий-субий	train
+тарс-турс	громко	ka_berberova	ka_berberova:тарс-турс	train
+тасыр-тусур	грохоча	ka_berberova	ka_berberova:тасыр-тусур	train
+такъан-тукъан	со стуком	ka_berberova	ka_berberova:такъан-тукъан	train
+шарт-шурт	треща	ka_berberova	ka_berberova:шарт-шурт	train
+алай-булай	всё и прочее	ka_berberova	ka_berberova:алай-булай	train
+афыра-мафыра	облаяв	ka_berberova	ka_berberova:афыра-мафыра	train
+алакъ-булакъ	пёстрый	ka_berberova	ka_berberova:алакъ-булакъ	train
+анмадан-салмадан	неожиданно	ka_berberova	ka_berberova:анмадан-салмадан	train
+ымпыс-тымпыс	незаметно	ka_berberova	ka_berberova:ымпыс-тымпыс	train
+азгъан-тозгъан	исхудав	ka_berberova	ka_berberova:азгъан-тозгъан	train
+арада-торада	временами	ka_berberova	ka_berberova:арада-торада	train
+эмдже-мемдже	дяди и прочие	ka_berberova	ka_berberova:эмдже-мемдже	train
+булут-мулут	облака и прочее	ka_berberova	ka_berberova:булут-мулут	train
+гедже-медже	ночь и прочее	ka_berberova	ka_berberova:гедже-медже	train
+дайы-майы	дяди и прочие	ka_berberova	ka_berberova:дайы-майы	train
+торт-морт	торт и прочее	ka_berberova	ka_berberova:торт-морт	train
+чалгъы-малгъы	музыка и прочее	ka_berberova	ka_berberova:чалгъы-малгъы	train
+фокус-мокус	фокус и прочее	ka_berberova	ka_berberova:фокус-мокус	train
+бол-сач	свободно	ka_berberova	ka_berberova:бол-сач	train
+шуфлет-пуфлет	обдувая	ka_berberova	ka_berberova:шуфлет-пуфлет	train
+къыйыр-чыйыр	разбив	ka_berberova	ka_berberova:къыйыр-чыйыр	train
+бам-башкъа	совсем	ka_berberova	ka_berberova:бам-башкъа	train
+там-такъыр	совсем пустой	ka_berberova	ka_berberova:там-такъыр	train
+чым-чырт	очень тихо	ka_berberova	ka_berberova:чым-чырт	train
+бум-буз	совершенно ледяной	ka_berberova	ka_berberova:бум-буз	train
+къапа-къаршы	против всех	ka_berberova	ka_berberova:къапа-къаршы	train
+бесе-белли	известнее все	ka_berberova	ka_berberova:бесе-белли	train
+алма-азыр	наиболее готов	ka_berberova	ka_berberova:алма-азыр	train
+дарма-дагъын	вдребезги	ka_berberova	ka_berberova:дарма-дагъын	train
+бирге-бир	совместно	ka_berberova	ka_berberova:бирге-бир	train
+къангъа-къан	отчаянно	ka_berberova	ka_berberova:къангъа-къан	train
+джангъа-джан	смело	ka_berberova	ka_berberova:джангъа-джан	train
+кучьлерине-кучь	мощь к мощи	ka_berberova	ka_berberova:кучьлерине-кучь	train
+бир-бирлеринден	друг от друга	ka_berberova	ka_berberova:бир-бирлеринден	train
+яры-ярысына	наполовину	ka_berberova	ka_berberova:яры-ярысына	train
+сонъ-сонъуна	в конце концов	ka_berberova	ka_berberova:сонъ-сонъуна	train
+тим-тикине	вертикально	ka_berberova	ka_berberova:тим-тикине	train
+ав-авымны	собаку	ka_berberova	ka_berberova:ав-авымны	train
+кенди-кендиден	сам по себе	ka_berberova	ka_berberova:кенди-кендиден	train
+эв-эвден	по домам	ka_berberova	ka_berberova:эв-эвден	train
+денъиз-денъизден	по морям	ka_berberova	ka_berberova:денъиз-денъизден	train
+шеэр-шеэрден	по городам	ka_berberova	ka_berberova:шеэр-шеэрден	train
+кой-койден	по селам	ka_berberova	ka_berberova:кой-койден	train
+богъаз-богъазгъа	горло к горлу	ka_berberova	ka_berberova:богъаз-богъазгъа	train
+шакъа-шакъаны	шутка к шутке	ka_berberova	ka_berberova:шакъа-шакъаны	train
+бири-биримизге	друг другу	ka_berberova	ka_berberova:бири-биримизге	train
+куню-кунюне	своевременно	ka_berberova	ka_berberova:куню-кунюне	train
+айн-айына	во время	ka_berberova	ka_berberova:айн-айына	train
+кемиги-кемиктен	по косточкам	ka_berberova	ka_berberova:кемиги-кемиктен	train
+эти-этинден	по частям	ka_berberova	ka_berberova:эти-этинден	train
+йылдаи-йылгъа	из года в год	ka_berberova	ka_berberova:йылдаи-йылгъа	train
+дашдаи-даша	по склонам	ka_berberova	ka_berberova:дашдаи-даша	train
+бойдан-бойгъа	от начала до конца	ka_berberova	ka_berberova:бойдан-бойгъа	train
+юрер-юрьмез	не успев двинуться	ka_berberova	ka_berberova:юрер-юрьмез	train
+селямляшыр-селямлашмаз	не успев поздороваться	ka_berberova	ka_berberova:селямляшыр-селямлашмаз	train
+олур-олмаз	не успев выполнить	ka_berberova	ka_berberova:олур-олмаз	train
+чаптым-чапкъаладым	оббежал	ka_berberova	ka_berberova:чаптым-чапкъаладым	train
+олды-оладжакъ	итак	ka_berberova	ka_berberova:олды-оладжакъ	train
+кирейимми-кирмейимми	войти ли	ka_berberova	ka_berberova:кирейимми-кирмейимми	train
+алайыммы-алмайыммы	взять ли	ka_berberova	ka_berberova:алайыммы-алмайыммы	train
+бири-биринен	друг с другом	ka_berberova	ka_berberova:бири-биринен	train
+дамчы-дамсыз	не очень вкусно	ka_berberova	ka_berberova:дамчы-дамсыз	train
+ягълы-ягъсыз	обезжиренный	ka_berberova	ka_berberova:ягълы-ягъсыз	train
+янма-ян	рядышком	ka_berberova	ka_berberova:янма-ян	train
+хур-хуры	храп	ka_berberova	ka_berberova:хур-хуры	train
+ашсыз-авасыз	без средств	ka_berberova	ka_berberova:ашсыз-авасыз	train
+ачыкъ-ашкяр	не скрывая	ka_berberova	ka_berberova:ачыкъ-ашкяр	train
+ёл-ёрукъ	совет	ka_berberova	ka_berberova:ёл-ёрукъ	train
+къадын-къызлар	женщины	ka_berberova	ka_berberova:къадын-къызлар	train
+сев-сай	люби	ka_berberova	ka_berberova:сев-сай	train
+алель-аджеле	быстро	ka_berberova	ka_berberova:алель-аджеле	train
+къаасевет-къасевет	страдание	ka_berberova	ka_berberova:къаасевет-къасевет	train
+тоз-тонракъ	грязь	ka_berberova	ka_berberova:тоз-тонракъ	train
+чевре-чет	округа	ka_berberova	ka_berberova:чевре-чет	train
+сачы-сакъалы	волосы	ka_berberova	ka_berberova:сачы-сакъалы	train
+ян-янаша	рядом	ka_berberova	ka_berberova:ян-янаша	train
+адлары-исимлери	имена	ka_berberova	ka_berberova:адлары-исимлери	train
+ады-эсабы	бесконечно	ka_berberova	ka_berberova:ады-эсабы	train
+анда-мында	всюду	ka_berberova	ka_berberova:анда-мында	train
+кертип-чертип	выбирая	ka_berberova	ka_berberova:кертип-чертип	train
+ойиап-кулип	радостно	ka_berberova	ka_berberova:ойиап-кулип	train
+дерели-тёпели	холмистый	ka_berberova	ka_berberova:дерели-тёпели	train
+оргъа-къыргъа	в направлении рвов и холмов	ka_berberova	ka_berberova:оргъа-къыргъа	train
+арада-сырада	изредка	ka_berberova	ka_berberova:арада-сырада	train
+агълай-сызлай	рыдая	ka_berberova	ka_berberova:агълай-сызлай	train
+низам-интизам	распорядок	ka_berberova	ka_berberova:низам-интизам	train
+шашып-шашмалап	растерявшись	ka_berberova	ka_berberova:шашып-шашмалап	train
+къыскъылдап-къакъылдап	громко	ka_berberova	ka_berberova:къыскъылдап-къакъылдап	train
+опип-охшап	любя	ka_berberova	ka_berberova:опип-охшап	train
+толып-ташып	разливаясь	ka_berberova	ka_berberova:толып-ташып	train
+сарарып-солып	зачахнув	ka_berberova	ka_berberova:сарарып-солып	train
+севип-севилип	любя	ka_berberova	ka_berberova:севип-севилип	train
+къатыкъ-къаймакъ	молочные продукты	ka_berberova	ka_berberova:къатыкъ-къаймакъ	train
+агъыр-сабыр	терпеливо	ka_berberova	ka_berberova:агъыр-сабыр	train
+буюк-кучюк	млад и стар	ka_berberova	ka_berberova:буюк-кучюк	train
+башым-сачым	голова	ka_berberova	ka_berberova:башым-сачым	train
+фикри-зикри	умение	ka_berberova	ka_berberova:фикри-зикри	train
+оплап-зорлап	уговаривая	ka_berberova	ka_berberova:оплап-зорлап	train
+уджсыз-буджакъсыз	бескрайний	ka_berberova	ka_berberova:уджсыз-буджакъсыз	train
+акъ-сарышын	рыжий	ka_berberova	ka_berberova:акъ-сарышын	train
+къоркъа-пуса	испугавшись	ka_berberova	ka_berberova:къоркъа-пуса	train
+ичим-фен	наука	ka_berberova	ka_berberova:ичим-фен	train
+феляи-тюген	мелочи	ka_berberova	ka_berberova:феляи-тюген	train
+кяр-файда	польза	ka_berberova	ka_berberova:кяр-файда	train
+ашыкъ-севда	влюблён	ka_berberova	ka_berberova:ашыкъ-севда	train
+этек-торба	мешок	ka_berberova	ka_berberova:этек-торба	train
+темиз-пак	чисто	ka_berberova	ka_berberova:темиз-пак	train
+къаи-тер	кровь и пот	ka_berberova	ka_berberova:къаи-тер	train
+дешет-ачлыкъ	голод и холод	ka_berberova	ka_berberova:дешет-ачлыкъ	train
+асть-усть	всё	ka_berberova	ka_berberova:асть-усть	train
+о-бу	всё	ka_berberova	ka_berberova:о-бу	train
+таш-къая	скалистое	ka_berberova	ka_berberova:таш-къая	train
+хош-бахт	счастливо	ka_berberova	ka_berberova:хош-бахт	train
+армут-алма	фрукты	ka_berberova	ka_berberova:армут-алма	train
+ачыкъ-айдын	ясно	ka_berberova	ka_berberova:ачыкъ-айдын	train
+айын-оюн	интрига	ka_berberova	ka_berberova:айын-оюн	train
+келип-кечкен	проходящие	ka_berberova	ka_berberova:келип-кечкен	train
+къавун-къарпыз	бахчевые	ka_berberova	ka_berberova:къавун-къарпыз	train
+къавгъа-дава	ссора	ka_berberova	ka_berberova:къавгъа-дава	train
+къынгъыр-къыйыш	криво	ka_berberova	ka_berberova:къынгъыр-къыйыш	train
+анавы-мынавы	все	ka_berberova	ka_berberova:анавы-мынавы	train
+багъыра-чагъыра	вопить	ka_berberova	ka_berberova:багъыра-чагъыра	train
+медений-мамурий	культурный	ka_berberova	ka_berberova:медений-мамурий	train
+тюшютт-ташынып	продумывая	ka_berberova	ka_berberova:тюшютт-ташынып	train
+энишли-ёкъушлы	ухабистый	ka_berberova	ka_berberova:энишли-ёкъушлы	train
+ювунын-таранып	нарядившись	ka_berberova	ka_berberova:ювунын-таранып	train
+янъылынмы-керчектенми	нарочно	ka_berberova	ka_berberova:янъылынмы-керчектенми	train
+алелъ-аджеле	два к трём	ka_berberova	ka_berberova:алелъ-аджеле	train
+акъ-адалет	один к трём	ka_berberova	ka_berberova:акъ-адалет	train
+къапу-пенджере	два к трём	ka_berberova	ka_berberova:къапу-пенджере	train
+от-тикен	один к двум	ka_berberova	ka_berberova:от-тикен	train
+ал-эвал	состояние	ka_berberova	ka_berberova:ал-эвал	train
+ишн-шурет	слава	ka_berberova	ka_berberova:ишн-шурет	train
+гъам-кедер	переживание	ka_berberova	ka_berberova:гъам-кедер	train
+адсыз-эсапсыз	неисчислимый	ka_berberova	ka_berberova:адсыз-эсапсыз	train
+гъач-кедер	переживание	ka_berberova	ka_berberova:гъач-кедер	train
+сес-солукъ	звук	ka_berberova	ka_berberova:сес-солукъ	train
+топ-тюфек	вооружение	ka_berberova	ka_berberova:топ-тюфек	train
+хор-факъыр	страдающий	ka_berberova	ka_berberova:хор-факъыр	train
+шан-шурет	слава	ka_berberova	ka_berberova:шан-шурет	train
+ар-намуслы	совестливый	ka_berberova	ka_berberova:ар-намуслы	train
+арбий-ватанперверлик	военно-патриотический	ka_berberova	ka_berberova:арбий-ватанперверлик	train
+ер-берекет	урожай	ka_berberova	ka_berberova:ер-берекет	train
+ири-мучели	здоровенный	ka_berberova	ka_berberova:ири-мучели	train
+ич-багъыр	внутренний	ka_berberova	ka_berberova:ич-багъыр	train
+ал-хатыр	состояние	ka_berberova	ka_berberova:ал-хатыр	train
+унер-техника	профессионально-технический	ka_berberova	ka_berberova:унер-техника	train
+гизли-япалакъ	тайно	ka_berberova	ka_berberova:гизли-япалакъ	train
+джан-юрек	сердечно	ka_berberova	ka_berberova:джан-юрек	train
+сой-акъраба	родственник	ka_berberova	ka_berberova:сой-акъраба	train
+сайгъылы-итибарлы	уважаемый	ka_berberova	ka_berberova:сайгъылы-итибарлы	train
+байырлы-чукъурлы	ухабистый	ka_berberova	ka_berberova:байырлы-чукъурлы	train
+беяз-къырмызы	бело-красный	ka_berberova	ka_berberova:беяз-къырмызы	train
+гъам-кедер	переживаний	ka_berberova	ka_berberova:гъам-кедер	train
+джин-шейтан	нечистая сила	ka_berberova	ka_berberova:джин-шейтан	train
+матюв-сумалакъ	глупый	ka_berberova	ka_berberova:матюв-сумалакъ	train
+маддий-техникий	материально-технический	ka_berberova	ka_berberova:маддий-техникий	train
+къарлы-боранлы	снежный	ka_berberova	ka_berberova:къарлы-боранлы	train
+къая-дагъ	горы	ka_berberova	ka_berberova:къая-дагъ	train
+къыз-бала	девушка	ka_berberova	ka_berberova:къыз-бала	train
+там-догъру	правильный	ka_berberova	ka_berberova:там-догъру	train
+татлы-муаббет	счастливо	ka_berberova	ka_berberova:татлы-муаббет	train
+тоз-думан	буря	ka_berberova	ka_berberova:тоз-думан	train
+той-дюгюн	свадьба	ka_berberova	ka_berberova:той-дюгюн	train
+тынч-муаббет	спокойный	ka_berberova	ka_berberova:тынч-муаббет	train
+тул-бекяр	овдовевший	ka_berberova	ka_berberova:тул-бекяр	train
+токыпамай-тынмай	неустанно	ka_berberova	ka_berberova:токыпамай-тынмай	train
+сарарып-солып	увядая	ka_berberova	ka_berberova:сарарып-солып	train
+мавымсы-ешиль	голубовато-зеленый	ka_berberova	ka_berberova:мавымсы-ешиль	train
+чаналан-ёрул	переутомись	ka_berberova	ka_berberova:чаналан-ёрул	train
+аят-мемат	э	ka_berberova	ka_berberova:аят-мемат	train
+уджу-къыйыры	концы	ka_berberova	ka_berberova:уджу-къыйыры	train
+тувгъан-урув	родственники	ka_berberova	ka_berberova:тувгъан-урув	train
+баба-эвлят	отцы и дети	ka_berberova	ka_berberova:баба-эвлят	train
+низам-интизам	дисциплина	ka_berberova	ka_berberova:низам-интизам	train
+гъарез-ачув	злоба	ka_berberova	ka_berberova:гъарез-ачув	train
+къавгъа-дава	ссоры	ka_berberova	ka_berberova:къавгъа-дава	train
+ботен-ифтира	наговор	ka_berberova	ka_berberova:ботен-ифтира	train
+бугунъ-ярын	всегда	ka_berberova	ka_berberova:бугунъ-ярын	train
+дерели-тёпели	холмистые	ka_berberova	ka_berberova:дерели-тёпели	train
+гизли-пуслы	тайный	ka_berberova	ka_berberova:гизли-пуслы	train
+бакъа-коре	наблюдает	ka_berberova	ka_berberova:бакъа-коре	train
+байыр-къыр	горы	ka_berberova	ka_berberova:байыр-къыр	train
+тертип-низам	дисциплина	ka_berberova	ka_berberova:тертип-низам	train
+фикри-зикри	мысли	ka_berberova	ka_berberova:фикри-зикри	train
+къавгъа-дава	спор	ka_berberova	ka_berberova:къавгъа-дава	train
+айын-оюн	проделка	ka_berberova	ka_berberova:айын-оюн	train
+аман-эсен	здоровый	ka_berberova	ka_berberova:аман-эсен	train
+ялварув-ялкъарув	уговоры	ka_berberova	ka_berberova:ялварув-ялкъарув	train
+узуи-узакъ	далёкий	ka_berberova	ka_berberova:узуи-узакъ	train
+орум-йыгъым	жатва	ka_berberova	ka_berberova:орум-йыгъым	train
+ишчи-яшлар	молодёжь	ka_berberova	ka_berberova:ишчи-яшлар	train
+эвель-эзель	издревле	ka_berberova	ka_berberova:эвель-эзель	train
+эрте-ярыкъ	рассвет	ka_berberova	ka_berberova:эрте-ярыкъ	train
+севе-сая	уважает	ka_berberova	ka_berberova:севе-сая	train
+къары-къоджа	супруги	ka_berberova	ka_berberova:къары-къоджа	train
+боялав-зийнетлев	наряд	ka_berberova	ka_berberova:боялав-зийнетлев	train
+дёрт-беш	несколько	ka_berberova	ka_berberova:дёрт-беш	train
+метий-вагон	цистерна	ka_berberova	ka_berberova:метий-вагон	train
+неджип-мертлик	отвага	ka_berberova	ka_berberova:неджип-мертлик	train
+зевкъ-сефа	развлечение	ka_berberova	ka_berberova:зевкъ-сефа	train
+яшлар-къызлар	молодёжь	ka_berberova	ka_berberova:яшлар-къызлар	train
+дагъ-таш	горы и камни	ka_berberova	ka_berberova:дагъ-таш	train
+аст-усть	весь	ka_berberova	ka_berberova:аст-усть	train
+къанун-къаиде	закон	ka_berberova	ka_berberova:къанун-къаиде	train
+ичи-багъры	внутренности	ka_berberova	ka_berberova:ичи-багъры	train
+гуль-чечек	цвет	ka_berberova	ka_berberova:гуль-чечек	train
+кирли-писли	грязный	ka_berberova	ka_berberova:кирли-писли	train
+алым-сатым	торговля	ka_berberova	ka_berberova:алым-сатым	train
+азатлыкъ-сербестлик	свободный	ka_berberova	ka_berberova:азатлыкъ-сербестлик	train
+орум-йыгъым	уборка урожая	ka_berberova	ka_berberova:орум-йыгъым	train
+окъумагъа-язмагъа	образование	ka_berberova	ka_berberova:окъумагъа-язмагъа	train
+эр-къадын	супруги	ka_berberova	ka_berberova:эр-къадын	train
+къыз-огълан	дети	ka_berberova	ka_berberova:къыз-огълан	train
+ястыкъ-ёргъан	постель	ka_berberova	ka_berberova:ястыкъ-ёргъан	train
+от-олен	растения	ka_berberova	ka_berberova:от-олен	train
+эв-баркъ	имущество	ka_berberova	ka_berberova:эв-баркъ	train
+сой-сол	родственники	ka_berberova	ka_berberova:сой-сол	train
+гизли-япалакъ	скрытый	ka_berberova	ka_berberova:гизли-япалакъ	train
+къынгъыр-къыйыш	кривые	ka_berberova	ka_berberova:къынгъыр-къыйыш	train
+мавы-ешиль	сине-зеленый	ka_berberova	ka_berberova:мавы-ешиль	train
+тул-бекяр	холостой	ka_berberova	ka_berberova:тул-бекяр	train
+тынч-муаббет	счастливый	ka_berberova	ka_berberova:тынч-муаббет	train
+беш-он	немного	ka_berberova	ka_berberova:беш-он	train
+отуз-къыркъ	немного	ka_berberova	ka_berberova:отуз-къыркъ	train
+аз-бучукъ	много	ka_berberova	ka_berberova:аз-бучукъ	train
+тюшюн-ташын	обдумывай	ka_berberova	ka_berberova:тюшюн-ташын	train
+сев-сай	уважай	ka_berberova	ka_berberova:сев-сай	train
+аша-ич	ешь	ka_berberova	ka_berberova:аша-ич	train
+чапалан-ёрул	томись	ka_berberova	ka_berberova:чапалан-ёрул	train
+уфлен-къурутып	засушив	ka_berberova	ka_berberova:уфлен-къурутып	train
+учурып-айдаштырып	разгоняя	ka_berberova	ka_berberova:учурып-айдаштырып	train
+опип-талып	устав	ka_berberova	ka_berberova:опип-талып	train
+оплап-зорлап	заставив	ka_berberova	ka_berberova:оплап-зорлап	train
+танымагъан-бильмеген	незнакомый	ka_berberova	ka_berberova:танымагъан-бильмеген	train
+оськен-етишкен	выросший	ka_berberova	ka_berberova:оськен-етишкен	train
+ярмакъ-парламакъ	раздробить	ka_berberova	ka_berberova:ярмакъ-парламакъ	train
+окъумакъ-язмакъ	учёба	ka_berberova	ka_berberova:окъумакъ-язмакъ	train
+ашав-ичюв	пища	ka_berberova	ka_berberova:ашав-ичюв	train
+къайтув-ерлеииов	устройство	ka_berberova	ka_berberova:къайтув-ерлеииов	train
+окъумакъ-язмакъ	учиться	ka_berberova	ka_berberova:окъумакъ-язмакъ	train
+эвелъ-эзельден	издревле	ka_berberova	ka_berberova:эвелъ-эзельден	train
+ал-азырда	в это время	ka_berberova	ka_berberova:ал-азырда	train
+бугунъ-ярын	скоро	ka_berberova	ka_berberova:бугунъ-ярын	train
+тапкъаны-тападжагъы	всё нажитое	ka_berberova	ka_berberova:тапкъаны-тападжагъы	train
+терлеген-пишкен	утомленный выделены аффиксы	ka_berberova	ka_berberova:терлеген-пишкен	train
+окъув-язув	грамотность	ka_berberova	ka_berberova:окъув-язув	train
+къайтув-ерлешюв	устройство	ka_berberova	ka_berberova:къайтув-ерлешюв	train
+гиан-шурет	слава	ka_berberova	ka_berberova:гиан-шурет	train
+устю-башы	одежда	ka_berberova	ka_berberova:устю-башы	train
+сув-тер	пот	ka_berberova	ka_berberova:сув-тер	train
+тоз-думан	пыль	ka_berberova	ka_berberova:тоз-думан	train
+реик-боя	цвет	ka_berberova	ka_berberova:реик-боя	train
+севе-сая	любит	ka_berberova	ka_berberova:севе-сая	train
+анда-мында	кругом	ka_berberova	ka_berberova:анда-мында	train
+къулум	мой раб	ka_berberova	ka_berberova:къулум	train
+вакъты-саати	время	ka_berberova	ka_berberova:вакъты-саати	train
+ана-мына	скоро	ka_berberova	ka_berberova:ана-мына	train
+эвель-ахыр	наконец	ka_berberova	ka_berberova:эвель-ахыр	train
+ал-азырда	в данный момент	ka_berberova	ka_berberova:ал-азырда	train
+чевре-этраф	вокруг	ka_berberova	ka_berberova:чевре-этраф	train
+уджу-буджагъы	край	ka_berberova	ka_berberova:уджу-буджагъы	train
+узакъ-якъындан	издалека	ka_berberova	ka_berberova:узакъ-якъындан	train
+сой-эвлят	родственник	ka_berberova	ka_berberova:сой-эвлят	train
+алте-къардаш	сестры	ka_berberova	ka_berberova:алте-къардаш	train
+акъай-апай	супруги	ka_berberova	ka_berberova:акъай-апай	train
+келин-келиндеш	снохи	ka_berberova	ka_berberova:келин-келиндеш	train
+той-джыйып	свадьба	ka_berberova	ka_berberova:той-джыйып	train
+джавун	дождь	ka_berberova	ka_berberova:джавун	train
+иеджип-мертлик	благородство	ka_berberova	ka_berberova:иеджип-мертлик	train
+фелян-фистан	некто	ka_berberova	ka_berberova:фелян-фистан	train
+тюсюнъ-туменинъ	вид	ka_berberova	ka_berberova:тюсюнъ-туменинъ	train
+акъ-укъукъ	законодательство	ka_berberova	ka_berberova:акъ-укъукъ	train
+аят-мемат	жизнь	ka_berberova	ka_berberova:аят-мемат	train
+кой-шеэр	города и сёла	ka_berberova	ka_berberova:кой-шеэр	train
+ана-огъул	мать и сын	ka_berberova	ka_berberova:ана-огъул	train
+мап-мульк	имущество	ka_berberova	ka_berberova:мап-мульк	train
+мал-мелял	существо	ka_berberova	ka_berberova:мал-мелял	train
+ренк-боя	цвет	ka_berberova	ka_berberova:ренк-боя	train
+чаре-тедбир	меры	ka_berberova	ka_berberova:чаре-тедбир	train
+гиек-шубе	сомненье	ka_berberova	ka_berberova:гиек-шубе	train
+ал-хатыр	состояние здоровья	ka_berberova	ka_berberova:ал-хатыр	train
+тоз-думан	смерч	ka_berberova	ka_berberova:тоз-думан	train
+таш-топракъ	земля	ka_berberova	ka_berberova:таш-топракъ	train
+арыкъ-заур	канава	ka_berberova	ka_berberova:арыкъ-заур	train
+гулъ-чечеклер	цветы	ka_berberova	ka_berberova:гулъ-чечеклер	train
+давул-зурна	музыкальные инструменты	ka_berberova	ka_berberova:давул-зурна	train
+лям-мим	ни слова	ka_berberova	ka_berberova:лям-мим	train
+тюс-чырай	вид	ka_berberova	ka_berberova:тюс-чырай	train
+ячан-янълыш	ложь	ka_berberova	ka_berberova:ячан-янълыш	train
+адам-зат	народ	ka_berberova	ka_berberova:адам-зат	train
+мумин-мусульманлар	мусульмане	ka_berberova	ka_berberova:мумин-мусульманлар	train
+къагъы-кедер	печаль	ka_berberova	ka_berberova:къагъы-кедер	train
+тезек-къорай	кизяк	ka_berberova	ka_berberova:тезек-къорай	train
+эким-эмшире	медперсонал	ka_berberova	ka_berberova:эким-эмшире	train
+къурум-куе	копоть и сажа	ka_berberova	ka_berberova:къурум-куе	train
+кир-кифас	грязи	ka_berberova	ka_berberova:кир-кифас	train
+баш-аякъ	всем туловищем	ka_berberova	ka_berberova:баш-аякъ	train
+ошек-фесат	сплетни	ka_berberova	ka_berberova:ошек-фесат	train
+балам-чагъам	дети	ka_berberova	ka_berberova:балам-чагъам	train
+джаным-козюм	дорого	ka_berberova	ka_berberova:джаным-козюм	train
+теним-беденим	тело	ka_berberova	ka_berberova:теним-беденим	train
+башым-сачым	волосы	ka_berberova	ka_berberova:башым-сачым	train
+ичим-багърым	душа	ka_berberova	ka_berberova:ичим-багърым	train
+джанынъ-къурбанынъ	жертва	ka_berberova	ka_berberova:джанынъ-къурбанынъ	train
+алы-меджалы	мощи	ka_berberova	ka_berberova:алы-меджалы	train
+ады-эсабы	счёта	ka_berberova	ka_berberova:ады-эсабы	train
+уджу-къыйыры	предел	ka_berberova	ka_berberova:уджу-къыйыры	train
+тюслери-чырайлары	вид	ka_berberova	ka_berberova:тюслери-чырайлары	train
+эли-аягъы	руки и ноги	ka_berberova	ka_berberova:эли-аягъы	train
+огъул-келин	молодые	ka_berberova	ka_berberova:огъул-келин	train
+къан-океси	гнев	ka_berberova	ka_berberova:къан-океси	train
+ады-ёлу	прозвище	ka_berberova	ka_berberova:ады-ёлу	train
+оту-оджагъы	очаг	ka_berberova	ka_berberova:оту-оджагъы	train
+успио-башы	верх	ka_berberova	ka_berberova:успио-башы	train
+эртеси-кечи	опоздание	ka_berberova	ka_berberova:эртеси-кечи	train
+дагълар-ташлар	горы	ka_berberova	ka_berberova:дагълар-ташлар	train
+темиз-паклик	чистота	ka_berberova	ka_berberova:темиз-паклик	train
+о-бу	чепуха	ka_berberova	ka_berberova:о-бу	train
+джеми-джемаат	общество	ka_berberova	ka_berberova:джеми-джемаат	train
+урдым-дуймаз	беспечный	ka_berberova	ka_berberova:урдым-дуймаз	train
+таныш-билиш	знакомый	ka_berberova	ka_berberova:таныш-билиш	train
+юрюш-туруш	поведение	ka_berberova	ka_berberova:юрюш-туруш	train
+окъумакъ-язмакъ	учение	ka_berberova	ka_berberova:окъумакъ-язмакъ	train
+окъув-язув	обучение	ka_berberova	ka_berberova:окъув-язув	train
+ярмакъ-парламакъ	разгром	ka_berberova	ka_berberova:ярмакъ-парламакъ	train
+ашав-ичюв	провизия	ka_berberova	ka_berberova:ашав-ичюв	train
+тапкъан-туткъан	заработок	ka_berberova	ka_berberova:тапкъан-туткъан	train
+джаяв-джалпы	прогулка	ka_berberova	ka_berberova:джаяв-джалпы	train
+шатырды-гудюрди	грохот	ka_berberova	ka_berberova:шатырды-гудюрди	train
+шамата-патырды	шум	ka_berberova	ka_berberova:шамата-патырды	train
+бар-ёкъ	вещь	ka_berberova	ka_berberova:бар-ёкъ	train
+зий-чув	переполох	ka_berberova	ka_berberova:зий-чув	train
+акъ-сары	седой	ka_berberova	ka_berberova:акъ-сары	train
+беяз-къырмызы	светло-красный	ka_berberova	ka_berberova:беяз-къырмызы	train
+терс-мезеп	безнравственный	ka_berberova	ka_berberova:терс-мезеп	train
+ач-чыплакъ	голодный	ka_berberova	ka_berberova:ач-чыплакъ	train
+факъыр-фукъаре	бедный	ka_berberova	ka_berberova:факъыр-фукъаре	train
+узун-узакъ	долгий	ka_berberova	ka_berberova:узун-узакъ	train
+мавы-ешиль	бирюзовый	ka_berberova	ka_berberova:мавы-ешиль	train
+токъ-эсмери	смуглый	ka_berberova	ka_berberova:токъ-эсмери	train
+келирли-кетерли	нервный	ka_berberova	ka_berberova:келирли-кетерли	train
+эндекли-тёпели	неровный	ka_berberova	ka_berberova:эндекли-тёпели	train
+фикирли-тюшюнджели	мудрый	ka_berberova	ka_berberova:фикирли-тюшюнджели	train
+ташлы-чакъыллы	каменистый	ka_berberova	ka_berberova:ташлы-чакъыллы	train
+байырлы-чукъурлы	неровный	ka_berberova	ka_berberova:байырлы-чукъурлы	train
+къарлы-боранлы	снежные	ka_berberova	ka_berberova:къарлы-боранлы	train
+ырызлы-намуслы	добропорядочный	ka_berberova	ka_berberova:ырызлы-намуслы	train
+оюкълы-чукъурлы	неровный	ka_berberova	ka_berberova:оюкълы-чукъурлы	train
+юкъулы-явлы	дремотный	ka_berberova	ka_berberova:юкъулы-явлы	train
+эсли-башлы	пожилые	ka_berberova	ka_berberova:эсли-башлы	train
+баллы-шекерли	сладкий	ka_berberova	ka_berberova:баллы-шекерли	train
+аллы-гулли	разноцветный	ka_berberova	ka_berberova:аллы-гулли	train
+сарылы-ешилли	желтовато-зелёный	ka_berberova	ka_berberova:сарылы-ешилли	train
+тозлу-пастлы	замасленный	ka_berberova	ka_berberova:тозлу-пастлы	train
+ири-мучели	коренастый	ka_berberova	ka_berberova:ири-мучели	train
+таш-тамырлы	каменистый и заросший	ka_berberova	ka_berberova:таш-тамырлы	train
+ар-намуслы	честный	ka_berberova	ka_berberova:ар-намуслы	train
+зевкъ-сефалы	весёлый	ka_berberova	ka_berberova:зевкъ-сефалы	train
+адсыз-имзасыз	анонимный	ka_berberova	ka_berberova:адсыз-имзасыз	train
+адсыз-эсапсыз	бесчисленный	ka_berberova	ka_berberova:адсыз-эсапсыз	train
+сессиз-солукъсыз	беззвучный	ka_berberova	ka_berberova:сессиз-солукъсыз	train
+бакъкъан-девалагъан	лечивший	ka_berberova	ka_berberova:бакъкъан-девалагъан	train
+ур-патласын	губительный	ka_berberova	ka_berberova:ур-патласын	train
+орум-йыгъым	уборка	ka_berberova	ka_berberova:орум-йыгъым	train
+интернациональ-достлукъ	и	ka_berberova	ka_berberova:интернациональ-достлукъ	train
+виран-харабе	разруха	ka_berberova	ka_berberova:виран-харабе	train
+куль-виран	разрушенный	ka_berberova	ka_berberova:куль-виран	train
+джаным-козюм	дорогой	ka_berberova	ka_berberova:джаным-козюм	train
+келин-киев	новобрачные	ka_berberova	ka_berberova:келин-киев	train
+тул-бекяр	вдовый	ka_berberova	ka_berberova:тул-бекяр	train
+акъ-адалет	справедливый	ka_berberova	ka_berberova:акъ-адалет	train
+дал-фидан	росток и ветка	ka_berberova	ka_berberova:дал-фидан	train
+дельме-тешик	дырка	ka_berberova	ka_berberova:дельме-тешик	train
+бирер-экишер	по несколько	ka_berberova	ka_berberova:бирер-экишер	train
+а бинъ-бир	парное числительное	ka_berberova	ka_berberova:а бинъ-бир	train
+къызара-бозара	краснеет	ka_berberova	ka_berberova:къызара-бозара	train
+ача-куле	распускается	ka_berberova	ka_berberova:ача-куле	train
+ашай-ичелер	питаются	ka_berberova	ka_berberova:ашай-ичелер	train
+севе-саялар	любят	ka_berberova	ka_berberova:севе-саялар	train
+аллангъан-баллангъан	созрел	ka_berberova	ka_berberova:аллангъан-баллангъан	train
+аллангъан-гулленген	порозовел	ka_berberova	ka_berberova:аллангъан-гулленген	train
+азгъан-тозгъан	похудела	ka_berberova	ka_berberova:азгъан-тозгъан	train
+кийинген-къушангъан	нарядился	ka_berberova	ka_berberova:кийинген-къушангъан	train
+окъугъан-эшиткен	разузнал	ka_berberova	ka_berberova:окъугъан-эшиткен	train
+пишкен-тюшкен	созрел	ka_berberova	ka_berberova:пишкен-тюшкен	train
+якъкъан-йыкъкъанлар	уничтожили	ka_berberova	ka_berberova:якъкъан-йыкъкъанлар	train
+осьтти-буюди	вырос	ka_berberova	ka_berberova:осьтти-буюди	train
+янды-йыкъылды	горевал	ka_berberova	ka_berberova:янды-йыкъылды	train
+долансам-айлансам	пройдись	ka_berberova	ka_berberova:долансам-айлансам	train
+якъар-йыкъар	разрушит	ka_berberova	ka_berberova:якъар-йыкъар	train
+козь-къулакъ ол	приглядывай	ka_berberova	ka_berberova:козь-къулакъ ол	train
+нарча-кесек эт	разруби	ka_berberova	ka_berberova:нарча-кесек эт	train
+бал-шекердир	сладки	ka_berberova	ka_berberova:бал-шекердир	train
+боюн-борджумыздыр	долг	ka_berberova	ka_berberova:боюн-борджумыздыр	train
+шенъ-шерамет	веселы	ka_berberova	ka_berberova:шенъ-шерамет	train
+сагъ-селямет	здоровы	ka_berberova	ka_berberova:сагъ-селямет	train
+айдын-ачыкъ	ясно	ka_berberova	ka_berberova:айдын-ачыкъ	train
+къынгъыр-къыйыш	кривой	ka_berberova	ka_berberova:къынгъыр-къыйыш	train
+эвель-эзельден	издревле	ka_berberova	ka_berberova:эвель-эзельден	train
+бугунь-ярын	скоро	ka_berberova	ka_berberova:бугунь-ярын	train
+яз-къыш	всегда	ka_berberova	ka_berberova:яз-къыш	train
+зор-зыкъы	еле-еле	ka_berberova	ka_berberova:зор-зыкъы	train
+уйле-акъшам	с полуд	ka_berberova	ka_berberova:уйле-акъшам	train
+ал-азырда	сейчас	ka_berberova	ka_berberova:ал-азырда	train
+дере-дагъда	в овраге	ka_berberova	ka_berberova:дере-дагъда	train
+къыбла-сырткъа	на юг и север	ka_berberova	ka_berberova:къыбла-сырткъа	train
+чевре-этрафта	вокруг	ka_berberova	ka_berberova:чевре-этрафта	train
+чевре-четинде	вокруг	ka_berberova	ka_berberova:чевре-четинде	train
+чевре-четтен	отовсюду	ka_berberova	ka_berberova:чевре-четтен	train
+оргъа-къыргъа	по горам	ka_berberova	ka_berberova:оргъа-къыргъа	train
+айда-йылда	редко	ka_berberova	ka_berberova:айда-йылда	train
+дагъда-чёльде	в степи и в горах	ka_berberova	ka_berberova:дагъда-чёльде	train
+ерде-кокте	нигде	ka_berberova	ka_berberova:ерде-кокте	train
+джан-гонъюльден	душевно	ka_berberova	ka_berberova:джан-гонъюльден	train
+джан-юректен	душевно	ka_berberova	ka_berberova:джан-юректен	train
+айрет-назарнен	удивленно	ka_berberova	ka_berberova:айрет-назарнен	train
+зор-белянен	с трудом	ka_berberova	ka_berberova:зор-белянен	train
+зар-зорнен	с трудом	ka_berberova	ka_berberova:зар-зорнен	train
+кейф-сефанен	удовлетворенно	ka_berberova	ka_berberova:кейф-сефанен	train
+раат-тынч	спокойно	ka_berberova	ka_berberova:раат-тынч	train
+сагъ-селямет	невредим	ka_berberova	ka_berberova:сагъ-селямет	train
+ачыкъ-ашкяр	открыто	ka_berberova	ka_berberova:ачыкъ-ашкяр	train
+муаббет-татув	дружно	ka_berberova	ka_berberova:муаббет-татув	train
+боштан-къуру	неспроста	ka_berberova	ka_berberova:боштан-къуру	train
+ерли-еринде	на месте	ka_berberova	ka_berberova:ерли-еринде	train
+дост-муаббет	дружно	ka_berberova	ka_berberova:дост-муаббет	train
+нам-нишансыз	без вести	ka_berberova	ka_berberova:нам-нишансыз	train
+сес-солукъсыз	беззвучно	ka_berberova	ka_berberova:сес-солукъсыз	train
+агисыз-авасыз	впроголодь	ka_berberova	ka_berberova:агисыз-авасыз	train
+ондан-бундан	и так и сяк	ka_berberova	ka_berberova:ондан-бундан	train
+абына-сюрюне	кое-как	ka_berberova	ka_berberova:абына-сюрюне	train
+акъызмай-тамызмай	быстро	ka_berberova	ka_berberova:акъызмай-тамызмай	train
+ёрулмай-талмай	без устали	ka_berberova	ka_berberova:ёрулмай-талмай	train
+ур-патласын	громко	ka_berberova	ka_berberova:ур-патласын	train
+бузлап-къатып	застыв	ka_berberova	ka_berberova:бузлап-къатып	train
+гизленип-сакъланып	прячась	ka_berberova	ka_berberova:гизленип-сакъланып	train
+керип-чертип	отметив	ka_berberova	ka_berberova:керип-чертип	train
+кулип-къакъылдап	смеясь	ka_berberova	ka_berberova:кулип-къакъылдап	train
+къуруп-къатып	застыв	ka_berberova	ka_berberova:къуруп-къатып	train
+сакъынып-сакълпнып	скрытно	ka_berberova	ka_berberova:сакъынып-сакълпнып	train
+сарарып-солып	исчахнув	ka_berberova	ka_berberova:сарарып-солып	train
+севип-сайып	любя	ka_berberova	ka_berberova:севип-сайып	train
+сорамадан-сокъмадан	резко	ka_berberova	ka_berberova:сорамадан-сокъмадан	train
+толып-ташын	наполнившись	ka_berberova	ka_berberova:толып-ташын	train
+язып-сызып	графически	ka_berberova	ka_berberova:язып-сызып	train
+эрте-ярыкъ	заранее	ka_berberova	ka_berberova:эрте-ярыкъ	train
+шатыр-гудюр	громыхая	ka_berberova	ka_berberova:шатыр-гудюр	train
+шатыр-гудюр	быстро	ka_berberova	ka_berberova:шатыр-гудюр	train
+авам халкъ	простонародье, простой люд	ka_glosses	ka_glosses:авам халкъ	train
+аварий	последователь, апостол	ka_glosses	ka_glosses:аварий	train
+адалетли	равенство	ka_glosses	ka_glosses:адалетли	train
+азаде	азамет	ka_glosses	ka_glosses:азаде	train
+азрет-и осман	племянник	ka_glosses	ka_glosses:азрет-и осман	train
+азрет-и эбу бекир	с.а.в	ka_glosses	ka_glosses:азрет-и эбу бекир	train
+аким	владыка	ka_glosses	ka_glosses:аким	train
+акиф	право	ka_glosses	ka_glosses:акиф	train
+аладжа хасталыгъы	проказа	ka_glosses	ka_glosses:аладжа хасталыгъы	train
+алельхусус	в особенности, особенно	ka_glosses	ka_glosses:алельхусус	train
+ана рахими	эмбрион	ka_glosses	ka_glosses:ана рахими	train
+анбер	амбра	ka_glosses	ka_glosses:анбер	train
+арам	запретное, поганое	ka_glosses	ka_glosses:арам	train
+арефе куни	лунный	ka_glosses	ka_glosses:арефе куни	train
+асаба	наследник	ka_glosses	ka_glosses:асаба	train
+асыл	благородный	ka_glosses	ka_glosses:асыл	train
+асыр	столетие, век	ka_glosses	ka_glosses:асыр	train
+ахырзаман	с.а.в	ka_glosses	ka_glosses:ахырзаман	train
+бакъий	вечный	ka_glosses	ka_glosses:бакъий	train
+ваде	обещать	ka_glosses	ka_glosses:ваде	train
+васиет	завещание, устное	ka_glosses	ka_glosses:васиет	train
+васиетнаме	завещание, письменное, официальное	ka_glosses	ka_glosses:васиетнаме	train
+вахдет	единственность, уникальность	ka_glosses	ka_glosses:вахдет	train
+вахий	ваххабизм	ka_glosses	ka_glosses:вахий	train
+векялет	полномочие, уполномочить	ka_glosses	ka_glosses:векялет	train
+давет	приглашать	ka_glosses	ka_glosses:давет	train
+даветнаме	приглашение	ka_glosses	ka_glosses:даветнаме	train
+дахи	также, даже	ka_glosses	ka_glosses:дахи	train
+дахиль	причастность	ka_glosses	ka_glosses:дахиль	train
+девлетли	святой	ka_glosses	ka_glosses:девлетли	train
+делиль	проводники	ka_glosses	ka_glosses:делиль	train
+делялет	факт, подтверждение	ka_glosses	ka_glosses:делялет	train
+динсизлик	атеизм	ka_glosses	ka_glosses:динсизлик	train
+дюнья	мир, вселенная	ka_glosses	ka_glosses:дюнья	train
+задекян	аристократ	ka_glosses	ka_glosses:задекян	train
+зорбаджы	тиран, деспот, насильник	ka_glosses	ka_glosses:зорбаджы	train
+зуур этмек	возникнуть, появиться	ka_glosses	ka_glosses:зуур этмек	train
+зюмрют	изумруд	ka_glosses	ka_glosses:зюмрют	train
+ибадет этмек	шайтан	ka_glosses	ka_glosses:ибадет этмек	train
+икърар	признаться	ka_glosses	ka_glosses:икърар	train
+имтияз	преимущество, привилегия	ka_glosses	ka_glosses:имтияз	train
+интикъам	возмездие, месть	ka_glosses	ka_glosses:интикъам	train
+исевийлик	причал, порт	ka_glosses	ka_glosses:исевийлик	train
+ислям	с.а.в	ka_glosses	ka_glosses:ислям	train
+исляхат	реформа	ka_glosses	ka_glosses:исляхат	train
+исраф этмек	расточительность	ka_glosses	ka_glosses:исраф этмек	train
+истидат	способность, талант	ka_glosses	ka_glosses:истидат	train
+истиля	оккупация	ka_glosses	ka_glosses:истиля	train
+итираф этмек	признаться	ka_glosses	ka_glosses:итираф этмек	train
+иджрет	с.а.в	ka_glosses	ka_glosses:иджрет	train
+кеанет	предсказание, предвидение	ka_glosses	ka_glosses:кеанет	train
+керем	великодушие, благородство	ka_glosses	ka_glosses:керем	train
+кефалет	поручительство	ka_glosses	ka_glosses:кефалет	train
+кеффарет	искупление греха	ka_glosses	ka_glosses:кеффарет	train
+кефиль	гарант, поручитель	ka_glosses	ka_glosses:кефиль	train
+кефинлик	предсказание	ka_glosses	ka_glosses:кефинлик	train
+кошк	вилла, дворец	ka_glosses	ka_glosses:кошк	train
+къабар	взятка	ka_glosses	ka_glosses:къабар	train
+къады	судья	ka_glosses	ka_glosses:къады	train
+къамерий	лунный месяц	ka_glosses	ka_glosses:къамерий	train
+къамерий такъвим	луна	ka_glosses	ka_glosses:къамерий такъвим	train
+къур’а	жереб	ka_glosses	ka_glosses:къур’а	train
+къылавуз	проводник, гид	ka_glosses	ka_glosses:къылавуз	train
+къысса	рассказ, сказание	ka_glosses	ka_glosses:къысса	train
+лютф	милость, доброта	ka_glosses	ka_glosses:лютф	train
+мабут	бог, божество, идол	ka_glosses	ka_glosses:мабут	train
+маиль олмакъ	симпатизировать	ka_glosses	ka_glosses:маиль олмакъ	train
+маишет	местопребывания	ka_glosses	ka_glosses:маишет	train
+маневиет	моральное состояние, присутствие духа	ka_glosses	ka_glosses:маневиет	train
+махкюм	осужденный	ka_glosses	ka_glosses:махкюм	train
+мевхум	фантазия	ka_glosses	ka_glosses:мевхум	train
+мен этмек	запретить, отвергнуть, не допустить	ka_glosses	ka_glosses:мен этмек	train
+менфаат	заинтересованность	ka_glosses	ka_glosses:менфаат	train
+меслекдеш	коллега, сослуживец	ka_glosses	ka_glosses:меслекдеш	train
+месджид-и харам	колонны	ka_glosses	ka_glosses:месджид-и харам	train
+меджусий	язычник	ka_glosses	ka_glosses:меджусий	train
+милядий йыл эсабы	летоисчисление	ka_glosses	ka_glosses:милядий йыл эсабы	train
+миннет этмек	просить милости	ka_glosses	ka_glosses:миннет этмек	train
+миннетдар	благодарный, признательный	ka_glosses	ka_glosses:миннетдар	train
+миннетдар олмакъ	быть благодарным, признательным	ka_glosses	ka_glosses:миннетдар олмакъ	train
+мирадж геджеси	с.а.в	ka_glosses	ka_glosses:мирадж геджеси	train
+мисали	пример, например	ka_glosses	ka_glosses:мисали	train
+мисвакъ	подобие	ka_glosses	ka_glosses:мисвакъ	train
+мувакъкъат	временно	ka_glosses	ka_glosses:мувакъкъат	train
+мукъавеле	соглашение, договор	ka_glosses	ka_glosses:мукъавеле	train
+мукъаесе	сопоставление	ka_glosses	ka_glosses:мукъаесе	train
+мунакъаша	прения, дискуссия, полемика, спор	ka_glosses	ka_glosses:мунакъаша	train
+мурдар	грязный, нечистый, поганый, подлый	ka_glosses	ka_glosses:мурдар	train
+муреттип	наборщик	ka_glosses	ka_glosses:муреттип	train
+муршид	наставник	ka_glosses	ka_glosses:муршид	train
+мусаллат	надоедливый, докучливый	ka_glosses	ka_glosses:мусаллат	train
+мусульман такъвими	луна	ka_glosses	ka_glosses:мусульман такъвими	train
+мутефеккир	мыслитель	ka_glosses	ka_glosses:мутефеккир	train
+муфтият	с.а.в	ka_glosses	ka_glosses:муфтият	train
+мухлет	отсрочка, срок	ka_glosses	ka_glosses:мухлет	train
+мухтасар	сокращенный, краткий, сжатый, лаконичный	ka_glosses	ka_glosses:мухтасар	train
+муштереклик	с.а.в	ka_glosses	ka_glosses:муштереклик	train
+муэссисе	учреждение, организация	ka_glosses	ka_glosses:муэссисе	train
+назарлыкъ	назар	ka_glosses	ka_glosses:назарлыкъ	train
+несеп	происхождение, род	ka_glosses	ka_glosses:несеп	train
+несне	вещь, предмет	ka_glosses	ka_glosses:несне	train
+нифакъ	двуличие; раздор, распря	ka_glosses	ka_glosses:нифакъ	train
+нутфе	семя, сперма	ka_glosses	ka_glosses:нутфе	train
+олю ювмакъ	надеяться, уповать	ka_glosses	ka_glosses:олю ювмакъ	train
+омюр	с.а.в	ka_glosses	ka_glosses:омюр	train
+патрик	диний	ka_glosses	ka_glosses:патрик	train
+пери	писаная красавица	ka_glosses	ka_glosses:пери	train
+пут	идол, истукан	ka_glosses	ka_glosses:пут	train
+путперестлер	идолопоклонники	ka_glosses	ka_glosses:путперестлер	train
+ракъип	соперник, конкурент, противник	ka_glosses	ka_glosses:ракъип	train
+ред этмек	отказаться, отвергнуть	ka_glosses	ka_glosses:ред этмек	train
+резиллик	позор, срам; скандал	ka_glosses	ka_glosses:резиллик	train
+резиль	позор, стыд, постыдно	ka_glosses	ka_glosses:резиль	train
+резиль олмакъ	опозориться	ka_glosses	ka_glosses:резиль олмакъ	train
+реин	заклад, залог	ka_glosses	ka_glosses:реин	train
+ресуль	супруг, супруга	ka_glosses	ka_glosses:ресуль	train
+ривает	предание, легенда	ka_glosses	ka_glosses:ривает	train
+рутбе	чин, ранг	ka_glosses	ka_glosses:рутбе	train
+саба шерфинъиз хайыр олсын	форма приветствия	ka_glosses	ka_glosses:саба шерфинъиз хайыр олсын	train
+сув-селя	суфий	ka_glosses	ka_glosses:сув-селя	train
+таассуп	фанатизм	ka_glosses	ka_glosses:таассуп	train
+такъдир	судьба, рок	ka_glosses	ka_glosses:такъдир	train
+такъсим этмек	распределять	ka_glosses	ka_glosses:такъсим этмек	train
+тасаввуф	мистика, мистицизм	ka_glosses	ka_glosses:тасаввуф	train
+тахкъир этмек	унижать, оскорблять	ka_glosses	ka_glosses:тахкъир этмек	train
+тахмин	догадка, предположение	ka_glosses	ka_glosses:тахмин	train
+тахминен	примерно, приблизительно	ka_glosses	ka_glosses:тахминен	train
+тедбир	принимать меры	ka_glosses	ka_glosses:тедбир	train
+телькъин	наставление, поучение	ka_glosses	ka_glosses:телькъин	train
+темин этмек	обеспечить	ka_glosses	ka_glosses:темин этмек	train
+теминат	гарантия	ka_glosses	ka_glosses:теминат	train
+темсиль этмек	быть представителем, представлять	ka_glosses	ka_glosses:темсиль этмек	train
+теракъкъий	прогресс	ka_glosses	ka_glosses:теракъкъий	train
+теселли	утешение, успокоение	ka_glosses	ka_glosses:теселли	train
+теселли бермек	утешать, успокаивать	ka_glosses	ka_glosses:теселли бермек	train
+уджрет	вели	ka_glosses	ka_glosses:уджрет	train
+урьметли айлар	запретный, неприкосновенный, почитаемый	ka_glosses	ka_glosses:урьметли айлар	train
+федакяране	самоотверженно	ka_glosses	ka_glosses:федакяране	train
+хакъ этмек	создать	ka_glosses	ka_glosses:хакъ этмек	train
+харем	неприкосновенный	ka_glosses	ka_glosses:харем	train
+хатем	печать	ka_glosses	ka_glosses:хатем	train
+хач	символы	ka_glosses	ka_glosses:хач	train
+хашир-нешир	день воскресения из мёртвых	ka_glosses	ka_glosses:хашир-нешир	train
+хитапнаме	обращение, заявление	ka_glosses	ka_glosses:хитапнаме	train
+хиджрий йыл эсабы	адам	ka_glosses	ka_glosses:хиджрий йыл эсабы	train
+хума	феникс	ka_glosses	ka_glosses:хума	train
+хусусий	особый, специальный	ka_glosses	ka_glosses:хусусий	train
+хышым	гнев, ярость, негодование	ka_glosses	ka_glosses:хышым	train
+чапразлама	крест на крест	ka_glosses	ka_glosses:чапразлама	train
+джам	мечеть	ka_glosses	ka_glosses:джам	train
+джасус	шпион, лазутчик	ka_glosses	ka_glosses:джасус	train
+джемаатчылыкъ эсасында	на общественных началах	ka_glosses	ka_glosses:джемаатчылыкъ эсасында	train
+шериф	с.а.в	ka_glosses	ka_glosses:шериф	train
+шефаат косьтермек	ходатайство	ka_glosses	ka_glosses:шефаат косьтермек	train
+шехвет	чувственное желание, похоть	ka_glosses	ka_glosses:шехвет	train
+шиддетли	с.а.в	ka_glosses	ka_glosses:шиддетли	train
+эмевийлер	с.а.с	ka_glosses	ka_glosses:эмевийлер	train
+якъаламакъ	схватить, поймать	ka_glosses	ka_glosses:якъаламакъ	train
+абдулла рамиз паша	хранитель печати, личный секретарь	ka_glosses	ka_glosses:абдулла рамиз паша	train
+авут	ганн	ka_glosses	ka_glosses:авут	train
+адалий	мышечный	ka_glosses	ka_glosses:адалий	train
+адем	прародитель	ka_glosses	ka_glosses:адем	train
+азыкъ	провизия	ka_glosses	ka_glosses:азыкъ	train
+акъреп	стрелка часов	ka_glosses	ka_glosses:акъреп	train
+алай	стая	ka_glosses	ka_glosses:алай	train
+арамсуз	арфе	ka_glosses	ka_glosses:арамсуз	train
+арма	герб	ka_glosses	ka_glosses:арма	train
+асрий	асман	ka_glosses	ka_glosses:асрий	train
+аттар	галантерейщик	ka_glosses	ka_glosses:аттар	train
+ахыр	конюшня	ka_glosses	ka_glosses:ахыр	train
+бахриели	дискутировать	ka_glosses	ka_glosses:бахриели	train
+бедр	материя	ka_glosses	ka_glosses:бедр	train
+берчлер	рубцы	ka_glosses	ka_glosses:берчлер	train
+васиетнаме	завещательный акт	ka_glosses	ka_glosses:васиетнаме	train
+вахдет	уникальность	ka_glosses	ka_glosses:вахдет	train
+гечи	пучина	ka_glosses	ka_glosses:гечи	train
+гъаюр	бутон	ka_glosses	ka_glosses:гъаюр	train
+делялет	дима	ka_glosses	ka_glosses:делялет	train
+дем	думу	ka_glosses	ka_glosses:дем	train
+дергях	подоконник	ka_glosses	ka_glosses:дергях	train
+дуду-къуш	попугай	ka_glosses	ka_glosses:дуду-къуш	train
+етама	рысцой	ka_glosses	ka_glosses:етама	train
+икъдам	климат	ka_glosses	ka_glosses:икъдам	train
+ималатхане	завод, фабрика	ka_glosses	ka_glosses:ималатхане	train
+иникяс	рефлексия	ka_glosses	ka_glosses:иникяс	train
+искеле	причал	ka_glosses	ka_glosses:искеле	train
+къадир	духовный судья	ka_glosses	ka_glosses:къадир	train
+къуюмджы	ювелир	ka_glosses	ka_glosses:къуюмджы	train
+къысаякълы	мораль сей басни такова	ka_glosses	ka_glosses:къысаякълы	train
+медар	центр вращения	ka_glosses	ka_glosses:медар	train
+мейиль	рус.: - «наклон», «направление», «тенденция»	ka_glosses	ka_glosses:мейиль	train
+мелеке	навык	ka_glosses	ka_glosses:мелеке	train
+мельдже	убежище	ka_glosses	ka_glosses:мельдже	train
+метин	метни	ka_glosses	ka_glosses:метин	train
+мурабба	квадратных сажень	ka_glosses	ka_glosses:мурабба	train
+перваз	рама окна	ka_glosses	ka_glosses:перваз	train
+салят	уполномочить	ka_glosses	ka_glosses:салят	train
+селефнаме	устав	ka_glosses	ka_glosses:селефнаме	train
+сефир	посол	ka_glosses	ka_glosses:сефир	train
+сыххие	санитария	ka_glosses	ka_glosses:сыххие	train
+сюзек	туберкулёз	ka_glosses	ka_glosses:сюзек	train
+таслакъ	рифмоплет	ka_glosses	ka_glosses:таслакъ	train
+теменна	отдать честь	ka_glosses	ka_glosses:теменна	train
+теджемму	сосредоточение	ka_glosses	ka_glosses:теджемму	train
+тыфакъ	союз	ka_glosses	ka_glosses:тыфакъ	train
+хавъяр	осетровая икра	ka_glosses	ka_glosses:хавъяр	train
+хаин	менструальный период	ka_glosses	ka_glosses:хаин	train
+хакем	третейский судья	ka_glosses	ka_glosses:хакем	train
+харита	географическая карта	ka_glosses	ka_glosses:харита	train
+чагъаракъ	дымоход	ka_glosses	ka_glosses:чагъаракъ	train
+чифтлик	детдом	ka_glosses	ka_glosses:чифтлик	train
+джамбаз	канатоходец	ka_glosses	ka_glosses:джамбаз	train
+джаду	ведьма	ka_glosses	ka_glosses:джаду	train
+дженин	плацента	ka_glosses	ka_glosses:дженин	train
+шеджере	родословное дерево	ka_glosses	ka_glosses:шеджере	train
+эбабиль	ласточка	ka_glosses	ka_glosses:эбабиль	train
+экинджи	сеятель	ka_glosses	ka_glosses:экинджи	train
+эрзакъ	провиант	ka_glosses	ka_glosses:эрзакъ	train
+эсарет	санд	ka_glosses	ka_glosses:эсарет	train
+эфрат	фрэнк	ka_glosses	ka_glosses:эфрат	train
+яймаджы	лоточник	ka_glosses	ka_glosses:яймаджы	train
 азап	мука, страдание, мучение, пытка	kru2002	kru2002:азап	train
 айнысефа	календула, ноготки	kru2002	kru2002:айнысефа	train
 айна	зеркало	kru2002	kru2002:айна	train
@@ -165418,7 +166166,6 @@ kt	ru	source	group	split
 алекет	суматоха, содом	kru2002	kru2002:алекет	train
 алекетли	шумный, суматошный	kru2002	kru2002:алекетли	train
 алелем	наверно, кажется, вероятно	kru2002	kru2002:алелем	train
-алельхусус	в особенности, особенно	kru2002	kru2002:алельхусус	train
 алет, алат	инструмент, прибор, приспособление, снаряжение, орудие	kru2002	kru2002:алет, алат	train
 алий акъув юрту	высшее учебное заведение	kru2002	kru2002:алий акъув юрту	train
 алиль	убогий, увечный	kru2002	kru2002:алиль	train
@@ -165734,7 +166481,6 @@ kt	ru	source	group	split
 авада асылып къалмакъ	повиснуть в воздухе	kru2002	kru2002:авада асылып къалмакъ	train
 асылы	повешенный, висячий	kru2002	kru2002:асылы	train
 асылында	в сущности	kru2002	kru2002:асылында	train
-асыр	столетие, век	kru2002	kru2002:асыр	train
 асыры азыр	нынешний век	kru2002	kru2002:асыры азыр	train
 ат	лошадь, конь	kru2002	kru2002:ат	train
 ат йылдызы	белое пятно на лобной части головы лошади	kru2002	kru2002:ат йылдызы	train
@@ -168060,7 +168806,6 @@ kt	ru	source	group	split
 Кефе	Кафа, Феодосия	kru2002	kru2002:кефе	train
 кефели	житель Кафы, Феодосии	kru2002	kru2002:кефели	train
 кефиллик	поручительство, порука	kru2002	kru2002:кефиллик	train
-кефиль	гарант, поручитель	kru2002	kru2002:кефиль	train
 кефинге сарынмакъ	быть обернутым в саван	kru2002	kru2002:кефинге сарынмакъ	train
 кече	войлок, кошма	kru2002	kru2002:кече	train
 да; кеченлери	третьего дня	kru2002	kru2002:да; кеченлери	train
@@ -169936,7 +170681,6 @@ kt	ru	source	group	split
 къатмакъ макъ	затвердеть	d2007_kt_ru	d2007_kt_ru:къатмакъ макъ	train
 къатылмакъ	быть добавленным, домешанным	d2007_kt_ru	d2007_kt_ru:къатылмакъ	train
 суретте)	категорически, решительно, твердо	d2007_kt_ru	d2007_kt_ru:суретте)	train
-къатыр-къутур	с хрустом	d2007_kt_ru	d2007_kt_ru:къатыр-къутур	train
 къафадар	сторонник, приверженец, единомышленник, сообщник	d2007_kt_ru	d2007_kt_ru:къафадар	train
 къуш - и	клетка для птиц	d2007_kt_ru	d2007_kt_ru:къуш - и	train
 бир къачакъ жексинъ? кере	несколько раз	d2007_kt_ru	d2007_kt_ru:бир къачакъ жексинъ? кере	train
@@ -170188,6 +170932,10 @@ kt	ru	source	group	split
 мешур алим	знаменитый учёный	d2007_kt_ru	d2007_kt_ru:мешур алим	train
 мешурлыкъ	знаменитость, известность	d2007_kt_ru	d2007_kt_ru:мешурлыкъ	train
 мигр	светило, солнце	d2007_kt_ru	d2007_kt_ru:мигр	train
+мизадж	характер, натура, темперамент	d2007_kt_ru	d2007_kt_ru:мизадж	train
+мизаджсыз	темпераментом, горячий, вспыльчивый	d2007_kt_ru	d2007_kt_ru:мизаджсыз	train
+мизаджсыз	нездоровый	d2007_kt_ru	d2007_kt_ru:мизаджсыз	train
+мизаджсызлыкъ	недомогание	d2007_kt_ru	d2007_kt_ru:мизаджсызлыкъ	train
 буюк) микъдарда	в большом количестве, много	d2007_kt_ru	d2007_kt_ru:буюк) микъдарда	train
 байлыкъ)	национальное богатство	d2007_kt_ru	d2007_kt_ru:байлыкъ)	train
 берли)	от рождества Христова, новой эры	d2007_kt_ru	d2007_kt_ru:берли)	train
@@ -170451,7 +171199,6 @@ kt	ru	source	group	split
 немрут	суровый	d2007_kt_ru	d2007_kt_ru:немрут	train
 немрутлыкъ	суровость, жестокость	d2007_kt_ru	d2007_kt_ru:немрутлыкъ	train
 немее	немец	d2007_kt_ru	d2007_kt_ru:немее	train
-несеп	происхождение, род	d2007_kt_ru	d2007_kt_ru:несеп	train
 несиль	поколение, потомство	d2007_kt_ru	d2007_kt_ru:несиль	train
 несильден несильге	из рода в род	d2007_kt_ru	d2007_kt_ru:несильден несильге	train
 несиль къалдырмакъ	оставлять потомство	d2007_kt_ru	d2007_kt_ru:несиль къалдырмакъ	train
@@ -171244,7 +171991,6 @@ kt	ru	source	group	split
 тюшмек)	обессилеть	d2007_kt_ru	d2007_kt_ru:тюшмек)	train
 такъатлы	имеющий силу , сильный	d2007_kt_ru	d2007_kt_ru:такъатлы	train
 такъатсыз	слабый, бессильный, немощный	d2007_kt_ru	d2007_kt_ru:такъатсыз	train
-такъдир	судьба, рок	d2007_kt_ru	d2007_kt_ru:такъдир	train
 такъибат	считать святым	d2007_kt_ru	d2007_kt_ru:такъибат	train
 такъие	тюбетейка, ермолка, шапочка, колпак	d2007_kt_ru	d2007_kt_ru:такъие	train
 эткен)	преследователь	d2007_kt_ru	d2007_kt_ru:эткен)	train
@@ -172617,6 +173363,7 @@ kt	ru	source	group	split
 эшитюв, эшитме къабилиети	слух, способность слышать	d2007_kt_ru	d2007_kt_ru:эшитюв, эшитме къабилиети	train
 эшитюв, эшитме мучелери	органы слуха	d2007_kt_ru	d2007_kt_ru:эшитюв, эшитме мучелери	train
 эшитюв, эшитме кескинлиги	острота слуха	d2007_kt_ru	d2007_kt_ru:эшитюв, эшитме кескинлиги	train
+эшкъынънен динъле	слушай внимательно	d2007_kt_ru	d2007_kt_ru:эшкъынънен динъле	train
 эшкъынъызгъа!	пусть доставит Вам удовольствие!	d2007_kt_ru	d2007_kt_ru:эшкъынъызгъа!	train
 исбат)	вещественное доказательство	d2007_kt_ru	d2007_kt_ru:исбат)	train
 юварланмакъ	катиться, перевёртываться	d2007_kt_ru	d2007_kt_ru:юварланмакъ	train
@@ -174117,6 +174864,7 @@ kt	ru	source	group	split
 грелка, къыздырыджы	грелка	d2007_ru_kt	d2007_ru_kt:грелка, къыздырыджы	train
 къыздырмакъ, иситмек	греть	d2007_ru_kt	d2007_ru_kt:къыздырмакъ, иситмек	train
 торбаны къыздырмакъ	греть суп	d2007_ru_kt	d2007_ru_kt:торбаны къыздырмакъ	train
+Греция, Юнанистан	Греция	d2007_ru_kt	d2007_ru_kt:греция, юнанистан	train
 гунях ишлеген, гуняхлы	грешный	d2007_ru_kt	d2007_ru_kt:гунях ишлеген, гуняхлы	train
 мантар..., мантарлы	грибной	d2007_ru_kt	d2007_ru_kt:мантар..., мантарлы	train
 дюрбе	гробница	d2007_ru_kt	d2007_ru_kt:дюрбе	train
@@ -174128,6 +174876,7 @@ kt	ru	source	group	split
 къабалыкъ, терслик	грубость	d2007_ru_kt	d2007_ru_kt:къабалыкъ, терслик	train
 оба, уюм	груда	d2007_ru_kt	d2007_ru_kt:оба, уюм	train
 гурджи, гурджистанлы	грузинский	d2007_ru_kt	d2007_ru_kt:гурджи, гурджистанлы	train
+гурджистан чайы грузить юклемек	грузинский чай	d2007_ru_kt	d2007_ru_kt:гурджистан чайы грузить юклемек	train
 группа, такъым, сюрю, зюмре	группа	d2007_ru_kt	d2007_ru_kt:группа, такъым, сюрю, зюмре	train
 группаларгъа болин кечирильген дерслер	групповые занятия	d2007_ru_kt	d2007_ru_kt:группаларгъа болин кечирильген дерслер	train
 джаным сыкъыла	мне	d2007_ru_kt	d2007_ru_kt:джаным сыкъыла	train
@@ -174701,6 +175450,7 @@ kt	ru	source	group	split
 йылан тилли, тили зеэрли	злоязычный	d2007_ru_kt	d2007_ru_kt:йылан тилли, тили зеэрли	train
 таныш этмек, таныштырмакъ	знакомить	d2007_ru_kt	d2007_ru_kt:таныш этмек, таныштырмакъ	train
 таныш олмакъ, танышмакъ	знакомиться	d2007_ru_kt	d2007_ru_kt:таныш олмакъ, танышмакъ	train
+махредж	знаменатель	d2007_ru_kt	d2007_ru_kt:махредж	train
 мешур, танылгъан, намлы	знаменитый	d2007_ru_kt	d2007_ru_kt:мешур, танылгъан, намлы	train
 намлы	знаменитый поэт	d2007_ru_kt	d2007_ru_kt:намлы	train
 байракъ, санджакъ	знамя	d2007_ru_kt	d2007_ru_kt:байракъ, санджакъ	train
@@ -177026,7 +177776,6 @@ kt	ru	source	group	split
 танув, таныма, итираф	признание	d2007_ru_kt	d2007_ru_kt:танув, таныма, итираф	train
 къабаатыны танув	признание вины	d2007_ru_kt	d2007_ru_kt:къабаатыны танув	train
 миннетдарлыкъ	знак признательности	d2007_ru_kt	d2007_ru_kt:миннетдарлыкъ	train
-икърар	признаться	d2007_ru_kt	d2007_ru_kt:икърар	train
 хаял, хаялет, хаялдаки корюниш	призрак	d2007_ru_kt	d2007_ru_kt:хаял, хаялет, хаялдаки корюниш	train
 чагъырув, джельп этюв	призыв	d2007_ru_kt	d2007_ru_kt:чагъырув, джельп этюв	train
 аскерликке чагъырув	призыв на военную службу	d2007_ru_kt	d2007_ru_kt:аскерликке чагъырув	train
@@ -178051,6 +178800,7 @@ kt	ru	source	group	split
 дере мевзусы	тема урока	d2007_ru_kt	d2007_ru_kt:дере мевзусы	train
 мевзуат	тематика	d2007_ru_kt	d2007_ru_kt:мевзуат	train
 узакъта бир талда	вдали что-то темнеет	d2007_ru_kt	d2007_ru_kt:узакъта бир талда	train
+темперамент, мизадж	темперамент	d2007_ru_kt	d2007_ru_kt:темперамент, мизадж	train
 тёпе, башынынъ тёпеси	темя	d2007_ru_kt	d2007_ru_kt:тёпе, башынынъ тёпеси	train
 шимди,энди	теперь	d2007_ru_kt	d2007_ru_kt:шимди,энди	train
 мени сыджакъ	меня тепло встретили	d2007_ru_kt	d2007_ru_kt:мени сыджакъ	train
@@ -178628,7 +179378,6 @@ kt	ru	source	group	split
 айры чыкъмакъ	отделяться	useinov1994	useinov1994:айры чыкъмакъ	train
 айры-айры	по отдельно	useinov1994	useinov1994:айры-айры	train
 айтув	произношение	useinov1994	useinov1994:айтув	train
-акъ	белый	useinov1994	useinov1994:акъ	train
 не акъкъы бар?	какое он имеет право?	useinov1994	useinov1994:не акъкъы бар?	train
 акъайлыкъ	мужество	useinov1994	useinov1994:акъайлыкъ	train
 акъбардакъ	бот. подснежник	useinov1994	useinov1994:акъбардакъ	train
@@ -179427,7 +180176,6 @@ kt	ru	source	group	split
 къушакъ баш	пряжка	useinov1994	useinov1994:къушакъ баш	train
 зынджырлама къушакъ	эти. пояс с цепочками	useinov1994	useinov1994:зынджырлама къушакъ	train
 къушчы	птичник	useinov1994	useinov1994:къушчы	train
-къуюмджы	ювелир	useinov1994	useinov1994:къуюмджы	train
 къызамыкъ	мед. корь	useinov1994	useinov1994:къызамыкъ	train
 къызарып-бозармакъ	становиться то красны?.-?	useinov1994	useinov1994:къызарып-бозармакъ	train
 къызыл агъач	бот. ольха	useinov1994	useinov1994:къызыл агъач	train
@@ -179522,6 +180270,7 @@ kt	ru	source	group	split
 меджбур эмек	вынуждать, принуждать	useinov1994	useinov1994:меджбур эмек	train
 меше	бот. дуб	useinov1994	useinov1994:меше	train
 миде сюмюк бези	анат. слизистая оболочка желудка	useinov1994	useinov1994:миде сюмюк бези	train
+мизадж	характер	useinov1994	useinov1994:мизадж	train
 мизаджы ярамай	у него плохое настроение	useinov1994	useinov1994:мизаджы ярамай	train
 микъдар сайы	мат. количественное числительное	useinov1994	useinov1994:микъдар сайы	train
 акъай миллети	мужское племя, мужчины	useinov1994	useinov1994:акъай миллети	train
