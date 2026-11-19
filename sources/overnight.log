@@ -1152,3 +1152,390 @@ ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'
 == всё 2026-11-10 23:43:02
 == старт 2026-11-11 01:02:10
 Йылдыз скачан: [exited with code 0]
+с текстом 109, сканов 53
+OCR 01:06:26 3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph
+== 3551_Ruscha_QirimTatarca_Sozlesuv_kitabi_Russian_Crimean_Tatar_ph 01:06:26
+   страниц 111, знаков 156864
+ГОТОВО 01:11:30
+OCR 01:11:30 4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл
+== 4926_Русско-крымскотатарский_разговорник_Русча-кърымтатарджа_сёйл 01:11:30
+   страниц 111, знаков 156160
+ГОТОВО 01:23:30
+OCR 01:23:31 4993_Русско-крымскотатарский_разговорник
+== 4993_Русско-крымскотатарский_разговорник 01:23:31
+   страниц 58, знаков 157793
+ГОТОВО 01:29:46
+OCR 01:29:46 3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii
+== 3462_Emirova_am_russkokrymskotatarskii_uchebnyi_frazeologicheskii 01:29:47
+   страниц 90, знаков 323971
+ГОТОВО 01:48:58
+OCR 01:48:58 4774_КТЯ_роднои_2_класс_Часть_2_УП
+== 4774_КТЯ_роднои_2_класс_Часть_2_УП 01:48:59
+   страниц 104, знаков 107058
+ГОТОВО 01:58:04
+OCR 01:58:04 4775_КТЯ_роднои_2_класс_УП
+== 4775_КТЯ_роднои_2_класс_УП 01:58:04
+   страниц 128, знаков 157793
+ГОТОВО 02:06:07
+OCR 02:06:07 4776_Литературное_чтение_2_класс_1_64
+== 4776_Литературное_чтение_2_класс_1_64 02:06:07
+   страниц 64, знаков 97049
+ГОТОВО 02:11:05
+OCR 02:11:05 4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым
+== 4778_Къырымтатар_тили_тувгъан_6_сыныф_1-нджи_къысым 02:11:05
+   страниц 45, знаков 115623
+ГОТОВО 02:15:30
+OCR 02:15:30 4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5
+== 4887_Меметов_А_Алиева_Л_А_Меметов_И_А_Къырымтатар_тили_тувгъан_5 02:15:30
+   страниц 160, знаков 354653
+ГОТОВО 02:30:08
+OCR 02:30:08 3733_Armanciq_140
+== 3733_Armanciq_140 02:30:08
+   страниц 32, знаков 29010
+ГОТОВО 02:31:53
+OCR 02:31:53 3346_Yıldız_mecmuası_2019_2
+== 3346_Yıldız_mecmuası_2019_2 02:31:53
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3346_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3346_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:32:39
+OCR 02:32:39 3355_Yıldız_mecmuası_2017_5_239
+== 3355_Yıldız_mecmuası_2017_5_239 02:32:40
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3355_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_5_239/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3355_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_5_239/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:33:24
+OCR 02:33:24 3370_Yıldız_mecmuası_2019_1
+== 3370_Yıldız_mecmuası_2019_1 02:33:24
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3370_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3370_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2019_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:34:07
+OCR 02:34:07 3380_Yıldız_mecmuası_2018_6
+== 3380_Yıldız_mecmuası_2018_6 02:34:07
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3380_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_6/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3380_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_6/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:34:51
+OCR 02:34:51 3401_Yıldız_mecmuası_2018_5
+== 3401_Yıldız_mecmuası_2018_5 02:34:51
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3401_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_5/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3401_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_5/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:35:34
+OCR 02:35:34 3414_Yıldız_mecmuası_2018_4
+== 3414_Yıldız_mecmuası_2018_4 02:35:34
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3414_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3414_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:36:17
+OCR 02:36:17 3440_Yıldız_mecmuası_2018_1
+== 3440_Yıldız_mecmuası_2018_1 02:36:17
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3440_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3440_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:37:00
+OCR 02:37:00 3448_Yıldız_mecmuası_2018_3
+== 3448_Yıldız_mecmuası_2018_3 02:37:00
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3448_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3448_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:37:44
+OCR 02:37:44 3463_Yıldız_mecmuası_2018_2
+== 3463_Yıldız_mecmuası_2018_2 02:37:44
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3463_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3463_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2018_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:38:29
+OCR 02:38:29 3609_Yıldız_mecmuası_2017_6
+== 3609_Yıldız_mecmuası_2017_6 02:38:29
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3609_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_6/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3609_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2017_6/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:39:13
+OCR 02:39:13 3637_Yıldız_mecmuası_2015_1
+== 3637_Yıldız_mecmuası_2015_1 02:39:13
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3637_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2015_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3637_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2015_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:40:43
+OCR 02:40:43 3714_Yıldız_mecmuası_2014_2
+== 3714_Yıldız_mecmuası_2014_2 02:40:43
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3714_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3714_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:41:27
+OCR 02:41:27 3715_Yıldız_mecmuası_2014_3
+== 3715_Yıldız_mecmuası_2014_3 02:41:27
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3715_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3715_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:42:10
+OCR 02:42:10 3720_Yıldız_mecmuası_2014_4
+== 3720_Yıldız_mecmuası_2014_4 02:42:11
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3720_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3720_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_2014_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:42:54
+OCR 02:42:55 3799_Yıldız_mecmuası_1987_2
+== 3799_Yıldız_mecmuası_1987_2 02:42:55
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3799_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3799_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:44:01
+OCR 02:44:01 3800_Yıldız_mecmuası_1987_3
+== 3800_Yıldız_mecmuası_1987_3 02:44:01
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3800_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3800_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:46:22
+OCR 02:46:22 3801_Yıldız_mecmuası_1987_4
+== 3801_Yıldız_mecmuası_1987_4 02:46:23
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3801_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3801_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:48:47
+OCR 02:48:47 3802_Yıldız_mecmuası_1987_5
+== 3802_Yıldız_mecmuası_1987_5 02:48:47
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3802_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_5/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3802_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1987_5/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:51:15
+OCR 02:51:15 3804_Yıldız_mecmuası_1988_1
+== 3804_Yıldız_mecmuası_1988_1 02:51:15
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3804_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3804_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:53:34
+OCR 02:53:34 3805_Yıldız_mecmuası_1988_2
+== 3805_Yıldız_mecmuası_1988_2 02:53:34
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3805_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3805_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:55:49
+OCR 02:55:49 3806_Yıldız_mecmuası_1988_3
+== 3806_Yıldız_mecmuası_1988_3 02:55:50
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3806_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3806_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 02:58:12
+OCR 02:58:12 3807_Yıldız_mecmuası_1988_4
+== 3807_Yıldız_mecmuası_1988_4 02:58:12
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3807_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3807_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:00:30
+OCR 03:00:30 3808_Yıldız_mecmuası_1988_5
+== 3808_Yıldız_mecmuası_1988_5 03:00:30
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3808_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_5/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3808_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_5/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:02:49
+OCR 03:02:49 3809_Yıldız_mecmuası_1988_6
+== 3809_Yıldız_mecmuası_1988_6 03:02:49
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3809_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_6/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3809_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1988_6/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:05:24
+OCR 03:05:24 3812_Yıldız_mecmuası_1989_1
+== 3812_Yıldız_mecmuası_1989_1 03:05:24
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3812_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3812_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:07:57
+OCR 03:07:57 3813_Yıldız_mecmuası_1989_2
+== 3813_Yıldız_mecmuası_1989_2 03:07:57
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3813_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3813_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:10:18
+OCR 03:10:18 3814_Yıldız_mecmuası_1989_3
+== 3814_Yıldız_mecmuası_1989_3 03:10:18
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3814_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3814_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:12:45
+OCR 03:12:45 3815_Yıldız_mecmuası_1989_4
+== 3815_Yıldız_mecmuası_1989_4 03:12:45
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3815_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3815_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:15:16
+OCR 03:15:16 3816_Yıldız_mecmuası_1989_5
+== 3816_Yıldız_mecmuası_1989_5 03:15:16
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3816_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_5/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3816_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_5/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:17:47
+OCR 03:17:47 3817_Yıldız_mecmuası_1989_6
+== 3817_Yıldız_mecmuası_1989_6 03:17:47
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3817_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_6/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3817_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1989_6/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:20:14
+OCR 03:20:14 3818_Yıldız_mecmuası_1990_1
+== 3818_Yıldız_mecmuası_1990_1 03:20:14
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3818_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3818_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:22:46
+OCR 03:22:47 3819_Yıldız_mecmuası_1990_2
+== 3819_Yıldız_mecmuası_1990_2 03:22:47
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3819_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3819_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:25:07
+OCR 03:25:07 3820_Yıldız_mecmuası_1990_3
+== 3820_Yıldız_mecmuası_1990_3 03:25:07
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3820_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3820_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:27:44
+OCR 03:27:44 3821_Yıldız_mecmuası_1990_4
+== 3821_Yıldız_mecmuası_1990_4 03:27:44
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3821_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3821_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:30:03
+OCR 03:30:03 3822_Yıldız_mecmuası_1990_5
+== 3822_Yıldız_mecmuası_1990_5 03:30:03
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3822_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_5/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3822_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_5/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:32:24
+OCR 03:32:24 3823_Yıldız_mecmuası_1990_6
+== 3823_Yıldız_mecmuası_1990_6 03:32:24
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3823_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_6/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3823_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1990_6/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:34:42
+OCR 03:34:42 3824_Yıldız_mecmuası_1991_1
+== 3824_Yıldız_mecmuası_1991_1 03:34:42
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3824_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_1/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3824_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_1/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:37:17
+OCR 03:37:17 3825_Yıldız_mecmuası_1991_2
+== 3825_Yıldız_mecmuası_1991_2 03:37:17
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3825_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_2/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3825_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_2/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:39:57
+OCR 03:39:57 3826_Yıldız_mecmuası_1991_3
+== 3826_Yıldız_mecmuası_1991_3 03:39:57
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3826_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_3/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3826_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_3/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:42:32
+OCR 03:42:32 3827_Yıldız_mecmuası_1991_4
+== 3827_Yıldız_mecmuası_1991_4 03:42:33
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3827_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_4/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3827_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_4/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:45:01
+OCR 03:45:01 3828_Yıldız_mecmuası_1991_5
+== 3828_Yıldız_mecmuası_1991_5 03:45:01
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3828_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_5/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3828_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_5/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:47:27
+OCR 03:47:27 3829_Yıldız_mecmuası_1991_6
+== 3829_Yıldız_mecmuası_1991_6 03:47:27
+cat: 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_6/p*.txt': No such file or directory
+ls: cannot access 'D:/Claude/ct_morph/data/raw/books/tess/3829_Y'$'\304\261''ld'$'\304\261''z_mecmuas'$'\304\261''_1991_6/p*.txt': No such file or directory
+   страниц 0, знаков 0
+ГОТОВО 03:49:53
+== всё 2026-11-11 03:49:53
+== старт 2026-11-11 03:50:24
+Йылдыз скачан: [exited with code 0]
+с текстом 109, сканов 53
+OCR 03:52:14 3346_Yıldız_mecmuası_2019_2
+== 3346_Yıldız_mecmuası_2019_2 03:52:14
+   страниц 130, знаков 452648
+ГОТОВО 04:13:00
+OCR 04:13:00 3355_Yıldız_mecmuası_2017_5_239
+== 3355_Yıldız_mecmuası_2017_5_239 04:13:00
+   страниц 130, знаков 386417
+ГОТОВО 04:30:46
+OCR 04:30:46 3370_Yıldız_mecmuası_2019_1
+== 3370_Yıldız_mecmuası_2019_1 04:30:46
+   страниц 129, знаков 434455
+ГОТОВО 04:45:54
+OCR 04:45:54 3380_Yıldız_mecmuası_2018_6
+== 3380_Yıldız_mecmuası_2018_6 04:45:55
+   страниц 130, знаков 437099
+ГОТОВО 05:00:42
+OCR 05:00:42 3401_Yıldız_mecmuası_2018_5
+== 3401_Yıldız_mecmuası_2018_5 05:00:42
+   страниц 130, знаков 380241
+ГОТОВО 05:13:46
+OCR 05:13:46 3414_Yıldız_mecmuası_2018_4
+== 3414_Yıldız_mecmuası_2018_4 05:13:46
+   страниц 129, знаков 429517
+ГОТОВО 05:29:35
+OCR 05:29:35 3440_Yıldız_mecmuası_2018_1
+== 3440_Yıldız_mecmuası_2018_1 05:29:36
+   страниц 129, знаков 397638
+ГОТОВО 05:44:33
+OCR 05:44:33 3448_Yıldız_mecmuası_2018_3
+== 3448_Yıldız_mecmuası_2018_3 05:44:33
+   страниц 130, знаков 396880
+ГОТОВО 06:00:36
+OCR 06:00:36 3463_Yıldız_mecmuası_2018_2
+== 3463_Yıldız_mecmuası_2018_2 06:00:36
+   страниц 130, знаков 375241
+ГОТОВО 06:15:01
+OCR 06:15:01 3609_Yıldız_mecmuası_2017_6
+== 3609_Yıldız_mecmuası_2017_6 06:15:01
+   страниц 130, знаков 388540
+ГОТОВО 06:30:52
+OCR 06:30:52 3637_Yıldız_mecmuası_2015_1
+== 3637_Yıldız_mecmuası_2015_1 06:30:52
+   страниц 128, знаков 451743
+ГОТОВО 06:51:01
+OCR 06:51:01 3714_Yıldız_mecmuası_2014_2
+== 3714_Yıldız_mecmuası_2014_2 06:51:01
+   страниц 132, знаков 418850
+ГОТОВО 07:05:24
+OCR 07:05:24 3715_Yıldız_mecmuası_2014_3
+== 3715_Yıldız_mecmuası_2014_3 07:05:24
+   страниц 132, знаков 379855
+ГОТОВО 07:18:39
+OCR 07:18:39 3720_Yıldız_mecmuası_2014_4
+== 3720_Yıldız_mecmuası_2014_4 07:18:39
+   страниц 132, знаков 406241
+ГОТОВО 07:33:15
+OCR 07:33:15 3799_Yıldız_mecmuası_1987_2
+== 3799_Yıldız_mecmuası_1987_2 07:33:15
+   страниц 60, знаков 283504
+ГОТОВО 07:45:20
+OCR 07:45:20 3800_Yıldız_mecmuası_1987_3
+== 3800_Yıldız_mecmuası_1987_3 07:45:20
+   страниц 146, знаков 827313
+ГОТОВО 08:18:13
+OCR 08:18:13 3801_Yıldız_mecmuası_1987_4
+== 3801_Yıldız_mecmuası_1987_4 08:18:13
+== продолжение 2026-11-12 06:09:40
+OCR 06:09:41 3801_Yıldız_mecmuası_1987_4
+== 3801_Yıldız_mecmuası_1987_4 06:09:41
+   страниц 145, знаков 781762
+ГОТОВО 06:20:35
+OCR 06:20:35 3802_Yıldız_mecmuası_1987_5
+== 3802_Yıldız_mecmuası_1987_5 06:20:35
+   страниц 145, знаков 800737
+ГОТОВО 06:53:58
+OCR 06:53:58 3804_Yıldız_mecmuası_1988_1
+== 3804_Yıldız_mecmuası_1988_1 06:53:58
+   страниц 144, знаков 782370
+ГОТОВО 07:26:34
+OCR 07:26:34 3805_Yıldız_mecmuası_1988_2
+== 3805_Yıldız_mecmuası_1988_2 07:26:34
+   страниц 145, знаков 804007
+ГОТОВО 07:59:39
+OCR 07:59:39 3806_Yıldız_mecmuası_1988_3
+== 3806_Yıldız_mecmuası_1988_3 07:59:39
+   страниц 145, знаков 870061
+ГОТОВО 08:35:28
+OCR 08:35:28 3807_Yıldız_mecmuası_1988_4
+== 3807_Yıldız_mecmuası_1988_4 08:35:28
+== пауза по решению владельца 2026-11-12 09:11:32 (словари и учебники важнее)

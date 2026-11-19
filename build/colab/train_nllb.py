@@ -128,6 +128,11 @@ elif ckpts:  # чекпойнт старого вида (раунд 2): шаги
     base = int(open(base_file).read()) if os.path.exists(base_file) else 0
     done_steps = base + st.get("global_step", 0)
     open(base_file, "w").write(str(done_steps))
+if ckpts or os.environ.get("INIT_MODEL"):
+    # базовая модель могла остаться на GPU после замера «до» — без этого две модели не влезают в T4 (OOM, 19.11)
+    model.to("cpu")
+    del model
+    torch.cuda.empty_cache()
 if ckpts:
     epochs_left = max(0.2, EPOCHS - done_steps / steps_per_epoch)
     model = AutoModelForSeq2SeqLM.from_pretrained(ckpts[-1], torch_dtype=torch.float32)
