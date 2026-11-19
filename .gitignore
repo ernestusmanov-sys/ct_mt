@@ -9,3 +9,4 @@ kaggle/dataset/*.tsv
 venv/
 models/
 venv_install.log
+eval_check/
