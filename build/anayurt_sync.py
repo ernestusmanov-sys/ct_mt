@@ -7,7 +7,7 @@
 Всё пишется в sources/anayurt/site2026.jsonl по мере работы; при перезапуске готовое пропускается.
 Итог: sources/anayurt/missing2026.json (формат download_*.json: nid,title,url,group).
 
-  python build/anayurt_sync.py [потоков=4]
+  python build/anayurt_sync.py [потоков=1] [пауза=3]
 """
 import html
 import json
@@ -23,7 +23,8 @@ BASE = "https://ana-yurt.com"
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "sources", "anayurt")
 OUT = os.path.join(ROOT, "site2026.jsonl")
 SLUGS = os.path.join(ROOT, "site2026_slugs.txt")
-THREADS = int(sys.argv[1]) if len(sys.argv) > 1 else 4
+THREADS = int(sys.argv[1]) if len(sys.argv) > 1 else 1
+PAUSE = float(sys.argv[2]) if len(sys.argv) > 2 else 3   # 19.11: при 4 потоках и 0,5 с сайт перестал отвечать (блок по IP)
 lock = threading.Lock()
 
 
@@ -48,7 +49,7 @@ def slugs_all():
 
     def one(n):
         pages[n] = get(f"/kutuphane?page={n}")
-        time.sleep(0.5)
+        time.sleep(PAUSE)
 
     with ThreadPoolExecutor(THREADS) as ex:
         list(ex.map(one, range(1, last + 1)))
@@ -83,7 +84,7 @@ def book(slug, known):
         rec["pdf"] = sorted(set(re.findall(r'(/sites/default/files/library/[^"\'\s<>]+\.pdf)', r)))
     with lock, open(OUT, "a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    time.sleep(0.5)
+    time.sleep(PAUSE)
     return rec
 
 
