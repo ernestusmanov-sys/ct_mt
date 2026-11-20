@@ -19,7 +19,7 @@ else
 fi
 pip -q install sacrebleu sentencepiece
 ls -la $D/ckpt_v4 2>/dev/null
-TQDM_DISABLE=1 GRAD_ACC=${GRAD_ACC:-2} KT_CODE=crh_Latn EPOCHS=1 LR=5e-5 DATA=/content/pairs_v4.tsv OUT_DIR=$D/out_v4 \
+PYTHONUNBUFFERED=1 TQDM_DISABLE=1 GRAD_ACC=${GRAD_ACC:-2} KT_CODE=crh_Latn EPOCHS=1 LR=5e-5 DATA=/content/pairs_v4.tsv OUT_DIR=$D/out_v4 \
   INIT_MODEL=$D/out_v3/model CKPT_DIR=$D/ckpt_v4 LOCAL_CKPT=/content/ckpt_local SAVE_STEPS=3000 \
   SEG_STEPS=${SEG_STEPS:-12000} \
   python /content/train_nllb.py 2>&1 | grep --line-buffered -v -e Warning -e max_new_tokens -e text_generation | tee -a $D/log_v4.txt
