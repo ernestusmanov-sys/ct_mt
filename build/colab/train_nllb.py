@@ -31,6 +31,7 @@ RU_CODE = "rus_Cyrl"
 EPOCHS = float(os.environ.get("EPOCHS", "3"))
 LR = float(os.environ.get("LR", "1e-4"))
 BATCH = int(os.environ.get("BATCH", "16"))
+GRAD_ACC = int(os.environ.get("GRAD_ACC", "1"))   # BATCH — на шаг оптимизатора; на GPU за раз BATCH // GRAD_ACC (длинные предложения bt → OOM на T4)
 MAX_LEN = 128
 OUT = os.environ.get("OUT_DIR", "/kaggle/working")
 random.seed(0)
@@ -211,7 +212,8 @@ class SegmentStop(TrainerCallback):
 
 
 args = Seq2SeqTrainingArguments(
-    output_dir=LOCAL_CKPT or CKPT, per_device_train_batch_size=BATCH, per_device_eval_batch_size=BATCH,
+    output_dir=LOCAL_CKPT or CKPT, per_device_train_batch_size=BATCH // GRAD_ACC,
+    per_device_eval_batch_size=BATCH // GRAD_ACC, gradient_accumulation_steps=GRAD_ACC,
     learning_rate=lr_now, num_train_epochs=epochs_left,
     warmup_steps=200 if ckpts else int(0.03 * steps_per_epoch * (1 if os.environ.get("INIT_MODEL") else EPOCHS)),
     weight_decay=0.01, lr_scheduler_type="linear",
