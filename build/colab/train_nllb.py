@@ -219,7 +219,10 @@ args = Seq2SeqTrainingArguments(
     weight_decay=0.01, lr_scheduler_type="linear",
     fp16=torch.cuda.is_available(), eval_strategy="steps", eval_steps=SAVE_STEPS, save_strategy="steps",
     save_steps=SAVE_STEPS, save_total_limit=1, save_only_model=True, report_to=[], logging_steps=200,
-    dataloader_num_workers=2)
+    dataloader_num_workers=2,
+    # зерно перемешивания зависит от пройденных шагов: иначе каждый кусок (SEG_STEPS) после продолжения снова
+    # начинает с тех же примеров (20.11: train loss 0.8, eval loss вверх 1.41 → 1.53)
+    data_seed=1000 + done_steps)
 trainer = Seq2SeqTrainer(model=model, args=args, train_dataset=Pairs(split["train"]), eval_dataset=Pairs(split["dev"]),
                          data_collator=DataCollatorForSeq2Seq(tok, model=model), processing_class=tok,
                          callbacks=([DriveSync()] if LOCAL_CKPT else []) + [SegmentStop()])
